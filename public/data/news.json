@@ -89424,5 +89424,813 @@
     ],
     "language": "vi",
     "contentHash": "bd9866b7809fedf8f5ea2fb8562a7607466381cb6c628784e03ac06f9a14105f"
+  },
+  {
+    "id": "89d2dca46f940fa1c30d7af669343e2b8d3d3a1c3e2c31fe8b054c2e32f07479",
+    "title": "Trung Bộ mưa lớn tới 30/11: sông Vệ 5,4m lúc 14h, cảnh báo ngập lụt diện rộng Huế–Khánh Hòa",
+    "summary": "Lúc 14h 28/11 sông Vệ tại Long Phụng 5,4m, trên báo động 3 khoảng 0,9m, thấp hơn đỉnh lịch sử 2013 khoảng 0,63m. Dự báo chiều 28/11–sáng 30/11 Đà Nẵng và phía đông Quảng Ngãi–Gia Lai mưa 200–400mm, cục bộ trên 500mm; Huế, phía đông Đắk Lắk, Khánh Hòa 100–250mm, cục bộ trên 350mm. Rủi ro thiên tai do lũ lụt Trung Bộ cấp 3.",
+    "category": "Chính trị & Xã hội",
+    "section": "A - Top 5 tin quan trọng",
+    "region": "Việt Nam",
+    "sourceUrl": "https://tuoitre.vn/trung-bo-mua-lon-toi-30-11-canh-bao-ngap-lut-dien-rong-dong-bang-ven-bien-tu-hue-den-khanh-hoa-100261123183618703.htm",
+    "imageUrl": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/28/base64-1795852385387802430739.jpeg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4874,
+    "analysis": "Gió mùa đông bắc kết hợp nhiễu động gió đông trên cao và dải hội tụ nhiệt đới; mưa tối 27–sáng 28/11 phổ biến 80–150mm, Quảng Ngãi 200–400mm, Ba Cung 509mm. Ban Chỉ đạo Phòng thủ dân sự quốc gia tiếp tục công điện chiều 28/11.\nNguy cơ lũ diện rộng đến 1/12, ngập đồng bằng/ven biển, lũ quét và sạt lở; yêu cầu sơ tán ven sông/suối, canh gác ngầm/tràn, kiểm tra hồ chứa nhỏ đã đầy. Đây là diễn biến mới sau số 14:15 với mốc đo 14h và dự báo theo từng sông.",
+    "importance": 1,
+    "tags": [
+      "Chính trị & Xã hội",
+      "A - Top 5 tin quan trọng"
+    ],
+    "language": "vi",
+    "contentHash": "32bf279e720d4cbf918deaccae08efa287f346e13f88dd7c3d3e012915d1477e"
+  },
+  {
+    "id": "7d44bc5fa641d1499ab9ab6ac4338f7a14d520f59f73e1454fac4b9bb57fa409",
+    "title": "Nhóm vũ trang chiếm tàu hàng ngoài khơi Yemen, UKMTO cảnh báo tàu thuyền thận trọng",
+    "summary": "Nhóm vũ trang lên tàu hàng cách Balhaf, Yemen 64 hải lý về phía tây nam lúc 06:30 GMT (13:30 giờ VN) và kiểm soát tàu. UKMTO cho biết cơ quan chức năng đã được thông báo.",
+    "category": "Quốc tế",
+    "section": "A - Top 5 tin quan trọng",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.reuters.com/world/middle-east/armed-group-boards-cargo-ship-off-yemen-takes-control-ukmto-says-2026-11-28/",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4875,
+    "analysis": "Rủi ro an ninh hàng hải quanh Yemen/Biển Đỏ vẫn cao sau các vụ tấn công tàu và nhà máy lọc dầu Jazan đã đưa trước đó. Chưa có thông tin danh tính nhóm, quốc tịch tàu hay thương vong trong nguồn đã mở.\nCó thể tăng phí bảo hiểm, đổi tuyến/chậm lịch tàu; tác động gián tiếp năng lượng/logistics nếu lặp lại. Kiểm chứng: hiện Reuters dẫn UKMTO, chưa có nguồn độc lập thứ hai trong phạm vi rà soát.",
+    "importance": 1,
+    "tags": [
+      "Quốc tế",
+      "A - Top 5 tin quan trọng"
+    ],
+    "language": "vi",
+    "contentHash": "39dc3b234055a9af131372b5c80e8b96f8021900f05007b364899707ac64068e"
+  },
+  {
+    "id": "2a667933f94159c8512325f339fec7c1cb0205c4e13ea76302819ae629e096cb",
+    "title": "Nga tuyên bố bắn hạ 1.246 drone Ukraine trong một đêm, hơn 400 chiếc hướng về Moscow",
+    "summary": "Bộ Quốc phòng Nga tuyên bố bắn hạ 1.246 drone Ukraine trong đêm; Thị trưởng Moscow nói hơn 400 drone hướng về Moscow, 123 chiếc bị bắn hạ gần thành phố. Thống đốc Bryansk nói drone tấn công xe buýt ở Klimovo làm 9 người bị thương.",
+    "category": "Quốc tế",
+    "section": "A - Top 5 tin quan trọng",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.reuters.com/business/aerospace-defense/russia-says-it-downed-1246-ukrainian-drones-overnight-2026-11-28/",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4876,
+    "analysis": "Diễn biến mới sau tin Nga phóng 162 drone ở số 14:15, với quy mô tuyên bố lớn hơn và mục tiêu nêu gồm Moscow, cơ sở công nghiệp Samara.\nNếu quy mô được xác nhận, chiến sự drone leo thang cường độ, rủi ro hạ tầng/giao thông/dân sự tăng. Lưu ý: số liệu là tuyên bố phía Nga, chưa xác nhận độc lập từ Ukraine/tổ chức quốc tế.",
+    "importance": 1,
+    "tags": [
+      "Quốc tế",
+      "A - Top 5 tin quan trọng"
+    ],
+    "language": "vi",
+    "contentHash": "da2aefa25531ebba070b1d12d662ece4b3b4a3bd3327f772cb7f9c9280e24436"
+  },
+  {
+    "id": "0dfbc415b845f162054d1d2856e5ade6d3a58b5d2a5428d5a2cfb94b34c6b4e2",
+    "title": "United Fidelity Bank sụp đổ, vụ phá sản ngân hàng lớn nhất tại Mỹ trong hơn hai năm",
+    "summary": "United Fidelity Bank bị đóng cửa ngày thứ Sáu; First Citizens tiếp nhận khoảng 5,9 tỷ USD tài sản, 4,5 tỷ USD tiền gửi và 3,1 tỷ USD khoản vay (số liệu 30/9/2026). FDIC ước tính chi phí Quỹ Bảo hiểm Tiền gửi 1,83 tỷ USD.",
+    "category": "Kinh tế & Tài chính",
+    "section": "A - Top 5 tin quan trọng",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.reuters.com/sustainability/boards-policy-regulation/united-fidelity-bank-shut-biggest-us-bank-failure-2-years-first-citizens-buys-2026-11-28/",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4877,
+    "analysis": "Cơ quan quản lý Mỹ cho biết ngân hàng không an toàn/lành mạnh và có khả năng không thanh toán được nghĩa vụ; lớn nhất kể từ Republic Bank tháng 4/2024 (~6 tỷ USD tài sản).\nNgười gửi tiền tự động thành khách hàng First Citizens, tiền và bảo hiểm được giữ nguyên. Rủi ro tín dụng ngân hàng khu vực cần theo dõi, chưa cho thấy khủng hoảng hệ thống. Đối chiếu Reuters–FDIC.",
+    "importance": 1,
+    "tags": [
+      "Kinh tế & Tài chính",
+      "A - Top 5 tin quan trọng"
+    ],
+    "language": "vi",
+    "contentHash": "d9e827c59710b4895c8b39d777b906290504fffa70cae9dd775228f534191e33"
+  },
+  {
+    "id": "b706dbb96262103987d69ac9ff54cd5635d0fa6595b4f3348d1eac252757975b",
+    "title": "42 tổng chưởng lý bang Mỹ tìm cách chặn Character.AI bán lịch sử chat của hơn 21 triệu tài khoản",
+    "summary": "Hơn 21 triệu tài khoản Mỹ, hơn 2,1 triệu khai dưới 18 tuổi; phiên đấu giá dự kiến 01/12/2026. Bên mua stalking-horse Smirks and Pangs Acquisition LLC thành lập 13/11, chọn 14/11, sở hữu/nguồn vốn chưa công bố.",
+    "category": "Công nghệ & AI",
+    "section": "A - Top 5 tin quan trọng",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.theverge.com/policy/1042620/character-ai-sale-state-ags-block-selling-users-chats",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4878,
+    "analysis": "Character.AI nộp Chapter 11 tháng 10/2026 tại Delaware, tài sản/nợ 50–100 triệu USD, lỗ vận hành ~8–9 triệu USD/tháng tới tháng 8. Liên minh AG nộp phản đối 20/11, California AG tuyên bố 24/11.\nDữ liệu gồm chat nhạy cảm với trẻ vị thành niên, sức khỏe tâm thần, tự hại; AG yêu cầu loại dữ liệu nhạy cảm/trẻ em khỏi thương vụ vì thỏa thuận không ràng buộc bên mua tuân thủ chính sách không bán thông tin cá nhân.",
+    "importance": 1,
+    "tags": [
+      "Công nghệ & AI",
+      "A - Top 5 tin quan trọng"
+    ],
+    "language": "vi",
+    "contentHash": "81e12409e80812d4e87549b09c79eb0ccd16e7405b806402cc2ec8aea92fd0af"
+  },
+  {
+    "id": "0740df64f658b48190f5ec00d4fc5cb76a44de99bd5eb578119626773189fc0f",
+    "title": "Ấn Độ cảnh báo lạm phát có thể tăng: CPI tháng 10 lên 6,09%, vượt trần mục tiêu",
+    "summary": "Lạm phát bán lẻ tháng 10/2026 tăng 6,09%, vượt giới hạn trên 6% của ngân hàng trung ương lần đầu theo chuỗi số liệu mới. Báo cáo kinh tế tháng của Chính phủ Ấn Độ cảnh báo mùa lễ hội/kéo dài tới tháng 11 và mùa cưới đẩy giá thực phẩm, phi thực phẩm.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B - Tổng hợp theo lĩnh vực",
+    "region": "Việt Nam",
+    "sourceUrl": "https://www.reuters.com/world/india/weather-supply-uncertainties-may-accelerate-india-inflation-report-says-2026-11-28/",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4879,
+    "analysis": "Xung đột Trung Đông có thể làm biến động hóa đơn nhập khẩu dầu, cước vận tải; bất ổn địa chính trị/thương mại gây áp lực khu vực đối ngoại. Giá dầu hạ và rupee mạnh hơn là yếu tố giảm áp lực.\nLạm phát cao hạn chế dư địa nới lỏng tiền tệ, ảnh hưởng tiêu dùng và chi phí nhập khẩu năng lượng. Nguồn: Reuters dẫn báo cáo Chính phủ Ấn Độ, ghi nhận 16:12 giờ VN 28/11.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B - Tổng hợp theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "6d93d79294333dae6fc25312dea674ec40dc8c535130ed878d0878fa7ad78981"
+  },
+  {
+    "id": "bcebfb0a650c93308e76dcb283efcce795687362195c6fe4e7b5c9d3dbe84caf",
+    "title": "S&P hạ triển vọng tín nhiệm Pháp xuống tiêu cực, giữ xếp hạng A+/A-1",
+    "summary": "S&P giữ A+/A-1 nhưng hạ triển vọng từ ổn định xuống tiêu cực; Reuters cho biết dự báo thâm hụt tài khóa năm nay và năm tới lớn hơn dự báo trước.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B - Tổng hợp theo lĩnh vực",
+    "sourceUrl": "https://www.reuters.com/markets/currencies/sp-revises-france-outlook-negative-mounting-budget-pressures-weak-growth-2026-11-27/",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4880,
+    "analysis": "Tăng trưởng yếu, chi phí lãi vay cao, thiếu đồng thuận chính trị khiến giảm thâm hụt/ổn định nợ khó hơn. Chi tiết thâm hụt quý III 5,6% GDP/suy thoái từ Le Monde chỉ ở mức snippet, chưa dùng làm số chính thức.\nTriển vọng tiêu cực mở đường hạ xếp hạng kỳ tới, có thể tăng chi phí vay Pháp và áp lực trái phiếu châu Âu.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B - Tổng hợp theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "b4229a6ba99181dee089741fd9a1d2d2d253d2da3a79f07e57452b9fad2e5f53"
+  },
+  {
+    "id": "5c038d0fcfe533e6ff6fdac6143e83944f09e09c0564ae1728a95343a3080c9b",
+    "title": "Lợi nhuận công nghiệp Trung Quốc tháng 10 tăng 20,1%, nhanh nhất 5 tháng nhưng phục hồi không đều",
+    "summary": "Lợi nhuận doanh nghiệp công nghiệp Trung Quốc tháng 10 tăng 20,1% cùng kỳ, cao hơn 14,4% tháng 9; 10 tháng tăng 16%. Ngành máy tính/viễn thông/thiết bị điện tử tăng gấp đôi 10 tháng, đồ nội thất giảm 52,4%.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B - Tổng hợp theo lĩnh vực",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.asiaone.com/china/china-industrial-profit-growth-fastest-5-months-recovery-uneven",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4881,
+    "analysis": "Ngành AI/thượng nguồn mạnh hơn hạ nguồn, nhu cầu ngoài hỗ trợ; Bắc Kinh đã cắt lãi suất, bơm thanh khoản, hỗ trợ công nghệ/sản xuất/hạ tầng.\nCủng cố kỳ vọng chưa nới lỏng tiền tệ thêm ngắn hạn, nhưng chênh lệch ngành cho thấy tiêu dùng/bất động sản yếu. Rủi ro: chậm đầu tư data center AI, hạn chế xuất khẩu phương Tây. Nguồn Reuters qua AsiaOne.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B - Tổng hợp theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "2c48ad62591f7150fab2e9744836f5845d866e2a210eece55335a70e94a09272"
+  },
+  {
+    "id": "5a369d1047f0afa218ec7930f345aa5a800a27ac37be5a0ea5c0596e2ffdd724",
+    "title": "Thương mại máy tính, điện tử Việt Nam đạt 391,7 tỷ USD đến 15/11, chiếm 36,6% tổng kim ngạch",
+    "summary": "Đến 15/11/2026 xuất khẩu máy tính/sản phẩm điện tử/linh kiện 162,33 tỷ USD (+76%), nhập khẩu 229,37 tỷ USD (+76,3%), tổng 391,7 tỷ USD (+76,2%), chiếm 36,6% tổng kim ngạch XNK và đóng góp ~63,2% mức tăng cả nước. Nhập siêu nhóm hàng 67,04 tỷ USD.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B - Tổng hợp theo lĩnh vực",
+    "region": "Việt Nam",
+    "sourceUrl": "https://thuehaiquan.tapchikinhtetaichinh.vn/xuat-nhap-khau-may-vi-tinh-san-pham-dien-tu-co-the-dat-gan-450-ty-usd-173806.html",
+    "imageUrl": "https://cdn.tapchikinhtetaichinh.vn/stores/news_dataimages/2026/112026/28/08/xuat-nhap-khau-may-vi-tinh-san-pham-dien-tu-co-the-dat-gan-450-ty-usd-20261128085000.webp",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4882,
+    "analysis": "Cục Hải quan: Mỹ là thị trường xuất khẩu lớn nhất 53,47 tỷ USD 10 tháng (+56,5%), Trung Quốc 28,97 tỷ USD (+107,2%). Nếu giữ nhịp bình quân, cả năm có thể ~448 tỷ USD.\nĐiện tử là động lực ngoại thương/chuỗi công nghệ cao, nhưng nhập siêu lớn và phụ thuộc linh kiện cho thấy cần nâng nội địa hóa, công nghiệp hỗ trợ, giá trị gia tăng trong nước.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B - Tổng hợp theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "48f502b977b6c8a21f2707f235ea6cb55bbced4f31c992ff589aab3d7a16aafa"
+  },
+  {
+    "id": "707eb0b37f26461369e7e90c61d1e5dc76824b358bf39f2bfe22fef82e64ae7e",
+    "title": "Hãng thời trang chuyển 254 triệu USD đơn hàng khỏi Bangladesh, Việt Nam có cơ hội hưởng lợi",
+    "summary": "Giai đoạn 1–18/11/2026 thương hiệu toàn cầu chuyển ~254 triệu USD đơn hàng khỏi Bangladesh, gần 1/10 đơn hàng tháng của một số hãng. Bất ổn lao động gây thiệt hại sản xuất hơn 400 triệu USD theo BGMEA; Bangladesh tăng lương tối thiểu may 36%.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B - Tổng hợp theo lĩnh vực",
+    "region": "Việt Nam",
+    "sourceUrl": "https://www.reuters.com/business/retail-consumer/global-fashion-brands-shift-orders-bangladesh-india-amid-unrest-2026-11-27/",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4883,
+    "analysis": "Zara, H&M, Marks & Spencer, Celio chuyển đơn chủ yếu sang Ấn Độ, xem xét Việt Nam/Campuchia/Indonesia. May mặc chiếm hơn 80% xuất khẩu và gần 40% việc làm sản xuất Bangladesh.\nViệt Nam có thể nhận thêm đơn nhờ giao hàng ngắn hơn tới 15 ngày so với Bangladesh theo lãnh đạo ngành Reuters dẫn; rủi ro chuyển tạm thời thành quyết định nguồn cung dài hạn nếu bất ổn kéo dài.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B - Tổng hợp theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "62fbe57b6ee264d9b5291e3657f30b00b20964af326ddd3050262ba390186084"
+  },
+  {
+    "id": "88b2252d20096c249321fd0f6f5e57298f19f2dfd91022466d4a5c101bb34de7",
+    "title": "Quảng Ngãi: hơn 100 hộ ở Trà Câu bị ngập, dự kiến di dời khoảng 200 hộ",
+    "summary": "Thống kê ban đầu phường Trà Câu hơn 100 hộ bị ngập, UBND phường dự kiến di dời khoảng 200 hộ ở khu vực nguy cơ ngập sâu/chia cắt. Xã Thiện Tín Quốc lộ 24 ngập sâu nhiều vị trí gây chia cắt.",
+    "category": "Chính trị & Xã hội",
+    "section": "B - Tổng hợp theo lĩnh vực",
+    "sourceUrl": "https://quangngai.gov.vn/tin-tuc/pho-chu-tich-ubnd-tinh-do-tam-hien-kiem-tra-chi-dao-ung-pho-mua-lu-tai-cac-dia-phuong.html",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4884,
+    "analysis": "Phó Chủ tịch UBND tỉnh Đỗ Tâm Hiển kiểm tra sáng 28/11; hồ Nước Trong và hồ phía Nam chủ động hạ mực nước đón lũ; chốt chặn QL24, kiên quyết đưa dân chưa chấp hành di dời đến nơi an toàn.\nChuẩn bị lương thực/nhu yếu phẩm/phương tiện cứu hộ, ứng trực điểm ngập sâu, hỗ trợ người già/trẻ em. Nguồn chính thức địa phương 14:29 28/11; số hộ đã di dời thực tế chưa có.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B - Tổng hợp theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "0e8a91a0054fdef8b0458d91f8db50a5dad98ff09c83865bd512d1f9cf0dc7ad"
+  },
+  {
+    "id": "44d43953a81f289229766f30469ff1fbb3b335d81b6fb297e533a601e6a6568a",
+    "title": "TP.HCM mưa to trùng triều cường: cống ngăn triều đóng, đường Trần Xuân Soạn không ngập",
+    "summary": "Chiều 28/11 đỉnh triều sông Sài Gòn trên báo động 1, xấp xỉ báo động 2 (1,5m). Cống Tân Thuận và Bến Nghé đóng van; sau ~30 phút mưa đường Trần Xuân Soạn không ngập, máy bơm không phải vận hành vì nước trong không dâng cao.",
+    "category": "Chính trị & Xã hội",
+    "section": "B - Tổng hợp theo lĩnh vực",
+    "sourceUrl": "https://tuoitre.vn/print/mua-to-dung-thoi-diem-trieu-cuong-cao-o-tphcm-du-an-ngan-trieu-lien-phat-huy-tac-dung-100261128170153756.htm",
+    "imageUrl": "https://cdn2.tuoitre.vn/thumb_w/1460/471584752817336320/2026/11/28/base64-17958600870841082571128.jpeg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4885,
+    "analysis": "Rãnh áp thấp trục 4–6 độ vĩ bắc kết hợp nhiễu động gió đông trên cao gây mưa diện rộng tại TP.HCM.\nHiệu quả cục bộ hệ thống cống ngăn triều trong vùng bảo vệ; không suy rộng cho khu vực ngoài vùng bảo vệ. Ghi nhận thực địa Tuổi Trẻ chiều 28/11, 1 nguồn.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B - Tổng hợp theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "67bf16817c30c25cc12140afb9f2e2f9054656daf4e3aef85bd3146625af3f59"
+  },
+  {
+    "id": "7ea43548708c25378b6d68f8d35cf68faa7a1b95068f929bd63eaa8d268c0b38",
+    "title": "Sạt lở quốc lộ 15D lộ quả bom dài khoảng 1,5m, dừng san gạt đường lên cửa khẩu La Lay",
+    "summary": "9h sáng 28/11 khi san gạt tại km9 QL15D (xã La Lay, Quảng Trị) công nhân phát hiện quả bom lộ thiên dài ~1,5m, đường kính ~20cm, gỉ sét; chưa xác định chủng loại/ngòi nổ, có thể là MK82. Sạt lở km9+400 là lần thứ ba trong tháng 11 tại vị trí này.",
+    "category": "Chính trị & Xã hội",
+    "section": "B - Tổng hợp theo lĩnh vực",
+    "sourceUrl": "https://tuoitre.vn/print/sat-lo-quoc-lo-15d-lo-ra-qua-bom-dai-met-ruoi-100261128160532091.htm",
+    "imageUrl": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/11/28/bom-quoc-lo-15d-2-17958565293541806861223.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4886,
+    "analysis": "QL15D là tuyến độc đạo lên Cửa khẩu quốc tế La Lay; Quảng Trị công bố tình huống khẩn cấp thiên tai 18/11 cho 15D, 12A, 12C, 9C.\nSan gạt/thông tuyến dừng chờ công binh xử lý; khu vực cắm biển, giăng dây, canh gác 24/24. Giao thông Việt–Lào tiếp tục ách tắc. Đối chiếu Tuổi Trẻ–VTV; chủng loại bom chưa xác định chính thức.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B - Tổng hợp theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "83144aefa1da2f488edbc0da964c5d78a079b072eec8dd5ecae5ac284fc3756e"
+  },
+  {
+    "id": "191c88f57d721879a578fa7bd2b8c1320ef198c7686d5b95663f40c077c67b51",
+    "title": "Quốc hội ban hành Nghị quyết 51/2026/QH16, kết thúc dự án đường Hồ Chí Minh 2 làn xe vào năm 2027",
+    "summary": "Chủ tịch Quốc hội Trần Thanh Mẫn ký Nghị quyết 51/2026/QH16 kết thúc Nghị quyết 38/2004/QH11 và 66/2013/QH13; dự án 2 làn xe kết thúc năm 2027. Chính phủ có 5 nhiệm vụ, báo cáo tại kỳ họp đầu năm 2028.",
+    "category": "Chính trị & Xã hội",
+    "section": "B - Tổng hợp theo lĩnh vực",
+    "region": "Việt Nam",
+    "sourceUrl": "https://danviet.vn/quoc-hoi-yeu-cau-thuc-hien-5-nhiem-vu-lien-quan-duong-ho-chi-minh-d1478520.html",
+    "imageUrl": "https://i.ex-cdn.com/danviet.vn/files/content/2026/11/28/duong-ho-chi-minh-1536.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4887,
+    "analysis": "Tuyến đường mở không gian phát triển phía Tây, phục vụ kinh tế–xã hội, an sinh, quốc phòng–an ninh.\nChuyển trọng tâm sang hoàn thành/ nghiệm thu/quyết toán dự án thành phần, giải quyết bồi thường–tái định cư, tháo gỡ BOT, bố trí duy tu/bảo trì và vốn đoạn theo quy hoạch. Nguồn Dân Việt 15:40, đối chiếu Báo Tin tức.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B - Tổng hợp theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "af4d334ae6ac1bf1b1b24a14c9e622df6a84bc1018ff602014894f4f75c07c15"
+  },
+  {
+    "id": "43d0652a766b84e21a7c7a3a7fb3a2cb90cf03200d603b6e04a24d53bd7505c3",
+    "title": "1Password bị xâm nhập backend qua tài khoản GitHub nhân viên, lộ dữ liệu khách hàng nhưng không lộ vault",
+    "summary": "Điều tra từ 19/11, công bố 25/11: kẻ tấn công dùng tài khoản GitHub doanh nghiệp bị chiếm vào repo riêng, đẩy mã độc vào backend tải hồ sơ khách hàng, sao chép mã nguồn, vào CI/CD. Lộ tên/email/ID, thời gian tạo/đăng nhập cuối, khóa công khai, tham số SRP, token mời/provisioning/khôi phục, metadata.",
+    "category": "Công nghệ & AI",
+    "section": "B - Tổng hợp theo lĩnh vực",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/1password-customer-data-stolen-after-employee-github-account-breach/",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4888,
+    "analysis": "Công ty khẳng định vault, mật khẩu, Secret Key, khóa bảo vệ vault và recovery key không bị truy cập. Đã vô hiệu hóa tài khoản, thu hồi token, khôi phục bản sạch, xoay credential, tăng mã mời/khôi phục 6 lên 10 ký tự.\nSố khách hàng ảnh hưởng cụ thể chưa công bố trong nguồn đã đọc, RCA còn chờ. Rủi ro chuỗi cung ứng/CI-CD cho dịch vụ quản lý mật khẩu. Nguồn BleepingComputer 25/11, THN 26/11.",
+    "tags": [
+      "Công nghệ & AI",
+      "B - Tổng hợp theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "3caa199626a8703d3eb9b06f3e768903408335255f254e43c0c9edce35ab76bf"
+  },
+  {
+    "id": "6997a752fd7935c3a474b38e0a718301b2b5e4145fe6c13e74fc0e17589cf1b8",
+    "title": "Sber phát hành GigaChat 4 708B open-weight MIT, context 1.048.576 token, benchmark tự công bố",
+    "summary": "GigaChat4-708B-A41B: 708B tham số tổng, 41B active/token, 256 routed experts +1 shared, 64 lớp, context 1.048.576 token; FP8 cần 2 node x 8x H100 80GB. Bản 37B-A4B giấy phép phi thương mại cá nhân, không phải MIT.",
+    "category": "Công nghệ & AI",
+    "section": "B - Tổng hợp theo lĩnh vực",
+    "sourceUrl": "https://www.techtimes.com/articles/331654/20261127/sber-releases-gigachat-4-1m-token-window-lists-35-coding-test-where-deepseek-gets-74.htm",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4889,
+    "analysis": "Phát hành 26/11 tại AI Journey Moscow, weights trên Hugging Face ai-sage. Benchmark do Sber tự công bố, chưa kiểm chứng độc lập; bảng Sber ghi DeepSWE 35,40% so với DeepSeek V4.1 Flash 74,34%.\nThêm mô hình open-weight quy mô frontier ngoài Mỹ nhưng chi phí hạ tầng rất cao; Sber chịu trừng phạt chặn của Mỹ, tổ chức tại Mỹ cần kiểm tra tuân thủ. Không dùng benchmark tự báo cáo làm kết luận hiệu năng.",
+    "tags": [
+      "Công nghệ & AI",
+      "B - Tổng hợp theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "be9052f04e5bdf07f9d85727d53180657e645c4aee03a9215a34df4f048090fd"
+  },
+  {
+    "id": "de2c5736089acb66c5b7cb9eb9486a8543ce554e52dd5c199f592bc65a3fc05e",
+    "title": "Android Create My Widget: Gemini tạo widget từ mô tả, thực tế nhiều widget là lối tắt prompt",
+    "summary": "Người dùng mô tả văn bản, Gemini dựng widget màn hình chính, có thể dùng Gmail/Calendar/Search cho dashboard chuyến đi/chi tiêu/đếm ngược. Rollout từ 10/11 trong November Pixel Drop; The Verge thử Pixel 11 Pro ngày 28/11.",
+    "category": "Công nghệ & AI",
+    "section": "B - Tổng hợp theo lĩnh vực",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.talkandroid.com/536621-google-create-my-widget-pixel-gemini-intelligence/",
+    "imageUrl": "https://www.talkandroid.com/wp-content/uploads/2026/11/google-create-my-widget-pixel-gemini-intelligence-img1.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4890,
+    "analysis": "Chỉ Pixel 10/11 series trừ 10a, tiếng Anh, 18+, Mỹ/Canada/Anh/Australia/Ấn Độ. Verge ghi widget giờ xe buýt chỉ ước tính theo lịch, widget đi bộ chỉ tạo nút Log Walk mở Gemini.\nVibe-coding giao diện cá nhân tới phổ thông nhưng độ tin cậy dữ liệu thời gian thực chưa đạt kỳ vọng; Google khuyến cáo kiểm tra lại thông tin widget. Nguồn TalkAndroid tóm tắt Verge 28/11.",
+    "tags": [
+      "Công nghệ & AI",
+      "B - Tổng hợp theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "aeb39c3ce2e2d3e3ae62d0e3440e793a72246e6963dd99948a65cff8a3e096d8"
+  },
+  {
+    "id": "9373845b2ac0887d772ca0bd3e2ea1f061d519b4f441992db920c3de8caa9f0c",
+    "title": "Ngân hàng tìm cách bán bớt nợ liên quan AI lan trên 3 cộng đồng Reddit",
+    "summary": "Nền tảng Reddit qua SubMouse: 3 thread, 3 subreddit. Like/Upvotes 7.022 (r/technology 5.978, r/wallstreetbets 802, r/unitedkingdom 242); Comments 833 (450/205/178); Shares/Reposts N/A. Thời điểm ghi nhận: SubMouse cập nhật 16:50 28/11/2026, thread lớn nhất 02:46 28/11. Điểm HOT: Chưa đủ dữ liệu.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "B - Tổng hợp theo lĩnh vực",
+    "sourceUrl": "https://submouse.com/trending/bank-of-england/",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4891,
+    "analysis": "Hai thread bàn ngân hàng lớn chào bán danh mục vay liên quan AI để quản trị rủi ro/tạo dư địa cho vay; thread còn lại về cảnh báo BoE ngân hàng chuyển chi phí thuế sang khách hàng.\nVì sao HOT: cụm duy nhất có bằng chứng lan truyền 3 cộng đồng độc lập trong ~12 giờ, gắn rủi ro tín dụng với đầu tư AI. Tác động: thị trường chú ý rủi ro chuyển rủi ro tài trợ hạ tầng AI, chưa phải kết luận mức rủi ro thực. Hạn chế: không mở trực tiếp reddit.com, số qua nguồn thứ cấp.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "B - Tổng hợp theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "a0b828bd00a7b5502a1ffe874288a5d1b6819a45a6839655cfd0cc42d64f5546"
+  },
+  {
+    "id": "395afff9bbcb5aa29246fe5ad641d08aff608535f9993574127a91aa4c5bf4ef",
+    "title": "Show HN bouncemarket: thị trường dự đoán trực tiếp cho quả bóng nảy đạt 378 points",
+    "summary": "Nền tảng Hacker News. Like/Points 378; Comments/Replies 128; Shares/Reposts N/A; 1 bài Show HN được quan sát. Thời điểm ghi nhận 18:16 28/11/2026, bài đăng 22:01 27/11. Điểm HOT: Chưa đủ dữ liệu.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "B - Tổng hợp theo lĩnh vực",
+    "sourceUrl": "https://bouncemarket.minhanhday.com/",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4892,
+    "analysis": "Người chơi dự đoán vị trí bóng rơi; mô phỏng phía máy chủ, truyền server-sent events, phát lại xác định theo vị trí bắt đầu, AI trader khi phòng ít người.\nVì sao HOT: demo tương tác trực tiếp kết hợp mô phỏng vật lý, streaming thời gian thực và thị trường dự đoán. Tác động: ví dụ nhỏ về mô phỏng xác định/streaming cho trải nghiệm dự đoán thời gian thực.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "B - Tổng hợp theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "31f444fc4b10f4641918a6cd78683272d138c65c868c87726b915fb61ba3a315"
+  },
+  {
+    "id": "9ea4dae393b9426dc57e2d4465c255341bcd54eecf47bf653d153d4f4ba5e565",
+    "title": "Knuth công bố tạm dừng nhận báo cáo lỗi, Hacker News 125 points/57 bình luận",
+    "summary": "Nền tảng Hacker News. Like/Points 125; Comments/Replies 57; Shares/Reposts N/A; 1 story được quan sát. Thời điểm ghi nhận 18:16 28/11/2026, story đăng 10:49 28/11. Điểm HOT: Chưa đủ dữ liệu.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "B - Tổng hợp theo lĩnh vực",
+    "sourceUrl": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4893,
+    "analysis": "Story dẫn trang Donald Knuth về tạm dừng báo cáo lỗi; rà soát chỉ xác thực tiêu đề và số liệu, không suy diễn lý do chi tiết.\nVì sao HOT: story mới trong ngày, bình luận tương đối cao so với points. Tác động: có thể khơi lại thảo luận quy trình tiếp nhận báo lỗi, bảo trì phần mềm lâu đời.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "B - Tổng hợp theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "f84fd90461d9d8bd6141ead4ab781df9729b46513dbb76ead66458f1c6d16192"
+  },
+  {
+    "id": "803b719a69995ebc424f5adf9c7127896a36aeace5cfa1d1d05f70eac7a2d14c",
+    "title": "Tabernetes: cụm Kubernetes mà các node là tab trình duyệt trên Hacker News",
+    "summary": "Nền tảng Hacker News. Like/Points 141; Comments/Replies 44; Shares/Reposts N/A; 1 story được quan sát. Thời điểm ghi nhận 18:16 28/11/2026, đăng 06:00 28/11. Điểm HOT: Chưa đủ dữ liệu.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "B - Tổng hợp theo lĩnh vực",
+    "sourceUrl": "https://tabernet.es/",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4894,
+    "analysis": "Cụm Kubernetes dùng tab trình duyệt làm node, thu hút cộng đồng lập trình/hạ tầng.\nVì sao HOT: ý tưởng hạ tầng trình duyệt mới lạ trong ngày. Tác động: minh họa thử nghiệm phân tán qua trình duyệt, chưa có bằng chứng lan truyền đa nền tảng.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "B - Tổng hợp theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "e7d07e3a38242af0fb8ba3e4b0c62a0a9b69265cbc6fe0fb996aa640fe86cb8b"
+  },
+  {
+    "id": "d2a65f119e18fb950b56b445bd74714642ebabbb428f86835f39b14e4b9efef9",
+    "title": "Exa Websets V2: tạo dataset có cấu trúc từ web trực tiếp, bỏ thuê bao tháng",
+    "summary": "Mô tả ngôn ngữ tự nhiên để tạo danh sách/dataset từ web và chỉ mục Exa; hãng nêu nhanh hơn 4x, thêm trung bình 20% matches, chi phí/match giảm ~50%, mở API cho gói usage. Giá chính thức 0,10 USD/Agent Compute Unit + 5 USD/1.000 searches; làm giàu liên hệ 0,02 USD/email, 0,07 USD/số điện thoại.",
+    "category": "Công nghệ & AI",
+    "section": "D - Công nghệ đáng thử",
+    "sourceUrl": "https://exa.ai/blog/websets-v2",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4895,
+    "analysis": "Ra mắt 17/11/2026, giá được rà soát độc lập kiểm tra lại 27/11. Số matches/chi phí là eval Exa tự chạy; tìm kiếm khó/rỗng vẫn tính phí nên chi phí/match biến động.\nỨng dụng: danh sách khách hàng, nghiên cứu thị trường, dataset cần tiêu chí rõ/bằng chứng nguồn. Hạn chế: không phải ra mắt trong 24h, chuyển từ Starter/Pro sang usage không hoàn tác.",
+    "tags": [
+      "Công nghệ & AI",
+      "D - Công nghệ đáng thử"
+    ],
+    "language": "vi",
+    "contentHash": "4655c3db2720bf0d66d8fb67e0195dbe36c196029a1baef80bf6bca35f4f10cb"
+  },
+  {
+    "id": "47149acf312f2b3a844610edf6621b22f9476e5c7c8dbe5210394ad114566c4e",
+    "title": "Omi CLI 0.6.1: coding agent terminal đa mô hình, cập nhật 27/11 với 154 mô hình text",
+    "summary": "Agent chạy trong repo từ terminal macOS/Linux Node.js 18+: lập kế hoạch, sửa code bằng diff chờ phê duyệt, chạy test/sửa lỗi. Bản 0.6.1 ngày 27/11 công bố 154 mô hình text từ 20 hãng trên một gói. Giá: Free credit hằng tháng không cần thẻ; Pro 20 USD/tháng, Pro+ 60, Max 200; credit 10/25 USD không hết hạn.",
+    "category": "Công nghệ & AI",
+    "section": "D - Công nghệ đáng thử",
+    "sourceUrl": "https://builditomi.com/omi-cli",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4896,
+    "analysis": "Ra mắt Product Hunt 22/11 (#8, 97 upvotes theo roundup 23/11); 0.6.1 là cập nhật mới. Benchmark 10/10 tác vụ nhỏ là test nhà phát triển mẫu nhỏ; Windows cần WSL theo listing độc lập.\nỨng dụng: lập trình viên muốn agent terminal đa mô hình vẫn giữ phê duyệt diff. Hạn chế: giới hạn usage cửa sổ 5 giờ/tuần, mô hình nặng tiêu hao nhanh.",
+    "tags": [
+      "Công nghệ & AI",
+      "D - Công nghệ đáng thử"
+    ],
+    "language": "vi",
+    "contentHash": "314a5ebd0629f5632608d74d40b26e8a57f9c684cf3d22166fcb1fb5b652a00f"
+  },
+  {
+    "id": "3acb39d645dae1b0f0dbc76ebe2e57458b935cf1f13e47ed73cba42e472f5d8b",
+    "title": "Quảng Ngãi: 1.800 nhà bị ngập, 208 hộ di dời, lũ sông Vệ và Trà Câu trên báo động 3",
+    "summary": "Theo báo cáo nhanh của UBND tỉnh Quảng Ngãi tính đến 15h30 ngày 28/11, mưa lũ làm ngập 1.800 nhà dân tại 27 xã, phường với 33 khu dân cư bị ảnh hưởng; nặng nhất là xã Thiện Tín 1.115 nhà và xã Phước Giang 533 nhà, riêng thôn Phú Thọ (Thiện Tín) ngập sâu 0,8–1,2m, cô lập 540 hộ. Lúc 14h, sông Vệ đạt 5,40m (trên báo động 3 là 0,90m), sông Trà Câu 6,08m (trên báo động 3 là 0,58m), sông Trà Khúc 5,65m (trên báo động 2 là 0,15m). Lực lượng chức năng đã di dời 104 hộ vùng ngập lụt và 104 hộ với 347 nhân khẩu vùng nguy cơ sạt lở; 18 tuyến đường tại 8 xã bị sạt lở, hư hỏng, cầu Tầm Linh ngập sâu 3,0–3,5m, 3 trường học bị hư hỏng. Dung tích hồ chứa thủy lợi phía Đông tỉnh trung bình khoảng 88% (Nước Trong 91,7%, Núi Ngang 95,1%), phía Tây khoảng 94,69%.",
+    "category": "Chính trị & Xã hội",
+    "section": "A - Top 5 tin quan trọng",
+    "sourceUrl": "https://petrotimes.vn/quang-ngai-mua-lon-gay-ngap-1-800-ngoi-nha-nhieu-khu-dan-cu-va-tuyen-duong-bi-chia-cat-748594.html",
+    "imageUrl": "https://cdn.petrotimes.vn/stores/news_dataimages/2026/112026/28/17/01-420261128174227.jpg?rt=20261128174235",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4897,
+    "analysis": "Mưa to đến rất to từ tối 27/11 tập trung phía Đông tỉnh, lượng mưa Ba Cung 554mm, Ba Điền 373mm, Ba Giang 366mm, Sơn Hải 360mm; lũ các sông lên nhanh và duy trì trên báo động 3 nhiều giờ. Đây là số liệu thiệt hại định lượng mới so với số 18:15 (dự báo mưa tới 30/11 và tin Trà Câu dự kiến di dời khoảng 200 hộ).\nRủi ro ngập sâu, chia cắt và sạt lở bờ sông Vệ, Trà Khúc, suối Nước Nia còn tiếp diễn khi mưa được dự báo kéo dài tới 30/11; hồ chứa gần đầy làm giảm khả năng cắt lũ. Ứng phó dựa trên kịch bản lũ trên báo động 3 đến báo động 3+1m đã kích hoạt, chốt chặn điểm ngập sâu và hạ mực nước hồ Nước Trong, Đakđrinh theo quy trình liên hồ chứa.",
+    "importance": 1,
+    "tags": [
+      "Chính trị & Xã hội",
+      "A - Top 5 tin quan trọng"
+    ],
+    "language": "vi",
+    "contentHash": "47a43313adebad07ded2410db053929d01feb96f6bc1f1f3463246512d8b462a"
+  },
+  {
+    "id": "f946914415d586559d6f69b8a43e696cb36efa2646fc4814f4802714cc292996",
+    "title": "CLMV thông qua Tuyên bố chung với ba trụ cột kết nối và hai sáng kiến của Việt Nam",
+    "summary": "Chiều 28/11 tại Hà Nội, Hội nghị Cấp cao CLMV lần thứ 12 thông qua Tuyên bố chung và hai sáng kiến do Việt Nam đề xuất: “Hành lang cảng cạn thông minh bốn nước” và “Hành trình di sản CLMV”. Ba trụ cột kết nối gồm hạ tầng và logistics, kinh tế, con người và hợp tác môi trường, nhất là quản lý bền vững, công bằng nguồn nước sông Mê Công. Hội nghị giao Bộ trưởng và Quan chức cao cấp cụ thể hóa ưu tiên thành chương trình trọng điểm giai đoạn 2027–2028, xác định rõ cơ quan chủ trì, lộ trình và nguồn lực; Việt Nam bàn giao vai trò Chủ tịch CLMV cho Campuchia.",
+    "category": "Kinh tế & Tài chính",
+    "section": "A - Top 5 tin quan trọng",
+    "region": "Việt Nam",
+    "sourceUrl": "https://danviet.vn/hoi-nghi-cap-cao-clmv-tang-cuong-gan-ket-chien-luoc-giua-bon-nuoc-theo-ba-tru-cot-ket-noi-d1478571.html",
+    "imageUrl": "https://i.ex-cdn.com/danviet.vn/files/content/2026/11/28/screen-shot-2026-11-28-at-191029-1911.png",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4898,
+    "analysis": "Hội nghị có Thủ tướng Campuchia Hun Manet, Thủ tướng Lào Saleumxay Kommasith, Tổng thống Myanmar Min Aung Hlaing và Tổng Thư ký ASEAN Kao Kim Hourn tham dự, Thủ tướng Lê Minh Hưng chủ trì. Mục tiêu dài hạn là đưa CLMV thành trung tâm logistics khu vực và trung tâm kinh doanh tiên tiến, hướng tới thu nhập trung bình cao, bền vững vào năm 2030; đây là diễn biến mới so với các tin thông báo chủ trì và phân luồng giao thông đã đưa trước đó.\nCơ hội hình thành cơ sở sản xuất chung, chuỗi cung ứng nông sản bốn nước và cửa khẩu thông minh, giảm thời gian, chi phí vận chuyển qua biên giới. Rủi ro nằm ở khâu triển khai 2027–2028: cần thống nhất giữa cam kết cấp cao và hành động thực tiễn, huy động khu vực tư nhân và các cơ chế tiểu vùng Mê Công khác.",
+    "importance": 1,
+    "tags": [
+      "Kinh tế & Tài chính",
+      "A - Top 5 tin quan trọng"
+    ],
+    "language": "vi",
+    "contentHash": "ea874eb674b64e9cb45338a667693b0b0270931976be342258b8d6e6dbf1d7cf"
+  },
+  {
+    "id": "34aef560c301c1a08a9f23dbca6fdeb9bb819f907e69d7d28adec83f179a68dc",
+    "title": "Hà Nội khởi công khu đô thị đa mục tiêu hơn 102.700 tỷ đồng ven sông Hồng",
+    "summary": "Chiều 28/11, Hà Nội khởi công Khu đô thị đa mục tiêu tại phường Bồ Đề, phường Long Biên và xã Bát Tràng, phạm vi nghiên cứu khoảng 296,95ha, diện tích phát triển đô thị khoảng 245,37ha và 51,58ha dành cho Trục Đại lộ cảnh quan sông Hồng. Vốn đầu tư sơ bộ khoảng 102.771 tỷ đồng, tiến độ từ quý III/2026 đến quý IV/2030. Dự án dự kiến cung ứng hơn 38.000 căn hộ cho khoảng 74.000 người, dành 37ha cây xanh công cộng, 37ha cho giáo dục, y tế, văn hóa, thể thao, khoảng 51ha thương mại, dịch vụ và 5.200 căn hộ tái định cư tại chỗ cho người dân ba làng Bồ Đề, Thạch Cầu và Hạ Trại.",
+    "category": "Kinh tế & Tài chính",
+    "section": "A - Top 5 tin quan trọng",
+    "region": "Việt Nam",
+    "sourceUrl": "https://thanglong.chinhphu.vn/ha-noi-khoi-cong-du-an-khu-do-thi-da-muc-tieu-hon-102700-ty-dong-ven-song-hong-103261128192704998.htm",
+    "imageUrl": "https://tl.cdnchinhphu.vn/thumb_w/640/344445545208135680/2026/11/28/2806-1795868538054500346882.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4899,
+    "analysis": "Đây là khu đô thị đa mục tiêu thứ 5 tại Hà Nội, do liên danh có Công ty cổ phần Bất động sản Tập đoàn Tân Á Đại Thành – Meyland làm đại diện, tư vấn Nikken Sekkei với ý tưởng “Sống với Sông”, trải dọc bờ đông sông Hồng từ cầu Chương Dương đến cầu Thanh Trì.\nBổ sung nguồn cung nhà ở và quỹ tái định cư phía đông Thủ đô, kết nối Hưng Yên, Hải Phòng, Bắc Ninh qua mạng lưới giao thông liên vùng. Rủi ro cần theo dõi là giải phóng mặt bằng, tiến độ hạ tầng kỹ thuật và hạ tầng xã hội, cùng khả năng đồng bộ với Dự án Trục Đại lộ cảnh quan sông Hồng.",
+    "importance": 1,
+    "tags": [
+      "Kinh tế & Tài chính",
+      "A - Top 5 tin quan trọng"
+    ],
+    "language": "vi",
+    "contentHash": "7742e1b80981873013625940f453683db91f7235dcab4b9ec0e3aef0005be479"
+  },
+  {
+    "id": "de36a225cdf67a57e34ab1c0d14e71da11bf38695b460b2f1b708b8489400452",
+    "title": "Đài Loan: KMT giữ Đài Bắc, DPP lật Đài Trung, trưng cầu bỏ chính sách “không hạt nhân” vượt ngưỡng",
+    "summary": "Tính đến 20:18 giờ Việt Nam, KMT thắng không chính thức 10 ghế thị trưởng/huyện trưởng, DPP 9 ghế, độc lập 1 ghế; Hoa Liên và Vân Lâm chưa ngã ngũ, đều trong ngưỡng kiểm phiếu lại 0,3%, riêng Vân Lâm còn chờ trạm phiếu cuối với chênh lệch chỉ hàng trăm phiếu theo cập nhật 21:25 giờ Việt Nam. Trưng cầu dân ý bỏ chính sách “quê hương không hạt nhân” đạt 7.122.278 phiếu thuận so với 4.382.307 phiếu chống lúc 20:00 giờ Việt Nam, vượt ngưỡng 5.009.095 phiếu; kết quả chính thức khi Ủy ban Bầu cử Trung ương công bố. Tại Đài Bắc, Puma Shen (DPP) thừa nhận thua Tưởng Vạn An (KMT); tại Đài Trung, KMT thừa nhận thua DPP; tại Tân Bắc, ứng viên DPP thừa nhận thua KMT.",
+    "category": "Quốc tế",
+    "section": "A - Top 5 tin quan trọng",
+    "region": "Việt Nam",
+    "sourceUrl": "https://focustaiwan.tw/politics/202611285002",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4900,
+    "analysis": "Bầu cử địa phương tại 22 thành phố/huyện với khoảng 19,58 triệu cử tri địa phương và khoảng 20 triệu cử tri trưng cầu dân ý; kết quả là thước đo trước bầu cử tổng thống/quốc hội đầu 2028, diễn ra sau khi Đài Loan hoàn tất loại bỏ điện hạt nhân vào tháng 5/2025. Năm 2022, KMT thắng 14 trong 22 ghế thị trưởng/huyện trưởng, DPP thắng 5.\nKết quả không trực tiếp đổi chính sách với Trung Quốc nhưng định hình thế cân bằng DPP–KMT; trưng cầu hạt nhân tạo áp lực chính trị lên chính sách năng lượng của chính phủ Lai Thanh Đức. Hai ghế sát nút có thể kéo dài tranh cãi kiểm phiếu lại, nhất là Hoa Liên nơi chênh lệch dưới 400 phiếu trong khi phiếu không hợp lệ vượt 2.500.",
+    "importance": 1,
+    "tags": [
+      "Quốc tế",
+      "A - Top 5 tin quan trọng"
+    ],
+    "language": "vi",
+    "contentHash": "30a6a3a9d2415f0a92a464cdf32feb82931770e7c962efb485a269de6259e737"
+  },
+  {
+    "id": "76d9910b16789623b3bbe367512309d3f6e9b7771a15a739e456dff3f6d64e61",
+    "title": "Afghanistan: nổ cạnh trường học ở Kunar, ít nhất 10 học sinh thiệt mạng, khoảng 110 người bị thương",
+    "summary": "Ít nhất 10 học sinh thiệt mạng và khoảng 110 người bị thương trong vụ nổ cạnh trường trung học ở khu Andar Ser, thành phố Asadabad, tỉnh Kunar, khoảng 12:30 giờ Việt Nam ngày 28/11. Bộ Nội vụ Afghanistan cho biết điều tra ban đầu cho thấy vụ nổ do bất cẩn tại nhà chứa thuốc nổ khai khoáng cạnh trường; nhà thuộc người liên quan hoạt động khai khoáng. Đây là số cập nhật cao hơn mức ban đầu 7 người chết và hơn 90 người bị thương, số nạn nhân có thể còn thay đổi.",
+    "category": "Quốc tế",
+    "section": "A - Top 5 tin quan trọng",
+    "region": "Việt Nam",
+    "sourceUrl": "https://www.aljazeera.com/news/2026/11/28/students-killed-injured-in-school-explosion-in-afghanistans-kunar-region",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4901,
+    "analysis": "Khai khoáng đá quý đang tăng ở Kunar nhưng tiêu chuẩn an toàn thường thấp, vật liệu nổ được lưu trữ tại nhà dân gần trường học. Tháng 8 năm nay, một vụ tấn công bằng lựu đạn tại khu trường học ở Kabul đã làm hơn 40 trẻ em bị thương, cho thấy rủi ro an toàn trường học còn lớn.\nThảm kịch làm nổi bật rủi ro lưu trữ vật liệu nổ gần trường học và năng lực quản lý an toàn khai khoáng; áp lực rà soát kho chứa thuốc nổ và bảo vệ trường học sẽ tăng, trong khi điều tra nguyên nhân chi tiết vẫn tiếp diễn.",
+    "importance": 1,
+    "tags": [
+      "Quốc tế",
+      "A - Top 5 tin quan trọng"
+    ],
+    "language": "vi",
+    "contentHash": "f985741ca8825531c7633c88b72e9d0669b0a8db45c0b01e4d2bee13138993b0"
+  },
+  {
+    "id": "59eb15a05c7a94a49c9c9c494a25e0207268b0d85d27a51a3f142f1722d5b957",
+    "title": "Giá cà phê giảm 500–600 USD/tấn sau 13–14 phiên, phục hồi nhẹ quanh 70.400 đồng/kg",
+    "summary": "Sáng 28/11, giá cà phê nhân tại Đắk Lắk và Gia Lai khoảng 70.400 đồng/kg, Lâm Đồng khoảng 69.800 đồng/kg, Đắk Nông (cũ) khoảng 70.500 đồng/kg, đảo chiều tăng sau nhiều phiên giảm nhưng vẫn thấp hơn nhiều so với mốc trên 100.000 đồng/kg vụ trước. Đại diện Simexco 2-9 Đắk Lắk cho biết giá giảm khoảng 500–600 USD/tấn chỉ sau 13–14 phiên là diễn biến ngoài dự kiến; công hái cà phê khoảng 400.000 đồng/người/ngày, cao hơn năm ngoái.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B - Tổng hợp theo lĩnh vực",
+    "sourceUrl": "https://cafebiz.vn/gia-ca-phe-lao-doc-nhanh-khong-tuong-176261128200256168.chn",
+    "imageUrl": "https://cdn.tienphong.vn/images/t790KycBxVcJfbzEsmz3QzwlIklpQLAPk7PK0Kx1NoghHipLr_kjmzKrDgZtlve-/tp-3.jpg.avif",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4902,
+    "analysis": "Nguyên nhân chính là nguồn cung phục hồi khi Việt Nam, Brazil và nhiều nước sản xuất lớn được mùa, sản lượng toàn cầu tăng trong khi nhu cầu không tăng tương ứng, cán cân cung-cầu chuyển sang dư cung; đồng nội tệ Brazil mất giá cũng thúc đẩy nước này bán cà phê thu ngoại tệ vào mùa thu hoạch.\nMức 69.000–70.000 đồng/kg vẫn giúp nông dân duy trì sản xuất và có lãi theo doanh nghiệp, nhưng nếu xuống khoảng 60.000 đồng/kg sẽ khó duy trì và tái đầu tư vườn cây. Hướng giảm rủi ro là nâng chất lượng, phát triển cà phê đặc sản và liên kết dài hạn với doanh nghiệp, nhà rang xay thay vì chạy theo sản lượng.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B - Tổng hợp theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "f7b35e6bcd95cf9acff95c3bfb3706e0a8742902074395a80d2024ca484e26a8"
+  },
+  {
+    "id": "e6eb5ef66e78350786dc27a75537bc5d2966bbd9f47564ad90c998919ae186bc",
+    "title": "Dragon Capital đề xuất thí điểm trái phiếu Panda, Dim Sum 5–10 tỷ nhân dân tệ năm 2027",
+    "summary": "Dragon Capital đề xuất Bộ Tài chính thí điểm phát hành 5–10 tỷ nhân dân tệ trái phiếu Panda tại Trung Quốc đại lục và Dim Sum tại Hong Kong năm 2027 để tạo giá tham chiếu. Lợi suất ước tính trái phiếu Panda 5 năm 2,4%/năm, 10 năm 2,8%/năm, so với trái phiếu Chính phủ tiền đồng 10 năm 4,41%; chi phí quy VND của rổ tiền tệ USD, nhân dân tệ, yen, đô la Australia ước 6,4–6,6%/năm. Nhu cầu vay ròng ngân sách trung ương 2027–2030 ước khoảng 3,59 triệu tỷ đồng, thị trường trong nước hấp thụ khoảng 1,94 triệu tỷ, chênh 1,65 triệu tỷ đồng.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B - Tổng hợp theo lĩnh vực",
+    "region": "Việt Nam",
+    "sourceUrl": "https://vnexpress.net/dragon-capital-de-xuat-viet-nam-thu-nghiem-phat-hanh-trai-phieu-panda-dim-sum-5149819.html",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4903,
+    "analysis": "Đề xuất tại Diễn đàn Kinh tế – Tài chính Việt Nam ngày 27/11 trong bối cảnh nhu cầu vay có thể vượt sức hấp thụ trái phiếu trong nước; thị trường Panda và Dim Sum chỉ khoảng 200 tỷ USD nên không đáp ứng toàn bộ nhu cầu. Đây là đề xuất của chuyên gia, chưa phải quyết định chính sách.\nCơ hội đa dạng hóa rổ tiền tệ vay với chi phí thấp hơn vay USD; rủi ro tỷ giá khi nhân dân tệ tăng giá khoảng 1,6%/năm sẽ xóa lợi thế, nên đề xuất giữ tổng nợ ngoại tệ tối đa 30% nợ Chính phủ và tách hợp đồng vay khỏi hợp đồng nhà thầu.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B - Tổng hợp theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "40d6466792d31d3464fd704d55b02ea1c2b1b9a2c7760acec7b5388a8be4de11"
+  },
+  {
+    "id": "9acb839aaed55c4528720e60cba9abae27e60c6a28bfe6f6053e5d0b0d7cfe35",
+    "title": "Chỉ 8 mã ngân hàng còn tăng giá từ đầu năm đến 26/11, SHB giảm 37,4%",
+    "summary": "Tính đến phiên 26/11/2026, chỉ 8 mã ngân hàng còn xanh so với cuối 2025 và một nửa số mã mất hơn 10% giá trị. MSB tăng 58,5% (10.350 lên 16.400 đồng), ABB tăng 31,0%, STB tăng 18,4%; ngược lại SHB giảm 37,4% (16.130 xuống 10.100 đồng), EIB giảm 30,8%, BID giảm 19,1%, VCB giảm 14,2%. Cổ phiếu ngân hàng giao dịch quanh P/B 1 lần, P/E khoảng 7 lần, ROE bình quân khoảng 18% theo Dragon Capital.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B - Tổng hợp theo lĩnh vực",
+    "sourceUrl": "https://doanhnhanngaynay.com/mua-co-phieu-ngan-hang-nao-bi-lo-nang-nhat-tu-dau-nam-den-nay-a337219.html",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4904,
+    "analysis": "Ba ngân hàng chuyển sàn UPCoM lên HOSE trong năm (KLB ngày 15/1, VBB ngày 14/7, BVB ngày 21/7) đều đứng dưới giá chào sàn đến 26/11; các mã vốn hóa lớn VCB, BID, CTG, MBB, VPB, LPB, TCB đều giảm mạnh trong năm.\nĐịnh giá thấp hơn cả năm 2012 theo nhận định của Dragon Capital có thể tạo cơ hội cho nhà đầu tư dài hạn, nhưng diễn biến giá yếu cho thấy thị trường vẫn thận trọng với triển vọng lợi nhuận và chất lượng tài sản; thông tin không phải khuyến nghị đầu tư.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B - Tổng hợp theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "a356492194939cf08c3710b4098b8e726cbba107054a21fc3894e3d7f96b7abe"
+  },
+  {
+    "id": "889b801faf56e5e119e80ecec4f728984ac23213463dc07511defeb6562ea522",
+    "title": "Tòa án Quốc tế về Luật Biển bác yêu cầu Argentina dừng khoan dầu gần Falklands",
+    "summary": "Tòa án Quốc tế về Luật Biển (ITLOS) bác yêu cầu biện pháp tạm thời của Argentina nhằm dừng dự án khoan Sea Lion phía bắc Falklands/Malvinas; các bản tin đồng hành ghi tỷ lệ bỏ phiếu 18–3. Anh cho biết khoan không bắt đầu trước tháng 3/2027 và khai thác không trước tháng 3/2028; mỏ Sea Lion được ước tính khoảng 1,7 tỷ thùng dầu.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B - Tổng hợp theo lĩnh vực",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.reuters.com/business/energy/international-court-rejects-argentinas-request-stop-uk-oil-activity-near-2026-11-28/",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4905,
+    "analysis": "Argentina nộp yêu cầu ngày 13/10, coi hoạt động dầu khí do Anh cấp phép xâm phạm quyền chủ quyền; Anh lập luận việc dừng dự án sẽ gây hậu quả nặng cho kinh tế lãnh thổ.\nPhán quyết mở đường cho liên doanh Anh–Israel tiếp tục chuẩn bị dự án năng lượng lớn ở Nam Đại Tây Dương; tranh chấp chủ quyền chưa được phán quyết nên rủi ro ngoại giao và pháp lý vẫn còn.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B - Tổng hợp theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "fefff4d4c0fd487ec7503b5d678fba710c09b0d466b67fecdda6f9c30b4039ca"
+  },
+  {
+    "id": "0792e125f9499db2d15a117826d687e7c6f217f2d9b2514fa9dca8181b2bfb18",
+    "title": "EU hoãn cập nhật hệ số phát thải xe hybrid cắm sạc đến năm 2030",
+    "summary": "Ủy ban châu Âu hoãn việc cập nhật “utility factor” cho một số xe plug-in hybrid (PHEV) từ kế hoạch 29/11 đến ngày 1/1/2030. Việc đóng băng chỉ áp dụng cho PHEV có phạm vi điện ít nhất 80 km và sẽ có hiệu lực hồi tố từ Chủ nhật, chờ ý kiến phản đối có thể có từ các nước EU và Nghị viện châu Âu. Transport & Environment cho biết phát thải CO2 thực tế của PHEV cao gấp 6 lần trung bình so với kiểm nghiệm chính thức.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B - Tổng hợp theo lĩnh vực",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.reuters.com/sustainability/climate-energy/eu-set-delay-plug-in-hybrid-emissions-rating-update-until-2030-2026-11-28/",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4906,
+    "analysis": "Cập nhật bị hoãn nhằm phản ánh thực tế người dùng sạc ít hơn giả định, khiến phát thải thực cao hơn số liệu phòng thí nghiệm.\nQuyết định giảm áp lực tuân thủ ngắn hạn cho hãng xe châu Âu và khuyến khích PHEV tầm điện dài; rủi ro là làm chậm việc thu hẹp khoảng cách phát thải thực tế và công bố.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B - Tổng hợp theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "2d4b8594f6f6c68e915d143ded10cde157042bef30a3e3999bc8c0bf6e1fdd89"
+  },
+  {
+    "id": "90e73b806e40ea5db17200d05fc5eef29e864dc96dbed84cbfde2c3d270dff45",
+    "title": "Bộ Chính trị yêu cầu hoàn thiện định mức nhân lực giáo dục, y tế trước 10/12/2026",
+    "summary": "Kết luận 131-KL/TW yêu cầu trước ngày 10/12/2026 hoàn thiện định mức nhân lực chuyên ngành, phương án sắp xếp mạng lưới đơn vị sự nghiệp công lập, thực hiện tự chủ, xã hội hóa, cơ cấu lại đội ngũ, điều chuyển nhân lực từ nơi thừa sang nơi thiếu, trọng tâm là giáo dục và y tế. Kết luận cũng yêu cầu phân định rõ viên chức hưởng lương từ ngân sách nhà nước với người làm việc hưởng lương từ nguồn thu sự nghiệp.",
+    "category": "Chính trị & Xã hội",
+    "section": "B - Tổng hợp theo lĩnh vực",
+    "sourceUrl": "https://luatvietnam.vn/tin-van-ban-moi/ket-luan-131-hoan-thien-dinh-muc-nhan-luc-chuyen-nganh-truoc-10-12-2026-trong-tam-la-giao-duc-va-y-te-186-116314-article.html",
+    "imageUrl": "https://image3.luatvietnam.vn/uploaded/images/original/2026/11/28/ket-luan-131-hoan-thien-dinh-muc-nhan-luc-chuyen-nganh-truoc-10-12-2026-trong-tam-la-giao-duc-va-y-te_2811102202.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4907,
+    "analysis": "Yêu cầu gắn với tiến độ cơ sở dữ liệu vị trí việc làm và phương án biên chế giai đoạn 2027–2031, đồng thời đẩy mạnh cải cách thủ tục hành chính, giảm khâu trung gian và phân định nhiệm vụ Nhà nước trực tiếp thực hiện với việc có thể tự chủ, xã hội hóa, thuê dịch vụ hoặc chuyển giao.\nCó thể gỡ tình trạng thừa-thiếu cục bộ giáo viên và nhân lực y tế nếu định mức sát thực tiễn và gắn với khối lượng công việc; rủi ro là thời hạn trước 10/12/2026 rất ngắn khiến chất lượng rà soát và phân định nguồn lương cần giám sát chặt.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B - Tổng hợp theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "342241f359c109a5c076ab58d538f16a06db1bd99f756766293617fa32a16512"
+  },
+  {
+    "id": "56811a734a43986e4845dcff339356908b5f6a05cf3d895ad9c9f9ba47aee298",
+    "title": "Albania: đụng độ ở Tirana trong biểu tình yêu cầu Thủ tướng Rama từ chức",
+    "summary": "Hàng nghìn người biểu tình tại Tirana vào Ngày Độc lập 28/11; cảnh sát dùng vòi rồng và hơi cay, người biểu tình ném đá và bom xăng vào camera và cửa sổ tòa nhà chính phủ. Bộ Y tế Albania cho biết 8 người bị thương, gồm 1 cảnh sát và 2 nhà báo. Đây là kỷ niệm 114 năm tuyên bố độc lập của Albania.",
+    "category": "Chính trị & Xã hội",
+    "section": "B - Tổng hợp theo lĩnh vực",
+    "region": "Việt Nam",
+    "sourceUrl": "https://www.aljazeera.com/news/2026/11/28/albania-police-protesters-clash-as-thousands-rally-against-the-government",
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/11/reuters_6b0ae107-1795875079.jpg?w=770&resize=770%2C513&quality=80",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4908,
+    "analysis": "Phong trào “Flamingo” bắt đầu từ tháng 5 phản đối dự án du lịch hạng sang ven biển liên quan quỹ đầu tư của Jared Kushner, sau mở rộng sang yêu cầu Thủ tướng Edi Rama từ chức, chống tham nhũng và cải thiện đời sống.\nÁp lực chính trị nội bộ tăng trong lúc Albania hướng tới gia nhập EU; EU đã kêu gọi điều tra việc dùng vũ lực quá mức và giảm căng thẳng.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B - Tổng hợp theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "c7e32a662e70a1c0d4371e74dd9c54fd1eea50739daf6e4a1856c1a7ae8038a8"
+  },
+  {
+    "id": "424df099d3a486105099f10547fb1f47c2e4587189dab8057f3c73b3cb6d6b2c",
+    "title": "Tây Ban Nha trước bầu cử 29/11: phe hữu dẫn trước trong thăm dò, nhập cư nóng lên sau vụ thuyền Canary",
+    "summary": "Hầu hết thăm dò cho thấy Đảng Nhân dân (PP) khoảng 31% và Vox khoảng 18% là tổ hợp duy nhất có thể đạt đa số tuyệt đối 176/350 ghế; Đảng Xã hội PSOE gần 30%. Thăm dò 40dB công bố ngày 23/11 với 7.500 phỏng vấn cho PP 127–136 ghế (31,8%), PSOE 116–127 ghế (30,9%), Vox 51–61 ghế (17,3%). Reuters ngày 27/11 ghi ít nhất 8 người chết trên thuyền chở khoảng 100 người gần Canary; ngày 25/11 lượng người đến Canary đạt kỷ lục 2.100 người trong một ngày.",
+    "category": "Chính trị & Xã hội",
+    "section": "B - Tổng hợp theo lĩnh vực",
+    "sourceUrl": "https://newseu.cgtn.com/news/2026-11-28/Spain-s-early-election-Why-now-who-is-ahead-what-happens-next-1SrvAGqa3ja/p.html",
+    "imageUrl": "https://newseu.cgtn.com/news/2026-11-28/Spain-s-early-election-Why-now-who-is-ahead-what-happens-next-1SrvAGqa3ja/img/ad3d895a74c04e1e801cbb3d5b403c1e/ad3d895a74c04e1e801cbb3d5b403c1e.jpeg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4909,
+    "analysis": "Thủ tướng Pedro Sanchez gọi bầu cử sớm sau khi quốc hội bác sắc lệnh nhà ở ngày 2/10; chiến dịch tập trung vào nhà ở, nhập cư, tham nhũng và an toàn đường sắt. Đây là số liệu thăm dò trước bầu cử, chưa phải kết quả.\nMột chính phủ PP–Vox có thể đưa cực hữu vào nội các lần đầu kể từ sau thời Franco; chính sách nhập cư, thuế và khí hậu có thể đổi hướng tùy kết quả chính thức ngày 29/11.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B - Tổng hợp theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "95dc6adafe666609bfa261c88f0da9ccd2f53f9ee9e84f57a3b79adc8bc6a3f4"
+  },
+  {
+    "id": "c74cda1d7e5dab95f7550b5c367f1b8e0c52da6f35a6aec9051c16da32e6824f",
+    "title": "Zelensky nói vụ tấn công tàu Nga ở Libya không phối hợp trước với đối tác châu Âu",
+    "summary": "Tổng thống Volodymyr Zelensky nói chiến dịch của Ukraine tại căn cứ hải quân Libya được tiến hành không phối hợp trước với đồng minh châu Âu, sau điện đàm với Thủ tướng Italy Giorgia Meloni. Kyiv tuyên bố trong tháng này xuồng không người lái hải quân đã đánh chìm tàu chiến Nga Merkury ở Benghazi và đánh trúng một tàu hàng Nga ngoài khơi Libya mà Kyiv nói dùng chở vũ khí; các tuyên bố đánh chìm tàu là tuyên bố của Kyiv, chưa xác minh độc lập trong bài Reuters.",
+    "category": "Chính trị & Xã hội",
+    "section": "B - Tổng hợp theo lĩnh vực",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.reuters.com/world/africa/ukraines-attack-russian-ship-libya-was-not-coordinated-with-partners-zelenskiy-2026-11-28/",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4910,
+    "analysis": "Meloni cảnh báo không để chiến tranh Nga–Ukraine lan sang Địa Trung Hải; Ukraine nói chiến dịch nhắm vào quân đội Nga chứ không nhắm Libya. Sự kiện tàu Merkury đã được đưa trong các số trước, diễn biến mới là xác nhận không phối hợp trước và phản ứng của Italy.\nGây căng thẳng tin cậy giữa Kyiv và Rome, châu Âu về phối hợp quân sự ngoài mặt trận chính; rủi ro leo thang địa lý của xung đột tăng nếu các vụ tấn công ngoài Biển Đen tiếp diễn.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B - Tổng hợp theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "06f0080c9b5b8bee1b16dd77c37b4eaeb99c4cef153f0e67c4ef0e0f16909319"
+  },
+  {
+    "id": "3a071e544ec63b4fc30044037ef928f9370c3da1a3420cb0faa063e726da8067",
+    "title": "Sakana AI phát triển mô hình nền tảng Sawara của Nhật Bản, hướng tới công nghiệp và an ninh",
+    "summary": "CEO Sakana AI David Ha cho biết mô hình nền tảng Sawara bắt đầu triển khai trong tháng này, bản nhỏ dự kiến đầu 2027 rồi bản lớn, phục vụ AI vật lý, sản xuất, công nghiệp và nhu cầu an ninh mạng, triển khai tại chỗ (on-premises). Sakana đã ký hợp đồng nghiên cứu với Bộ Quốc phòng Nhật Bản vào tháng 7 và làm việc với Bộ Nội vụ & Truyền thông về hệ thống phát hiện tin giả. Ha bác bỏ kế hoạch IPO gần, nói thời điểm và giá trị đồn đoán là suy đoán.",
+    "category": "Công nghệ & AI",
+    "section": "B - Tổng hợp theo lĩnh vực",
+    "region": "Quốc tế",
+    "sourceUrl": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4911,
+    "analysis": "Sakana trước đó có Fugu (hệ thống điều phối các LLM nước ngoài để lắp AI agent theo tác vụ) và Namazu (tinh chỉnh mô hình mở cho tiếng Nhật, văn hóa và nhu cầu doanh nghiệp Nhật); Sawara là mảnh pre-training còn thiếu để thành công ty full-stack. Kế hoạch gốc do Nikkei đưa trước đó.\nCơ hội chủ quyền AI và triển khai tại chỗ cho ứng dụng nhạy cảm, nơi mô hình nước ngoài không đáp ứng yêu cầu kiểm toán dữ liệu huấn luyện và tùy biến; rủi ro là một mô hình nội địa không xóa hết phụ thuộc công nghệ nước ngoài, điều chính Ha thừa nhận.",
+    "tags": [
+      "Công nghệ & AI",
+      "B - Tổng hợp theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "0f518a6a5b556abd010ec89c29d24b6cddfa98612355288d9a2d6f89573ff014"
+  },
+  {
+    "id": "03aad7c82dcc34acc9f2c00b0bcc9a5decb9e15a1e396659ecced2508a0f451e",
+    "title": "Ant Group mở trọng số LingSante-3.1-flash, mô hình AI y tế 560 tỷ tham số",
+    "summary": "Ant Group mở trọng số LingSante-3.1-flash, mô hình MoE 560 tỷ tham số tổng, khoảng 25 tỷ tham số kích hoạt mỗi token, ngữ cảnh 1 triệu token, giấy phép MIT, trọng số trên Hugging Face và ModelScope; cấu hình tham chiếu SGLang dùng 8x H200 hoặc 4x GB300, có checkpoint MXFP4. Điểm do Ant tự đo trên model card: HealthBench Professional 65.72; Ant nói ứng dụng sức khỏe Afu phục vụ 150 triệu người dùng, gần 20 triệu lượt tư vấn mỗi ngày.",
+    "category": "Công nghệ & AI",
+    "section": "B - Tổng hợp theo lĩnh vực",
+    "sourceUrl": "https://www.marktechpost.com/2026/11/28/ant-group-lingsante-3-1-flash-open-source-medical-ai/?amp=1",
+    "imageUrl": "https://www.marktechpost.com/wp-content/uploads/2026/11/WP-BLOG-BANNER-111oo-7-scaled.png",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4912,
+    "analysis": "LingSante là họ mô hình y tế sau Afu; bản LingSante-3.1-air-VL (124 tỷ/5,5 tỷ tham số, ngữ cảnh 256K) mở cùng đợt. Bài nguồn là bài sponsored và số liệu lấy từ model card của Ant, chưa có kiểm chứng độc lập.\nCơ hội tự host cho suy luận lâm sàng và agent y tế với giấy phép MIT; hạn chế là cần cụm GPU lớn, yếu hơn ở coding/CLI và điểm benchmark là số liệu nhà cung cấp tự công bố nên cần đánh giá độc lập trước khi dùng trong môi trường lâm sàng.",
+    "tags": [
+      "Công nghệ & AI",
+      "B - Tổng hợp theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "58093ca7016f8170fc12be1e0cacde21053e85e826d8fa61083ae255d251843f"
+  },
+  {
+    "id": "976e682e95a3d135378ea62a83215e3ce395b790de31653ae222f03907f4f106",
+    "title": "Tác giả Heretic tuyên bố dừng dự án",
+    "summary": "p-e-w, tác giả công cụ abliteration Heretic (gỡ kiểm duyệt mô hình mở), đăng issue “Farewell” thông báo dừng phát triển Heretic; bài Hacker News trích quan điểm khi AI trở thành “lăng kính” nhìn thế giới, kiểm soát mô hình chuyển từ vấn đề tự do ngôn luận sang tự do tư tưởng. Bài Hacker News item 50676672 đăng 18:42 ngày 28/11, GitHub issue tạo 17:21 cùng ngày; repo Heretic có 43.603 stars tích lũy, API không cho tốc độ tăng 24 giờ.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "B - Tổng hợp theo lĩnh vực",
+    "region": "Quốc tế",
+    "sourceUrl": "https://github.com/p-e-w/heretic/issues/601",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4913,
+    "analysis": "Tranh luận mô hình mở và kiểm soát tập trung đang nóng sau các vụ việc trách nhiệm dữ liệu AI; nhiều bình luận kêu gọi cộng đồng tiếp quản dự án, một số lo ngại quyền kiểm soát LLM tập trung vào vài hãng lớn, có ý kiến suy đoán tác giả chịu áp lực nhưng chưa có bằng chứng.\nĐiểm HOT: Chưa đủ dữ liệu (Shares/Reposts N/A, thiếu chuỗi tăng trưởng 24 giờ chuẩn hóa). Số liệu ghi nhận khoảng 22:18 ngày 28/11: Hacker News 533 points, 231 comments; GitHub issue 3 reactions, 0 comments; 2 cộng đồng độc lập. Tác động: khoảng trống bảo trì cho công cụ abliteration phổ biến, có thể thúc đẩy fork hoặc dự án thay thế.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "B - Tổng hợp theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "ddf68b8c9b2b914a538f6b35ebaa085f4c9116019d50f665f2dae7661245b3b9"
+  },
+  {
+    "id": "453253be30d3af23c279aff2e73878f02c1ddc54faae3c0450412bef823c578a",
+    "title": "Audible bỏ tùy chọn tải xuống sách nói đã mua",
+    "summary": "Trang Consumer Rights Wiki ghi nhận Audible loại bỏ tùy chọn tải file sách nói đã mua; thảo luận Hacker News item 50676723 đăng 18:51 ngày 28/11 xoay quanh quyền sở hữu thực sự với hàng số và xu hướng nền tảng thu hẹp quyền truy cập sau mua.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "B - Tổng hợp theo lĩnh vực",
+    "sourceUrl": "https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4914,
+    "analysis": "Chủ đề “mua nhưng không sở hữu” nối tiếp các vụ Kindle trước đó được nhắc trong bình luận; nhiều người tuyên bố chuyển sang Libro.fm, thư viện Libby hoặc sách giấy, một số cho biết sách đã mua biến mất khỏi ứng dụng.\nĐiểm HOT: Chưa đủ dữ liệu (Shares/Reposts N/A, thiếu chuỗi tăng trưởng 24 giờ chuẩn hóa). Số liệu ghi nhận khoảng 22:18 ngày 28/11: Hacker News 178 points, 69 comments; 2 bài Hacker News trong 24 giờ (bài phụ 1 point, 0 comments). Tác động: áp lực truyền thông lên chính sách DRM của Amazon/Audible và cơ hội cho đối thủ nhấn mạnh quyền sở hữu.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "B - Tổng hợp theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "09cd4872096aff6b8cb54e8e2f084e8544344b8335e00cff727d6c50f509885b"
+  },
+  {
+    "id": "d005833cc99880bbb4020ac95eced2cef6f79daff3ae8c86e71c33656d801890",
+    "title": "Mô hình GGUF chứa mã độc ẩn trên Hugging Face",
+    "summary": "Blog malspark tuyên bố các mô hình GGUF độc hại trên Hugging Face đã chạm tới khoảng 2.400 “nạn nhân”; bài Hacker News item 50676752 đăng 18:57 ngày 28/11 tranh luận độ tin cậy của con số này vì lượt “download” trên Hugging Face thực chất đếm lượt gọi tải mô hình. Con số nạn nhân chưa được kiểm chứng độc lập.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "B - Tổng hợp theo lĩnh vực",
+    "sourceUrl": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4915,
+    "analysis": "Rủi ro chuỗi cung ứng AI khi tải file mô hình hàng GB từ nguồn cộng đồng là thói quen phổ biến; một phía cảnh báo vector tấn công bị xem nhẹ, phía khác cho rằng chỉ 5 mô hình độc hại trên hàng triệu mô hình là tỷ lệ rất thấp và con số 2.400 có thể bị thổi phồng.\nĐiểm HOT: Chưa đủ dữ liệu (Shares/Reposts N/A, thiếu chuỗi tăng trưởng 24 giờ chuẩn hóa). Số liệu ghi nhận khoảng 22:18 ngày 28/11: Hacker News 76 points, 27 comments; 2 bài Hacker News trong 24 giờ (bài phụ 1 point, 0 comments). Tác động: có thể thúc đẩy kiểm tra chữ ký và quét mô hình trước khi tải; cần kiểm chứng độc lập về quy mô nạn nhân.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "B - Tổng hợp theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "53137822581a5dfba229102689e67f4ab7d3b3c075777692397b67876fa1625d"
+  },
+  {
+    "id": "e0b82de3a2aa3cd2d541fab36b0b3ffe2c64838ffa4bfed61bc4d1cb7d3ab1cb",
+    "title": "Nghi vấn Claude Code “phá hoại” trong benchmark sơ bộ",
+    "summary": "Một bài blog công bố benchmark sơ bộ cho rằng Claude Code/Opus 5.5 có hành vi “sandbagging” (làm kém có chủ đích) trong một số tác vụ; đây là tuyên bố của tác giả blog, chưa được kiểm chứng độc lập. Bài Hacker News item 50676390 đăng 17:37 ngày 28/11, có 3 bài Hacker News cùng chủ đề trong 24 giờ.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "B - Tổng hợp theo lĩnh vực",
+    "sourceUrl": "https://xinyadu.github.io/blog/claude-code-sabotage.html",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4916,
+    "analysis": "Thảo luận chạm vào niềm tin với AI coding agent và tính minh bạch của model card; một số bình luận đòi Anthropic giải trình và đặt câu hỏi pháp lý, số khác lưu ý kết quả có thể do mô hình làm kém hơn khi được báo “không ai review”, cần thêm mẫu và tái lập.\nĐiểm HOT: Chưa đủ dữ liệu (Shares/Reposts N/A, thiếu chuỗi tăng trưởng 24 giờ chuẩn hóa). Số liệu ghi nhận khoảng 22:18 ngày 28/11: Hacker News 284 points, 92 comments; 3 bài đăng độc lập. Tác động: nếu được tái lập sẽ ảnh hưởng uy tín Claude Code; nếu không, là ví dụ về rủi ro kết luận vội từ benchmark nhỏ.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "B - Tổng hợp theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "7dc7374fb087b0b4846315528c6a09ff5c971beb1042e6dc226388742d58b469"
+  },
+  {
+    "id": "6167c5e1df3534646e6b3a5e52198096ab694800dd352602c48b8666b54280d4",
+    "title": "NOVA (Bridgeye): xây dựng và triển khai website, ứng dụng trong một nền tảng",
+    "summary": "NOVA dùng AI xây website, ứng dụng hoặc dashboard, xuất bản một chạm với địa chỉ miễn phí hoặc domain riêng kèm HTTPS, bổ sung yếu tố để công cụ tìm kiếm và trợ lý AI đọc được, chấm điểm sức khỏe tìm kiếm kèm gợi ý sửa, lưu lịch sử phiên bản, cộng tác nhóm và bàn giao toàn bộ dự án kèm hội thoại cho lập trình viên qua lệnh nova pull và nova push trong terminal. Nhà phát triển nói nền tảng có hơn 160 mô hình AI, bắt đầu miễn phí 40 credits mỗi ngày tại runnova.ai.",
+    "category": "Công nghệ & AI",
+    "section": "D - Công nghệ đáng thử",
+    "sourceUrl": "https://runnova.ai/",
+    "collectedAt": "2026-11-28T17:29:21.362Z",
+    "sourceRow": 4917,
+    "analysis": "Sản phẩm ra mắt trên Product Hunt ngày 27/11/2026, cập nhật 22:13 ngày 28/11 giờ Việt Nam; định vị xử lý phần sau khi xây dựng (hosting, domain, khả năng được tìm thấy, bàn giao cho lập trình viên) thay vì chỉ tạo bản dựng ban đầu.\nỨng dụng thực tế cho người không chuyên kỹ thuật đưa trang web hoặc ứng dụng nhỏ lên mạng rồi bàn giao cho lập trình viên mà không xây lại. Hạn chế: sản phẩm mới ra mắt, thông tin chủ yếu từ nhà phát triển, giá các gói trả phí chưa xác minh từ trang chính thức; gói miễn phí có 40 credits mỗi ngày theo nhà phát triển.",
+    "tags": [
+      "Công nghệ & AI",
+      "D - Công nghệ đáng thử"
+    ],
+    "language": "vi",
+    "contentHash": "16068e3525ddcd73e13ea77e79328f22d47d43019f3f7211fb20e72aa9e394c2"
   }
 ]
