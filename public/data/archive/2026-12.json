@@ -13022,5 +13022,845 @@
     ],
     "language": "vi",
     "contentHash": "5fee544fcd0bd6311169a7fb3d71440c31b8b1e00e313d4cc8aee3f7a3c3445d"
+  },
+  {
+    "id": "262fcad1024f292be2f2aa002442bf2f6e82d5a19808ffadd1c3167a81d93092",
+    "title": "Việt Nam vận hành Sàn dữ liệu quốc gia, NDAChain và thử nghiệm VnUID",
+    "summary": "Chiều 05/12 tại Hà Nội, Bộ Công an công bố vận hành Sàn dữ liệu quốc gia, nền tảng chuỗi khối NDAChain của Trung tâm Dữ liệu quốc gia và vận hành thử nghiệm VnUID (định danh, xác thực, truy xuất nguồn gốc sản phẩm). Sàn tạo môi trường để cơ quan, tổ chức, doanh nghiệp và cá nhân giao dịch dữ liệu, sản phẩm và dịch vụ dữ liệu, có môi trường thử nghiệm an toàn để đánh giá chất lượng dữ liệu trước giao dịch. VnUID gắn mỗi sản phẩm một mã định danh duy nhất, người dân quét mã QR kiểm tra nguồn gốc; thông tin truy xuất lưu vết trên NDAChain. Bộ Công an phấn đấu triển khai đấu giá dữ liệu trong quý III/2027 khi đủ điều kiện và báo cáo kết quả bước đầu trong quý I/2027; quá trình nghiên cứu, thử nghiệm kéo dài 17 tháng từ 04/07/2025.",
+    "category": "Kinh tế & Tài chính",
+    "section": "Phần A",
+    "region": "Việt Nam",
+    "sourceUrl": "https://vietnamnet.vn/bo-cong-an-van-hanh-san-du-lieu-quoc-gia-thu-nghiem-vnuid-2582250.html",
+    "imageUrl": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/5/1796462835379-2251743894530022082-g4345635702709323955-424269e3e92a87994768e2fb5f5b8d02-1570.jpg?width=260&s=7hXFqVUYj4mPaoI6UGKD3w",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5841,
+    "analysis": "Sự kiện thực thi Luật Dữ liệu và chuẩn bị Nghị định 372/2026/NĐ-CP về truy xuất nguồn gốc có hiệu lực từ 01/01/2027. Ba nền tảng bổ trợ nhau: sàn giao dịch, chuỗi khối kiểm chứng và định danh sản phẩm, hướng tới minh bạch hóa thông tin, chống hàng giả và gian lận thương mại.\nTạo hạ tầng cho kinh tế dữ liệu, giảm chi phí tìm kiếm và xác minh dữ liệu, hỗ trợ truy xuất nguồn gốc hàng hóa. Rủi ro cần quản trị gồm bảo vệ dữ liệu cá nhân, xung đột lợi ích, định giá dữ liệu và chi phí tuân thủ của doanh nghiệp. Nguồn: VietnamNet, đăng 17:07 ngày 05/12/2026, đối chiếu BNEWS/TTXVN đăng 17:16 cùng ngày.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "Phần A"
+    ],
+    "language": "vi",
+    "contentHash": "a9cf62a0092160090acebe42e3ff3b54391aa1fa327ccbfedb9604c966c70af9"
+  },
+  {
+    "id": "d14047b55cc266ee8c9f353d879dc9d6d918d7b0479b141d545ffac2bcd90b12",
+    "title": "Xe tải bốc cháy trong hầm cao tốc ở Phúc Kiến, Trung Quốc: 26 người thiệt mạng",
+    "summary": "Khoảng 23:50 ngày 04/12 (giờ Trung Quốc), xe tải hạng nặng bốc cháy trong hầm trên cao tốc Thẩm Dương – Hải Khẩu, tỉnh Phúc Kiến, khiến 26 người thiệt mạng: 22 người tử vong tại hiện trường và 4 người tử vong sau khi đưa đến bệnh viện. Điều tra sơ bộ cho thấy lốp xe tải bốc cháy rồi lan sang bao tải dệt và hàng hóa nhựa; khói dày khiến nhiều phương tiện mắc kẹt, xe buýt phía sau không thoát ra được. Tài xế đã bị bắt giữ, đám cháy được dập tắt và đoạn cao tốc bị kiểm soát giao thông để điều tra.",
+    "category": "Quốc tế",
+    "section": "Phần A",
+    "region": "Quốc tế",
+    "sourceUrl": "https://thanhnien.vn/xe-tai-boc-chay-du-doi-trong-duong-ham-o-trung-quoc-26-nguoi-thiet-mang-185261205142308142.htm",
+    "imageUrl": "https://images2.thanhnien.vn/thumb_w/640/528068263637045248/2026/12/5/edit-48c96a771d134dc0a368e2eb035d2ae0-17964552105741103574926.jpeg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5842,
+    "analysis": "Vụ cháy xảy ra cách lối ra hầm khoảng 600 m theo các báo cáo liên quan; phần lớn nạn nhân được cho là tử vong do ngạt khói theo China Daily được dẫn lại. Nguồn sơ cấp chủ yếu là CCTV và Tân Hoa Xã.\nThảm họa làm nổi bật rủi ro an toàn hầm đường bộ, vận chuyển hàng dễ cháy và quy trình thoát hiểm khi khói lan nhanh. Tác động kinh tế trực tiếp chủ yếu là gián đoạn giao thông cục bộ; chưa có số liệu thiệt hại kinh tế được xác minh. Nguồn: Thanh Niên, đăng 15:31, cập nhật 17:00 ngày 05/12/2026; Reuters, CCTV và Tân Hoa Xã cùng xác nhận số người chết 26.",
+    "tags": [
+      "Quốc tế",
+      "Phần A"
+    ],
+    "language": "vi",
+    "contentHash": "4d82b165421c716ff8060f67e8d85b1f82a19ccffa21e3dc104621265b30bd6a"
+  },
+  {
+    "id": "4d3bec38e99970a07473b5d564866dbf9263a70ca58b1d1e5c6277013076d04d",
+    "title": "Brazil phá vỡ quy tắc đàm phán chung của Mercosur, sẽ đàm phán riêng với Việt Nam",
+    "summary": "Tại hội nghị Mercosur ở Montevideo ngày 04/12, Tổng thống Brazil Luiz Inácio Lula da Silva tuyên bố Brazil sẽ không còn tuân thủ quy tắc đàm phán thương mại chung của khối, cáo buộc Argentina và Uruguay làm suy yếu liên minh khi theo đuổi thỏa thuận riêng với bên ngoài. Brazil cho biết sẽ thúc đẩy đàm phán riêng với Canada, Nhật Bản, Việt Nam, Hàn Quốc và có thể cả Trung Quốc. Ông Lula cảnh báo Brazil có thể siết kiểm soát biên giới và xem xét lại thuế quan chung nếu các thành viên tiếp tục hành động đơn lẻ.",
+    "category": "Kinh tế & Tài chính",
+    "section": "Phần A",
+    "region": "Việt Nam",
+    "sourceUrl": "https://www.lanacion.com.ar/usa/brazils-lula-breaks-with-mercosur-rules-warning-south-americas-trade-bloc-is-unraveling-nid04122026/",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5843,
+    "analysis": "Mercosur được thành lập cách đây 35 năm với nguyên tắc đàm phán như một khối. Thỏa thuận Mercosur–EU đã có hiệu lực tạm thời từ tháng 5, mở ra thị trường khoảng 700 triệu người; Argentina cũng đã ký thỏa thuận với chính quyền Trump hồi tháng 2.\nViệt Nam có cơ hội tiếp cận đàm phán song phương với Brazil, thị trường lớn nhất Nam Mỹ, nhưng nguy cơ phân mảnh Mercosur có thể làm phức tạp thuế quan và quy tắc xuất xứ. Đây là một bản tin AP được nhiều báo đăng lại, không phải hai nguồn độc lập. Nguồn: AP qua La Nación, đăng 00:32 ngày 05/12/2026 (giờ Việt Nam), cập nhật 07:11 cùng ngày.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "Phần A"
+    ],
+    "language": "vi",
+    "contentHash": "94e45357be2db43406f3f5b55ed2289a789db9689d4c4865496379c3fb14c31f"
+  },
+  {
+    "id": "7236b80b31a40ee66a4ac8802b3ad244adc03e85d352de3b7919d5296eb6e3ee",
+    "title": "Ấn Độ tăng lãi suất 50 điểm cơ bản lên 6%, cao nhất trong 4 năm",
+    "summary": "Ngân hàng Dự trữ Ấn Độ (RBI) ngày 04/12 tăng lãi suất repo thêm 50 điểm cơ bản, từ 5,5% lên 6%, mức cao nhất trong 4 năm và là đợt tăng tích lũy 75 điểm cơ bản trong năm 2026. CPI Ấn Độ tháng 10 tăng 6,1%, vượt trần mục tiêu 6%, trong khi GDP quý II tăng 7,9%. RBI dự báo tăng trưởng năm tài khóa 2027 đạt 7,5% và lạm phát 5,3%; bài phân tích ước tính lãi vay mua nhà có thể tăng từ 8,75% lên 9,25%.",
+    "category": "Kinh tế & Tài chính",
+    "section": "Phần A",
+    "sourceUrl": "https://www.thehindu.com/business/Economy/rbi-hikes-repo-rate-by-50-bps-to-6-what-it-means-for-your-loans-emis-and-savings-explained/article71780200.ece",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5844,
+    "analysis": "Ấn Độ nhập khẩu hơn 90% nhu cầu dầu thô, chịu áp lực từ giá năng lượng, gián đoạn chuỗi cung ứng và El Niño. Ủy ban Chính sách Tiền tệ giữ lập trường thắt chặt có kiểm soát; các con số dự báo là của RBI, không phải dữ kiện đã xảy ra.\nLãi suất cao hơn giúp kiềm chế lạm phát và có thể nâng lãi tiền gửi, nhưng làm tăng chi phí vay và nguy cơ trì hoãn mua sắm lớn. Đây là tín hiệu thắt chặt đáng chú ý tại châu Á trước cuộc họp Fed tuần tới. Nguồn: The Hindu, bài phân tích đăng 14:27 ngày 05/12/2026 (giờ Việt Nam) về quyết định ngày 04/12, đối chiếu Economic Times/Hindu BusinessLine.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "Phần A"
+    ],
+    "language": "vi",
+    "contentHash": "5c2a01c4d347bc7e96feb887586f4d384639e51b1c304640cbec98e7147eb9f6"
+  },
+  {
+    "id": "608008a751930179046c08d37bb5a9bf2efffd62082eac76c464adbed95ecc49",
+    "title": "Phần mềm gián điệp UltraMob lọt App Store sáu tháng dưới vỏ ứng dụng MySupport",
+    "summary": "Osservatorio Nessuno cho rằng nhà cung cấp Ý Robco SpA đưa spyware UltraMob lên App Store dưới tên MySupport từ 31/03/2026, tải dưới 5.000 lần, nhắm người dùng iPhone tại Ý. Sau khi nạn nhân nhập mã Pro và chạy Shortcut, mã độc kết nối tới máy chủ điều khiển, có thể bật micro, theo dõi vị trí, lấy danh bạ, ảnh/video và WhatsApp; bản 1.1.7 dùng lỗ thoát sandbox trên iOS 26.0–26.6.1 và iOS 27.0 beta 4, nay Apple đã vá. Bản Android phát tán qua trang giả mạo nhà mạng, yêu cầu tắt Play Protect và cấp quyền trợ năng.",
+    "category": "Công nghệ & AI",
+    "section": "Phần A",
+    "sourceUrl": "https://thehackernews.com/2026/12/commercial-iphone-spyware-ultramob-went.html",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEg3Ij24NZkLaPJ1UFRAK1MPoJWxxMRq3wKSkyEGv14iTp7BwITcBDXPnV_uazWpsc-rMCdxrqHAV60QepErGGJDmBGcIqn9eksw0BeyBBF3mD-w6TOPvemv1XSZgIzFb83IuVptoseaFd_6FlUKMMwfn978yS8uTIa99R5oCVLh3ulSNS0WIPiIQvPvtPmL/s1600/apple-spyware.png",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5845,
+    "analysis": "Ứng dụng giả danh công cụ kiểm tra mạng/cuộc gọi, dùng tính năng kiểm tra âm thanh và khử trùng danh bạ/ảnh để dụ cấp quyền, đồng thời nhúng danh sách hơn 100.000 trạm phát sóng Ý để trông hợp lệ khi ngoại tuyến.\nVụ việc cho thấy kiểm duyệt chợ ứng dụng vẫn bị vượt qua bằng mã ẩn và kích hoạt chọn lọc; Apple nói đã gỡ ứng dụng vì vi phạm quy định, nhưng số nạn nhân thực tế chưa được xác định. Quy kết cho Robco SpA là đánh giá của nhóm nghiên cứu, cách nạn nhân được dẫn tới Shortcut vẫn chưa rõ. Nguồn: The Hacker News, ngày 05/12/2026 (bản trích không hiển thị giờ phút đăng).",
+    "tags": [
+      "Công nghệ & AI",
+      "Phần A"
+    ],
+    "language": "vi",
+    "contentHash": "8e3fb913b516216ddee061cd6547b253b476f21434973d7a3c296687c520c27e"
+  },
+  {
+    "id": "c0b947bc7c235de521e8757496c86eda1cdc54ab00ed25f95a3cdf62150013b7",
+    "title": "GRDP Hà Nội năm 2026 ước tăng 10,26%, thu nhập bình quân vượt mục tiêu",
+    "summary": "GRDP Hà Nội năm 2026 ước tăng khoảng 10,26%; GRDP bình quân đầu người đạt 201 triệu đồng, vượt mục tiêu 198 triệu đồng; năng suất lao động tăng 8,69%, đạt 384 triệu đồng/lao động. Các báo cáo từ phiên họp Chính phủ ngày 02/12 cho biết GRDP quý III của Hà Nội tăng 10,27% và quý IV dự kiến tăng 13,65%.",
+    "category": "Kinh tế & Tài chính",
+    "section": "Phần B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://www.vietnamplus.vn/grdp-nam-2026-cua-thanh-pho-ha-noi-uoc-tang-1026-post1152563.vnp",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5846,
+    "analysis": "Số liệu gốc được lãnh đạo Hà Nội và Bộ Tài chính báo cáo tại phiên họp Chính phủ thường kỳ tháng 11 ngày 02/12; bài ngày 05/12 là cập nhật trong 24 giờ, không phải số liệu mới phát sinh trong cửa sổ chiều.\nTăng trưởng hai con số hỗ trợ thu ngân sách, đầu tư hạ tầng và niềm tin doanh nghiệp; rủi ro là số liệu vẫn là ước tính cuối năm và mức tăng tốc quý IV cần được kiểm chứng bằng số liệu chính thức sau này. Nguồn: VietnamPlus, đăng 11:04 ngày 05/12/2026, khớp Tuổi Trẻ và VietnamNet về mức 10,26%.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "27ae209bb657fdf0d17227b7cc167d17b4a1c62729575b0b2fc93fa9b409d076"
+  },
+  {
+    "id": "806def746e1141f229ddf7c42cfa3230f58f127add19c7e02ff0d589f5cbae02",
+    "title": "Christine Lagarde được chọn làm Chủ tịch Diễn đàn Kinh tế Thế giới",
+    "summary": "Hội đồng quản trị Diễn đàn Kinh tế Thế giới (WEF) ngày 04/12 nhất trí đề nghị Christine Lagarde, Chủ tịch Ngân hàng Trung ương châu Âu (ECB), giữ chức Chủ tịch WEF. Thời điểm bắt đầu dự kiến vào nửa cuối tháng 3, tùy đánh giá của Ủy ban Đạo đức ECB và thủ tục liên quan; hai đồng chủ tịch Larry Fink và André Hoffmann tiếp tục điều hành trong giai đoạn chuyển giao. Bà Lagarde từng lãnh đạo IMF từ năm 2011 và trở thành Chủ tịch ECB năm 2019.",
+    "category": "Kinh tế & Tài chính",
+    "section": "Phần B",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.reuters.com/business/davos/christine-lagarde-elected-next-world-economic-forum-chair-2026-12-04/",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5847,
+    "analysis": "Quyết định diễn ra sau khi nhà sáng lập Klaus Schwab rời vị trí lãnh đạo WEF năm trước. Bà Lagarde dự kiến rời ECB vào tháng 2, sau Hội nghị thường niên Davos tháng 1.\nViệc bổ nhiệm củng cố vai trò của WEF trong đối thoại kinh tế toàn cầu, nhưng thời điểm chính thức vẫn phụ thuộc thủ tục đạo đức của ECB; ảnh hưởng trực tiếp tới thị trường trong ngắn hạn hạn chế. Nguồn: Reuters, đăng 00:39 ngày 05/12/2026 (giờ Việt Nam), đối chiếu thông báo chính thức của WEF tại Geneva ngày 04/12.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "cc97573e6d3c0cc3a95a71f24c673afe0865ae7ecbe539fe65333f54b91ced64"
+  },
+  {
+    "id": "8b4cdb05ca3dd7507e81e36f352a69704ae0dfa0370962fff0cd122fc2620ddf",
+    "title": "APEC 2027 được chuyên gia đánh giá là bước chuyển chiến lược của Việt Nam",
+    "summary": "Tiến sĩ Julia Roknifard, giảng viên cao cấp tại Đại học Taylor, Malaysia, nhận định năm 2026 đánh dấu bước chuyển của Việt Nam từ bên tham gia tích cực sang vai trò chủ động định hình chương trình nghị sự khu vực. Việt Nam dự kiến điều phối hơn 200 sự kiện tại 7 địa phương trước Tuần lễ Cấp cao APEC tại Phú Quốc vào tháng 11/2027. Ba trụ cột được nêu gồm thương mại và đầu tư mở, các động lực tăng trưởng mới, đối thoại xây dựng lòng tin; bài viết cũng đề cập APEC Digital Week, thương mại không giấy tờ và hỗ trợ đàm phán ASEAN DEFA.",
+    "category": "Kinh tế & Tài chính",
+    "section": "Phần B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://english.vov.vn/en/politics/apec-2027-marks-a-strategic-step-forward-for-vietnam-post1355893.vov",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5848,
+    "analysis": "Việt Nam đảm nhận vai trò chủ nhà APEC 2027 trong bối cảnh kinh tế toàn cầu phân mảnh và bảo hộ thương mại gia tăng, với mạng lưới CPTPP, RCEP, EVFTA và các quan hệ Đối tác Chiến lược Toàn diện.\nCơ hội củng cố vị thế trung tâm kết nối chuỗi cung ứng và thúc đẩy thương mại số; thách thức là điều phối hơn 200 sự kiện, duy trì đồng thuận và biến cam kết thành quy tắc thương mại thực chất. Đây là bài phỏng vấn/nhận định chuyên gia, không phải quyết định mới. Nguồn: VOV English, đăng 16:58 ngày 05/12/2026.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "0ec11607d5bc2a812770dbaa8c147a92c1a816a3620976875748136ef3f20a15"
+  },
+  {
+    "id": "2dcaaa690f11dd5010ea3fb178c75d84181416d9ee61c32f1caef46a7887c9c7",
+    "title": "S&P Global: kinh tế toàn cầu tăng trưởng không đồng đều, Việt Nam thuộc nhóm tăng mạnh",
+    "summary": "Báo cáo S&P Global được ANI dẫn ngày 05/12 cho rằng kinh tế toàn cầu tiếp tục tăng trưởng ổn định nhưng không đồng đều nhờ đầu tư AI và chi tiêu tiêu dùng. S&P Global dự báo hầu hết ngân hàng trung ương sẽ tăng lãi suất thêm 1–2 lần, mỗi lần 25 điểm cơ bản, thấp hơn mức thị trường đang dự báo; PMI sản xuất và dịch vụ tháng 11 vẫn chủ yếu trên ngưỡng 50. Đài Loan, Việt Nam, Singapore và Hàn Quốc được nêu là có tăng trưởng mạnh nhờ xu hướng đầu tư AI.",
+    "category": "Kinh tế & Tài chính",
+    "section": "Phần B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://newsable.asianetnews.com/business/s-p-global-report-highlights-ai-investments-shaping-uneven-economy-articleshow-m54g5fg",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5849,
+    "analysis": "Các nền kinh tế hưởng lợi từ đầu tư/xuất khẩu AI và ít chịu tác động năng lượng đang vượt trội, trong khi nơi phụ thuộc năng lượng, thực phẩm hoặc ít tham gia làn sóng AI tăng chậm hơn. S&P Global cho rằng lạm phát đang tăng nhưng dự kiến sớm đạt đỉnh; đây là dự báo, không phải dữ kiện đã xảy ra.\nViệt Nam có lợi thế từ chuỗi cung ứng công nghệ, nhưng vẫn chịu rủi ro lãi suất toàn cầu cao và giá sản xuất tăng. Đây là nguồn thứ cấp dẫn báo cáo S&P Global, chưa đối chiếu bản gốc của S&P Global trong lần chạy này. Nguồn: Asianet Newsable dẫn ANI, đăng 17:00 ngày 05/12/2026 (giờ Việt Nam).",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "16bd3f37db4fc3dd977545e5b95e83a29074fed0c66ef8dadd8f94b141c5b5aa"
+  },
+  {
+    "id": "5499b4b310baf2e5a0677fda3ab51210d4aaed3a8a1cd48eb64734f0b2b1b032",
+    "title": "TP.HCM tạm dừng tuyển dụng, điều chuyển cán bộ, công chức để rà soát biên chế",
+    "summary": "Ban Thường vụ Thành ủy TP.HCM ban hành Kết luận số 1469 ngày 04/12/2026, tạm dừng điều chuyển cán bộ, công chức để giữ nguyên biên chế được giao năm 2026; đồng thời tạm dừng thi tuyển công chức cơ quan Ủy ban MTTQ Việt Nam TP.HCM năm 2026 cho đến khi hoàn thành rà soát vị trí việc làm và phương án biên chế 2027–2031.",
+    "category": "Chính trị & Xã hội",
+    "section": "Phần B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://thanhnien.vn/tphcm-tam-dung-tuyen-dung-dieu-chuyen-can-bo-cong-chuc-de-ra-soat-bien-che-185261205162443595.htm",
+    "imageUrl": "https://images2.thanhnien.vn/thumb_w/640/528068263637045248/2026/11/21/edit-edit-vien-chuc-17952313782271150166982.jpeg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5850,
+    "analysis": "Việc rà soát gắn với chủ trương sắp xếp, cơ cấu lại đội ngũ theo Kết luận số 107 của Bộ Chính trị; trường hợp thật cần thiết phải có văn bản giải trình và được Ban Tổ chức Thành ủy thẩm định, không làm phát sinh biên chế.\nẢnh hưởng trực tiếp kế hoạch tuyển dụng, điều chuyển nhân sự tại các cơ quan, đơn vị thuộc TP.HCM; thí sinh kỳ thi công chức MTTQ TP.HCM phải chờ thông báo mới. Nguồn: Thanh Niên, đăng 16:39 ngày 05/12/2026.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "384dde4b34295f2391adfe47b45eb1a7e19e6f0c3aa20d10633b02c61b4fb622"
+  },
+  {
+    "id": "afa7e6482ce8ae976923852d83002126f0e1f939b3dc2f5221ece93c27b71164",
+    "title": "Quảng Ngãi khẩn trương tìm kiếm học sinh lớp 8 bị nước cuốn mất tích",
+    "summary": "Khoảng 11:20 ngày 05/12, em B.Q.T., học sinh lớp 8C3 Trường THCS Lê Trung Đình, phường Trương Quang Trọng, bị nước cuốn mất tích khi dắt xe qua tràn An Phú. Chính quyền địa phương phối hợp Phòng Cảnh sát PCCC và CNCH Công an tỉnh Quảng Ngãi tìm kiếm; đến thời điểm bài đăng vẫn chưa tìm thấy nạn nhân, nước dâng cao và chảy xiết gây khó khăn cho cứu hộ.",
+    "category": "Chính trị & Xã hội",
+    "section": "Phần B",
+    "sourceUrl": "https://laodong.vn/xa-hoi/quang-ngai-tim-kiem-hoc-sinh-lop-8-bi-nuoc-cuon-mat-tich-1811896.ldo",
+    "imageUrl": "https://media-cdn-v2.laodong.vn/storage/newsportal/2026/12/5/1811896/MAT-TIHC-Web.jpg?w=660",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5851,
+    "analysis": "Từ khi đập dâng hạ lưu sông Trà Khúc vận hành, địa phương đã giăng dây, cắm biển cảnh báo và cấm người, phương tiện qua tràn An Phú. Quảng Ngãi trước đó đã công bố tình huống khẩn cấp về thiên tai do mưa lũ và sạt lở.\nCảnh báo rủi ro đuối nước tại các tràn, đường ngập sau mưa lũ; nhu cầu kiểm soát chặt điểm qua lại nguy hiểm và tuyên truyền an toàn cho học sinh. Chưa có cập nhật tìm thấy nạn nhân trong các nguồn kiểm tra tới khoảng 16:49–18:15 ngày 05/12. Nguồn: Lao Động, đăng 15:45 ngày 05/12/2026; Thanh Niên, Dân Trí, Tuổi Trẻ cùng đưa tin vụ việc.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "b542a60047b6956524c1ccad143e38cec59dbc2c9619a9b7e6f6449384f1209d"
+  },
+  {
+    "id": "7d4736c4d2ea7d423f7d0f38b788d907329def39265a3dc2a80d7ad0d73b2864",
+    "title": "320 đại biểu Quốc hội trẻ em hiến kế xây dựng môi trường số an toàn",
+    "summary": "Ngày 05/12, 320 đại biểu trẻ em thảo luận tại 10 tổ về 3 nhóm nội dung: bảo đảm môi trường số an toàn, trang bị năng lực số và phát huy giá trị môi trường số cho phát triển toàn diện. Các đề xuất gồm mã QR/hòm thư ẩn danh tiếp nhận phản ánh, tăng kiểm duyệt nội dung cho trẻ dưới 16 tuổi, giới hạn mạng xã hội 1–2 giờ/ngày và mô hình 1 nền tảng – 3 đảm bảo.",
+    "category": "Chính trị & Xã hội",
+    "section": "Phần B",
+    "sourceUrl": "https://suckhoedoisong.vn/dai-bieu-quoc-hoi-tre-em-hien-ke-xay-dung-moi-truong-so-an-toan-lanh-manh-169261205151633387.htm",
+    "imageUrl": "https://suckhoedoisong.qltns.mediacdn.vn/324455921873985536/2026/12/5/20261205110106600017964415984296935599001901914730g31949827972515431644f9814352219494e81e858c0835d6631-1796458185167-1796458186564437141247.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5852,
+    "analysis": "Phiên họp giả định Quốc hội trẻ em lần thứ III năm 2026 có chủ đề Xây dựng môi trường số an toàn, thân thiện – Kiến tạo thế hệ công dân tương lai; chủ đề được chọn từ khảo sát hơn 1,25 triệu trẻ em, trong đó nội dung bảo vệ trẻ em trên môi trường mạng nhận 207.524 lượt bình chọn.\nĐưa tiếng nói trẻ em vào chính sách bảo vệ trên không gian mạng, thu hẹp khoảng cách số cho trẻ vùng sâu, vùng xa và con em công nhân, đồng thời nhấn mạnh dùng AI có trách nhiệm. Nguồn: Sức Khỏe & Đời Sống, đăng 15:24 ngày 05/12/2026, đối chiếu Thanh Niên/VOV về quy mô khảo sát.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "eb17147bae0131264fc1c68c658db2c521b10718f9806b7b698a3a6ba75ca0b6"
+  },
+  {
+    "id": "90127f275f380c7f6a4e962e0eb852900524b87096b2bff3b4acab39fb36f51d",
+    "title": "Truy điệu, an táng 190 hài cốt liệt sĩ tại Nghĩa trang liệt sĩ quốc gia Vị Xuyên",
+    "summary": "Sáng 05/12, tại Nghĩa trang liệt sĩ quốc gia Vị Xuyên, Tuyên Quang, lễ viếng, truy điệu và an táng 190 hài cốt liệt sĩ được tổ chức trọng thể. Đợt quy tập gồm 22 mộ đơn và 8 mộ tập thể tại khu vực Bình độ 300, thôn Giang Nam, xã Thanh Thủy và thôn Lùng Búng, xã Bạch Đích.",
+    "category": "Chính trị & Xã hội",
+    "section": "Phần B",
+    "sourceUrl": "https://thanhnien.vn/le-truy-dieu-an-tang-190-hai-cot-liet-si-tai-vi-xuyen-185261205152430899.htm",
+    "imageUrl": "https://images2.thanhnien.vn/528068263637045248/2026/12/5/liet-si-vi-xuyen-ha-giang-6-1796458326876567581429.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5853,
+    "analysis": "Các liệt sĩ hy sinh trong chiến đấu bảo vệ biên giới phía Bắc; tỉnh Tuyên Quang khẳng định tiếp tục phối hợp tìm kiếm, quy tập, xác định danh tính hài cốt liệt sĩ và chăm lo người có công, thân nhân liệt sĩ.\nCó ý nghĩa tri ân, giáo dục truyền thống và hỗ trợ thân nhân liệt sĩ; công tác xác định danh tính vẫn là nhiệm vụ tiếp nối. Nguồn: Thanh Niên, đăng 15:36 ngày 05/12/2026; VOV/VTV/Tuổi Trẻ cùng đưa tin.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "556d3da557106e9e0c502c921da9cfb0f2bb88909219435164c3467856e13afa"
+  },
+  {
+    "id": "542ed60d694ce30d00bfe1decf14af703d8bb547154526941aec0ac3bfbd92fd",
+    "title": "Lỗ hổng nghiêm trọng JetBrains TeamCity bị khai thác sau một ngày để chiếm build agent",
+    "summary": "CVE-2026-136858 là lỗ hổng vượt xác thực trong TeamCity On-Premises, cho phép giả mạo build agent đáng tin cậy bằng cách đoán ID agent vốn thường bắt đầu từ 1. watchTowr ghi nhận nỗ lực khai thác ngoài thực tế chỉ một ngày sau công bố 02/12. Bản vá gồm 2026.1.7, 2026.2.3 và 2026.3; có plugin vá cho bản 2021.2 trở lên, TeamCity Cloud đã được sửa.",
+    "category": "Công nghệ & AI",
+    "section": "Phần B",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/critical-jetbrains-teamcity-flaw-exploited-to-hijack-build-agents/",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5854,
+    "analysis": "TeamCity chạy CI/CD tự lưu trữ; chiếm agent có thể lộ bí mật truyền vào job, báo cáo kết quả build giả hoặc trả về artifact bị sửa.\nDoanh nghiệp tự vận hành TeamCity cần vá ngay, kiểm tra log chứa dấu hiệu token khác thường, xoay vòng bí mật và coi artifact liên quan là không đáng tin cho tới khi kiểm chứng. JetBrains tại thời điểm thông báo nói chưa ghi nhận khai thác; bằng chứng khai thác đến từ mạng honeypot của watchTowr, chưa khẳng định tổ chức thực nào đã bị chiếm. Nguồn: BleepingComputer, đăng 02:18 ngày 05/12/2026 (giờ Việt Nam).",
+    "tags": [
+      "Công nghệ & AI",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "ad91bafe9ee2f57494ec2ca142ce27d2356279709fe4961867715bcb0c33311e"
+  },
+  {
+    "id": "d8944a790edfe88c06a324083b748cd75632da1242909a3a5e7d714cc0aeda08",
+    "title": "Kaspersky phát hiện plugin gián điệp HiveMind 52 lệnh trong chiến dịch EAGERBEE tại Nga và Belarus",
+    "summary": "Plugin HiveMind chưa từng được ghi nhận trước đây hỗ trợ 52 lệnh cho trinh sát, thao tác tệp, di chuyển ngang, lấy chứng chỉ, shell ẩn, tải DLL vào bộ nhớ, proxy SOCKS và đánh cắp dữ liệu chậm. Kaspersky nói HiveMind được dùng chống tổ chức Nga ít nhất từ tháng 07/2024 và vẫn đang hoạt động; mẫu EAGERBEE sớm nhất có thể từ tháng 04/2022. Hàng chục tổ chức chính phủ, giáo dục, khoa học và doanh nghiệp tại Nga/Belarus bị ảnh hưởng; khoảng một phần ba trường hợp có thêm ShadowRelay.",
+    "category": "Công nghệ & AI",
+    "section": "Phần B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjaC7l3zA0QzkGwodAHQgzT6NMqeEm2uF7E4P4c9OqyQCF8gx1clVdhobOGbmJ_BDuIXt7m6z23lpbE5L4UQrcfqwy9PP8lYp1DCyIkmCTeZ1-bWc9Vu3OGe3-qS-iE5K1sj25KZT5ru6ZF7X18IP4vudY_2Hm1XMGhS89z2mpQngAmRTrE9a07fYFOE520/s1600/malware-here.png",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5855,
+    "analysis": "EAGERBEE từng liên quan nhiều nhóm nói tiếng Trung như CoughingDown, Worok và Obstinate Mogwai; vector xâm nhập ban đầu vẫn chưa rõ.\nChuỗi công cụ mô-đun giúp duy trì hiện diện lâu dài và che giấu kênh điều khiển; quy kết toàn bộ chiến dịch cho một nhóm vẫn chưa đủ bằng chứng. Nội dung dựa trên báo cáo kỹ thuật của Kaspersky. Nguồn: The Hacker News, ngày 04/12/2026, ghi nhận 23:16 ngày 04/12 (giờ Việt Nam) qua nguồn thứ cấp.",
+    "tags": [
+      "Công nghệ & AI",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "15f1b90efa81ebb5e64f19444331235052420295266054170b2f784df79d589f"
+  },
+  {
+    "id": "0aeae43b64c3166a87abfc9abb2c04519b7f9c5562585912b5f06563829c29a7",
+    "title": "Bộ trưởng Thương mại Mỹ đối mặt điều trần 17/12 về chip Nvidia và Trung Quốc",
+    "summary": "Howard Lutnick sẽ bị chất vấn ngày 17/12 về quan hệ với Nvidia và cáo buộc Bộ Thương mại để Trung Quốc tiếp cận hàng trăm nghìn chip AI tiên tiến. Ủy ban Ngân hàng Thượng viện đã bỏ phiếu cho phép trát đòi nếu ông không tự nguyện xuất hiện. Reuters từng đưa Megaspeed ghi nhận 13,3 tỷ USD hợp đồng phần cứng Nvidia thuộc diện kiểm soát xuất khẩu, gồm giao dịch với công ty con của Alibaba.",
+    "category": "Công nghệ & AI",
+    "section": "Phần B",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.reuters.com/legal/government/pressure-mounts-lutnick-ahead-us-hearing-nvidia-china-chips-2026-12-04/",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5856,
+    "analysis": "Diễn biến nối tiếp phiên điều trần của Jensen Huang về Alice Huang, cựu lãnh đạo Megaspeed bị quan chức Mỹ cáo buộc liên hệ tình báo Trung Quốc; Trung Quốc bác bỏ và Reuters chưa liên hệ được bà để bình luận. Đây là góc diễn biến mới (lịch điều trần) của vụ việc đã đưa trước đó.\nĐiều trần có thể làm rõ trách nhiệm kiểm soát xuất khẩu và ảnh hưởng chính sách chip AI Mỹ–Trung; hiện Bộ Thương mại và Nvidia chưa bình luận trong bài và bài không kết luận vi phạm. Nguồn: Reuters, ngày 04/12/2026 (bản trích không hiển thị giờ phút đăng).",
+    "tags": [
+      "Công nghệ & AI",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "36cdcdaf5c991f5b44405fd96157a4d3ae2c4ba117f4a478c385dfa11d2e345a"
+  },
+  {
+    "id": "811b6b08fabc9e067397f091ac5ae3acad76c34ea650b450b2e42da6212858d8",
+    "title": "StepFun và Infinigence dừng kế hoạch IPO Hong Kong sau biến cố lãnh đạo Thượng Hải",
+    "summary": "Hai startup AI Trung Quốc StepFun và Infinigence dừng kế hoạch niêm yết Hong Kong sau khi Bí thư Thượng Hải Trần Cát Ninh bị điều tra từ 24/11, theo hai nguồn tin Reuters. Cơ quan quản lý chứng khoán đang rà soát đầu tư công nghệ liên quan ông Trần, gồm quỹ Shanghai Future Industries Fund trị giá 2,2 tỷ USD; quỹ đã phê duyệt 5,3 tỷ nhân dân tệ, tương đương 790 triệu USD, tính tới cuối tháng 4.",
+    "category": "Công nghệ & AI",
+    "section": "Phần B",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.reuters.com/world/china/chinese-ai-firms-halt-ipo-plans-after-shanghai-party-chiefs-downfall-sources-say-2026-12-04/",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5857,
+    "analysis": "Thượng Hải là trung tâm AI lớn; StepFun và Infinigence đều nhận hỗ trợ từ Shanghai State-owned Capital Investment và có Tencent trong nhà đầu tư.\nViệc rà soát có thể làm chậm phê duyệt niêm yết công nghệ và gây khó huy vốn cho startup AI Thượng Hải; một số nguồn tin cho rằng gián đoạn có thể giảm khi có người kế nhiệm. Thông tin dựa trên nguồn tin ẩn danh, Reuters chưa xác lập sai phạm của doanh nghiệp. Nguồn: Reuters, ngày 04/12/2026 (bản trích không hiển thị giờ phút đăng).",
+    "tags": [
+      "Công nghệ & AI",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "534cc62d020b4e8f5f977036a68a66b2d8a3a3e1222a53107a7db5f7682ab251"
+  },
+  {
+    "id": "a11a227d3eaddda0a0e5ceb82af9322b44116b85563f6d117a0a3eddd3ddf08e",
+    "title": "Lo ngại ECC P-256 và làn sóng chuyển sang mật mã hậu lượng tử tiếp tục sinh bài mới",
+    "summary": "Nền tảng: Hacker News. Nội dung: cụm bài xoay quanh nghi vấn AI tái phát hiện tấn công mật mã, tin đồn chưa kiểm chứng ECC P-256 bị phá, hướng dẫn rà soát/nâng cấp khóa SSH-PGP dùng P-256 và trải nghiệm lỗi khi bật PQC cho Git/SSH. Trong khung 14:15–18:15 ngày 05/12 vẫn xuất hiện bài mới: Ask HN về mật mã (18:07) và Tell HN về P-256 (18:12). Like/Reactions: bài chính 906 points; bài Schneier 447; bài nâng cấp khóa 272. Comments/Replies: 622; 192; 108 tương ứng. Shares/Reposts: N/A (HN không công bố). Số bài độc lập: ít nhất 12 bài HN liên quan trong 24h. Thời điểm ghi nhận: 18:17 ngày 05/12/2026 (giờ Việt Nam).",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "Phần B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5858,
+    "analysis": "Vì sao đang HOT: đây là cụm duy nhất có nhiều bài độc lập cùng chủ đề vẫn sinh bài mới trong khung 4 giờ gần nhất, với bài dẫn đầu 906 points/622 comments; đây là diễn biến mới của cụm hậu lượng tử đã đưa trước đó. Quan điểm nổi bật: hoài nghi cơ chế gag order của NSA; câu hỏi liệu dữ liệu có thể bị ghi lại rồi giải mã sau; lo ngại thiết bị chỉ hỗ trợ P-256; phàn nàn công cụ và kích thước chữ ký PQC chưa theo kịp.\nĐiểm HOT: Chưa đủ dữ liệu (thiếu Shares/Reposts, thiếu baseline tăng trưởng 24h, chưa kiểm chứng lan truyền ngoài HN bằng số liệu). Tác động: thúc đẩy rà soát khóa 256-bit và kế hoạch chuyển PQC trong hạ tầng SSH/Git/PKI; rủi ro lớn nhất hiện tại là tin đồn chưa kiểm chứng gây hoang mang, chưa có xác nhận chính thức P-256 bị phá.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "2e017b29864fa8a85f89fc599a0ad182d0274262ea004d71a10a466e2d0853a4"
+  },
+  {
+    "id": "cb4cd10c7f7f3548ab059063d678679087d1570cd1184b2ca13069be9455e044",
+    "title": "Người dùng Android đòi quyền kiểm soát thiết bị: gỡ quảng cáo, phản đối khóa nền tảng, chạy Linux gốc",
+    "summary": "Nền tảng: Hacker News + GitHub. Nội dung: CleanYourTV (gỡ quảng cáo/bloat trên Android TV), bài phê phán Google Play Integrity khóa các hệ điều hành thay thế, và repo Droidspaces-OSS chạy bản phân phối Linux đầy đủ dạng container trên Android đã root. Like/Reactions: CleanYourTV 534 points; Play Integrity 265 points; Droidspaces-OSS 3.250 stars (snapshot ghi +135 stars/ngày, hạng 6 trending). Comments/Replies: 180 và 85 trên HN; GitHub N/A. Shares/Reposts: N/A (forks Droidspaces-OSS 416 ghi riêng, không quy đổi thành share). Số bài/cộng đồng độc lập: 3 mục trên 2 nền tảng. Thời điểm ghi nhận: 18:17 ngày 05/12/2026 (giờ Việt Nam).",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "Phần B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5859,
+    "analysis": "Vì sao đang HOT: hai bài HN cùng lên front page trong 24h (22:44 ngày 04/12 và 13:44 ngày 05/12 giờ Việt Nam) đồng thời một công cụ mở khóa Android lọt trending GitHub; góc cụm kiểm soát thiết bị là diễn biến mới so với tin CleanYourTV đơn lẻ đã đưa. Quan điểm nổi bật: Play Integrity bị xem là cơ chế attestation thù địch với người dùng và củng cố vị thế độc quyền; người dùng phổ thông tự hỏi còn lựa chọn nào khi phần mềm liên tục bị khóa thêm.\nĐiểm HOT: Chưa đủ dữ liệu (thiếu Shares/Reposts và tăng trưởng HN theo thời gian; số +135 stars/ngày là của snapshot bên thứ ba). Tác động: áp lực lên chính sách attestation/khóa nền tảng của Google; nhu cầu công cụ gỡ bloat và chạy Linux trên điện thoại tăng, kéo theo rủi ro bảo mật khi root/tháo khóa thiết bị.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "6f732b97bb1724927b23d90457774fbff5a92d01e64b0e842a3e8975e30b654c"
+  },
+  {
+    "id": "50bb1be4d856c0a21a43bd478523e65193823fd702f49fead5c12edf39437b2b",
+    "title": "An ninh AI hai chiều: agent pentest tự động lên trending trong khi Claude vẫn dính jailbreak cũ",
+    "summary": "Nền tảng: GitHub + Hacker News. Nội dung: artex-global (framework pentest tự động đa-agent LLM) và Decepticon (agent hacking cho red team) cùng Infisical (nền tảng secrets/PKI cho agent) xuất hiện trên trending GitHub; trên HN, bài IEEE Spectrum về Claude vẫn mắc các thủ thuật jailbreak cũ thu hút tranh luận. Like/Reactions: artex-global 5.977 stars (snapshot +203/ngày); Decepticon 7.229 stars (+28/ngày); Infisical 31.413 stars (+66/ngày); bài Claude 370 points. Comments/Replies: bài Claude 217 comments; GitHub N/A. Shares/Reposts: N/A (artex-global 4.379 forks ghi riêng). Số bài/cộng đồng độc lập: 4 mục. Thời điểm ghi nhận: 18:17 ngày 05/12/2026 (giờ Việt Nam).",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "Phần B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://github.com/jiwoochris/artex-global",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5860,
+    "analysis": "Vì sao đang HOT: công cụ tấn công tự động và công cụ phòng thủ cho agent cùng tăng sao trong ngày, trong khi HN bàn về lỗ hổng jailbreak chưa được vá dứt điểm. Quan điểm nổi bật: người bình luận HN hoài nghi khả năng vá jailbreak bằng thêm lớp AI; README của artex-global cảnh báo chỉ dùng trong môi trường được ủy quyền (thông tin do repo tự nêu, chưa kiểm chứng độc lập).\nĐiểm HOT: Chưa đủ dữ liệu (thiếu Shares/Reposts, thiếu số liệu thảo luận GitHub, tăng trưởng chỉ dựa snapshot CopoHub). Tác động: hạ thấp rào cản tấn công tự động; nhu cầu detection/hardening cho agent tăng; rủi ro lạm dụng và trách nhiệm pháp lý khi triển khai ngoài phạm vi ủy quyền.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "ffa4dc199f54a7f6dd2450e8a5cbf77f43305eb0f151bd5b50f26474462689af"
+  },
+  {
+    "id": "69e0870ccbe041242749569be7a5e1a7de13d3f7d2693add1aa9a86e7ec84dc4",
+    "title": "Make Me a Million-Bench: benchmark để AI tự dựng công ty thật",
+    "summary": "Nền tảng: Hacker News. Nội dung: benchmark của Andon Labs cho AI xây dựng doanh nghiệp trong thế giới thật; thảo luận xoay quanh việc các doanh nghiệp do AI tạo có phát sinh doanh thu thật hay không. Like/Reactions: 140 points. Comments/Replies: 93. Shares/Reposts: N/A. Số bài/cộng đồng độc lập: 1 bài (giới hạn rõ: không kết luận xu hướng lan rộng từ một bài đơn lẻ). Thời điểm ghi nhận: 18:17 ngày 05/12/2026 (giờ Việt Nam); bài đăng 08:02 cùng ngày.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "Phần B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://andonlabs.com/evals/mmm-bench",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5861,
+    "analysis": "Vì sao đang HOT: ý tưởng agent tự vận hành kinh doanh thật chạm vào câu hỏi về tự chủ thương mại của AI, thu hút 93 bình luận trong ngày. Quan điểm nổi bật: bất ngờ vì benchmark kiếm được tiền ở một số mô hình kinh doanh; một bình luận dẫn ví dụ dịch vụ chương trình tang lễ có hai đơn hàng (thông tin do người bình luận nêu) kèm lo ngại về chất lượng dịch vụ nhạy cảm do AI vận hành.\nĐiểm HOT: Chưa đủ dữ liệu (một bài duy nhất, thiếu Shares/Reposts, thiếu tăng trưởng và lan truyền đa cộng đồng). Tác động: đặt vấn đề quản trị agent thương mại tự chủ: trách nhiệm với khách hàng, chất lượng dịch vụ và ranh giới tự động hóa trong ngành nhạy cảm.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "e463c43f18467ed9c9ad6411ba7459bf60e4d0eef33ebe1a0a43216cbce55983"
+  },
+  {
+    "id": "ef8ec6a12cef4dde7022d2f060c886aaceb428aedbe7acb910f84254421339af",
+    "title": "OpenUI Lang: ngôn ngữ gọn để LLM sinh giao diện có cấu trúc, tiết kiệm token",
+    "summary": "OpenUI Lang là ngôn ngữ gọn, streaming-first để mô hình sinh giao diện có cấu trúc, kèm runtime cho React/Vue/Svelte/Angular. Repo ghi nhận 17.644 stars và 1.253 forks lúc 18:17 ngày 05/12/2026 (giờ Việt Nam), xếp hạng 3 GitHub Trending theo snapshot CopoHub với +231 stars/ngày. Repo công bố benchmark dùng ít token hơn JSON (tổng -52,8% so với Vercel JSON-Render và -51,7% so với Thesys C1 JSON theo bảng của repo); đây là số liệu do dự án tự công bố, chưa phải đánh giá độc lập.",
+    "category": "Công nghệ & AI",
+    "section": "Phần D",
+    "region": "Việt Nam",
+    "sourceUrl": "https://github.com/thesysdev/openui",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5862,
+    "analysis": "Công cụ phù hợp cho lập trình viên xây ứng dụng agent cần sinh giao diện động: giảm chi phí token và độ trễ khi mô hình trả về giao diện có cấu trúc thay vì JSON dài, đồng thời hỗ trợ streaming để hiển thị dần.\nHạn chế: chuẩn còn mới, mức độ tương thích và an toàn render nội dung do mô hình sinh cần kiểm chứng thêm; chưa có thảo luận cộng đồng độc lập thứ hai được kiểm chứng trong khung giờ. Giá: mã nguồn mở trên GitHub (điều khoản giấy phép chi tiết theo repo). Nguồn: repo chính thức OpenUI trên GitHub, ghi nhận 18:17 ngày 05/12/2026.",
+    "tags": [
+      "Công nghệ & AI",
+      "Phần D"
+    ],
+    "language": "vi",
+    "contentHash": "6c7425ac353150dca6089216c35b7e330342b482575360b9023f6482c04d6d13"
+  },
+  {
+    "id": "3462a76ff38c269e995aa56f603864a5bb78e4c753908e6a16028e8f99e21c71",
+    "title": "Bitcoin giảm 13,8% xuống 41.399,77 USD trong phiên tối 5/12, thấp hơn đáy buổi sáng",
+    "summary": "Reuters ghi nhận Bitcoin giảm khoảng 13,8% xuống 41.399,77 USD lúc 08:05 giờ miền Đông Mỹ (20:05 giờ Việt Nam) ngày thứ Bảy 05/12. Mức này thấp hơn đáy khoảng 41.666–41.679 USD của rạng sáng cùng ngày và đảo ngược nhịp hồi phục quanh 44.600 USD được ghi nhận đầu giờ chiều. Đây là diễn biến mới trong khung tối, sau khi đợt bán tháo trước đó đã kích hoạt thanh lý phái sinh hơn 3,6 tỷ USD và kéo giá xuống vùng thấp nhất kể từ tháng 01/2024.",
+    "category": "Kinh tế & Tài chính",
+    "section": "Phần A",
+    "region": "Việt Nam",
+    "sourceUrl": "https://www.reuters.com/business/bitcoin-down-138-41399-2026-12-05/",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5863,
+    "analysis": "Đợt giảm diễn ra sau cảnh báo về nguy cơ AI và điện toán lượng tử đối với mật mã, cùng làn sóng tháo gỡ vị thế đòn bẩy; OpenAI trước đó đã bác tin đồn về đột phá phá mã (P=BQP), cho thấy rủi ro chính nằm ở đòn bẩy và thanh lý chứ không phải bằng chứng phá vỡ mã hóa.\nGiá tiếp tục phá đáy trong phiên tối cho thấy áp lực bán chưa kết thúc; nhà đầu tư dùng đòn bẩy và các khoản vay thế chấp bằng Bitcoin tiếp tục đối mặt nguy cơ thanh lý, trong khi thị trường chờ cuộc họp Fed ngày 08–09/12. Nguồn: Reuters, đăng 13:15 GMT ngày 05/12/2026 (20:15 giờ Việt Nam).",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "Phần A"
+    ],
+    "language": "vi",
+    "contentHash": "fbf5366a27cc23901e75fb772558793253f81ee31065290b9c7cd31f906a20aa"
+  },
+  {
+    "id": "13ff62480e191e40661c5d076887896171c0a12389c724dd79aee3d141c8c29c",
+    "title": "Nga tập kích 25 tên lửa hành trình và 123 drone vào Ukraine, 4 người chết; EU nói có thể là tội ác chiến tranh",
+    "summary": "Tổng thống Ukraine Volodymyr Zelenskyy cho biết Nga phóng 25 tên lửa hành trình (Ukraine nói bắn hạ toàn bộ) và 123 drone tầm xa (phần lớn bị vô hiệu hóa) trong đêm 04–05/12, nhưng một số tên lửa đạn đạo đã đánh trúng Kyiv và thị trấn Kaniv, nơi có đập thủy điện quan trọng trên sông Dnipro. Bốn người thiệt mạng tại Kyiv và vùng Kharkiv; đập Kaniv hư hại kết cấu và bị đóng giao thông. Bộ Quốc phòng Nga nói đây là đòn tấn công lớn vào tổ hợp công nghiệp quân sự, hạ tầng giao thông và năng lượng.",
+    "category": "Quốc tế",
+    "section": "Phần A",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.reuters.com/world/europe/four-killed-by-russian-attacks-ukraine-zelenskiy-says-2026-12-05/",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5864,
+    "analysis": "Ukraine thiếu tên lửa đánh chặn đạn đạo và tiếp tục kêu gọi thêm Patriot. EU cho biết các cuộc tấn công gần đây vào khu dân cư, trung tâm thương mại và hạ tầng công cộng là bừa bãi và có chủ đích.\nĐại diện cấp cao EU Kaja Kallas tuyên bố tối 05/12 rằng các cuộc tấn công này có thể cấu thành tội ác chiến tranh; Ukraine cho biết đã mở điều tra hơn 200.000 cáo buộc tội ác quốc tế. Nguy cơ mất các cầu qua Dnipro đe dọa tiếp tế cho mặt trận phía đông. Nguồn: Reuters ngày 05/12/2026, đối chiếu Al Jazeera và tuyên bố EU được Euronews đăng 20:24 giờ Việt Nam cùng ngày.",
+    "tags": [
+      "Quốc tế",
+      "Phần A"
+    ],
+    "language": "vi",
+    "contentHash": "8e6b9f23d9d12492feb99f813b750543a89f9bd260d8d7c488f6c1212d88c5d9"
+  },
+  {
+    "id": "fa59fdc142ca57e999c1e6583175fe0fd79cfe8fd014f4c1dca0d52d610eef21",
+    "title": "Ngừng bắn cục bộ thứ 9 của IAEA có hiệu lực, bắt đầu sửa đường điện cho nhà máy Zaporizhzhia",
+    "summary": "Lệnh ngừng bắn cục bộ thứ 9 do Cơ quan Năng lượng nguyên tử quốc tế (IAEA) làm trung gian đã có hiệu lực ngày 05/12, cho phép sửa chữa đường dây điện ngoài 330 kV Ferosplavna-1 cấp cho Nhà máy điện hạt nhân Zaporizhzhia (ZNPP). Nhà máy mất điện ngoài từ 25/11, lần mất điện ngoài thứ 28 kể từ đầu xung đột, và phải chạy máy phát diesel trong nhiệt độ xuống tới -7°C. Phía nhà máy báo còn đủ diesel cho hơn 10 ngày vận hành và đã nhận 100 tấn nhiên liệu ngày 01/12, chuyến giao đầu tiên kể từ tháng 3.",
+    "category": "Quốc tế",
+    "section": "Phần A",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.iaea.org/newscenter/pressreleases/update-378-iaea-director-general-statement-on-situation-in-ukraine",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5865,
+    "analysis": "Trước đó ngày 01/12, Rosatom đề xuất ngừng bắn từ 05/12 để sửa đường dây trong khi Ukraine chưa xác nhận; việc lệnh ngừng bắn có hiệu lực là diễn biến mới so với đề xuất đã đưa trước đó. ZNPP đang ở trạng thái dừng lạnh nhưng vẫn cần điện cho hệ thống an toàn và làm mát nhiên liệu.\nKết nối lại đường dây giúp giảm rủi ro an toàn hạt nhân trong mùa đông, nhưng IAEA vẫn bày tỏ lo ngại gia tăng và kêu gọi hai bên kiềm chế quân sự tối đa. Nguồn: IAEA (thông cáo chính thức Update 378), đăng 13:57, cập nhật 15:12 giờ Việt Nam ngày 05/12/2026, đối chiếu Kyiv Post.",
+    "tags": [
+      "Quốc tế",
+      "Phần A"
+    ],
+    "language": "vi",
+    "contentHash": "c3aa0140751149cab4ac6628767b2735825645419e2396ed7f736992ec57bd7f"
+  },
+  {
+    "id": "03446cb57157f6057199892db024398098c8e9e01bb0c0757ff74fe76d7aac77",
+    "title": "Việt Nam và Uruguay nâng cấp quan hệ lên Đối tác toàn diện",
+    "summary": "Trong chuyến thăm chính thức Uruguay từ 02–05/12, Phó Chủ tịch nước Võ Thị Ánh Xuân và lãnh đạo Uruguay ra Tuyên bố chung nâng cấp quan hệ hai nước lên Đối tác toàn diện, thông qua tại Montevideo ngày 05/12/2026. Tuyên bố gồm 15 điểm, trong đó thúc đẩy đàm phán Hiệp định Thương mại ưu đãi Việt Nam–MERCOSUR, hợp tác nông nghiệp, khoa học–công nghệ và AI, quốc phòng–an ninh và giao lưu nhân dân. Uruguay đơn phương miễn thị thực cho công dân Việt Nam mang hộ chiếu phổ thông với điều kiện cụ thể.",
+    "category": "Kinh tế & Tài chính",
+    "section": "Phần A",
+    "region": "Việt Nam",
+    "sourceUrl": "https://www.vietnamplus.vn/tuyen-bo-chung-ve-viec-thiet-lap-quan-he-doi-tac-toan-dien-viet-nam-uruguay-post1152656.vnp",
+    "imageUrl": "https://media.vietnamplus.vn/images/al5Nz1ysVIllWEWla-nz8kWGMYDB2j2B_VJoXSSdxVxCwvLJOiSS67E0KEGo2RbfGiQjA4KVjWJFetOzKimv3WBZAnBDmbRvuJGDSF5bFslw_yZlBEoyzzq0JmjYyw77O68Kok39VxEegRpLRCZeeA/ttxvn_pho-chu-tich-nuoc-vo-thi-anh-xuan-hoi-kien-tong-thong-uruguay.jpg.avif",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5866,
+    "analysis": "Hai nước thiết lập quan hệ ngoại giao ngày 11/8/1993; Uruguay giữ cương vị Chủ tịch luân phiên MERCOSUR nửa cuối năm 2026 và đang trong tiến trình gia nhập CPTPP, còn Việt Nam hoan nghênh tiến triển của Uruguay trong đàm phán MERCOSUR.\nKhuôn khổ mới mở thêm kênh kết nối Việt Nam với Mỹ Latinh và Uruguay với ASEAN, hỗ trợ đàm phán thương mại với MERCOSUR; tác động thương mại cụ thể phụ thuộc tiến độ đàm phán, chưa có cam kết số liệu mới. Nguồn: VietnamPlus (TTXVN), đăng 21:07 ngày 05/12/2026, đối chiếu VTV cùng tối.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "Phần A"
+    ],
+    "language": "vi",
+    "contentHash": "95dd27a8f632ac83a02dfa211751bf37177cbd32bf96159ee0969ff0a4a0eb6b"
+  },
+  {
+    "id": "145a72eb7bb518e6bf8598c40ccea6e921c86f110a6f0ee36585f5e093249445",
+    "title": "Tin tặc liên quan Trung Quốc bị nghi dùng công cụ AI Artex xâm nhập hệ thống CIA và FBI",
+    "summary": "New York Times dẫn lời quan chức Mỹ cho biết các vụ xâm nhập gần đây vào hệ thống phân tích tình báo nguồn mở không mật của CIA, Trung tâm Thông tin Tội phạm Quốc gia của FBI và Bộ Nông nghiệp Mỹ được cho là dùng Artex, framework AI tự động hóa trinh sát, tìm và khai thác lỗ hổng. FBI cảnh báo Artex bị dùng từ ít nhất tháng 08/2026, một số vụ đi từ nhắm mục tiêu tới quyền đặc quyền trong dưới 3 giờ; CrowdStrike báo cáo một nhóm liên quan Trung Quốc dùng Artex nhắm hơn 200 tổ chức. Mức độ thiệt hại và dữ liệu bị truy cập chưa rõ.",
+    "category": "Công nghệ & AI",
+    "section": "Phần A",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.moneycontrol.com/world/china-linked-hackers-suspected-of-using-ai-tool-to-breach-cia-fbi-and-other-us-agency-networks-report-article-14096543.html",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5867,
+    "analysis": "Artex do một kỹ sư Trung Quốc phát hành mùa hè 2026, ban đầu phục vụ phòng thủ rồi bị chuyển sang tấn công; CISA cảnh báo việc dùng framework AI dạng agent gia tăng. CIA từ chối bình luận, FBI và Bộ Nông nghiệp chưa phản hồi, phía Trung Quốc bác bỏ cáo buộc.\nĐây là bằng chứng công khai đáng chú ý về AI agent hạ thấp chi phí tấn công ở quy mô nhà nước, với rủi ro lan sang cơ quan chính phủ và hạ tầng trọng yếu; quy kết vẫn ở mức bị nghi, chưa có xác nhận chính thức của cơ quan bị xâm nhập. Nguồn: Moneycontrol tổng hợp New York Times, đăng 10:21 giờ Việt Nam ngày 05/12/2026, đối chiếu cảnh báo của FBI ngày 13/11 và CISA ngày 30/11.",
+    "tags": [
+      "Công nghệ & AI",
+      "Phần A"
+    ],
+    "language": "vi",
+    "contentHash": "b9f04f2fe25b81556b5d36e0534bcf8ebe486184745868681d8e2f02013b7864"
+  },
+  {
+    "id": "8b677c94a70e496f2b0bcb67471286cc4e600f3c1d19ddb1bd09d7ab22c8bd3d",
+    "title": "Ấn Độ khẳng định giữ mục tiêu thâm hụt ngân sách 4,3% GDP bất chấp cú sốc dầu",
+    "summary": "Bộ trưởng Tài chính Ấn Độ Nirmala Sitharaman ngày 05/12 tuyên bố Ấn Độ tự tin đạt mục tiêu thâm hụt ngân sách 4,3% GDP năm tài khóa 2026-27, giảm nhẹ từ 4,4% năm trước, mà không cắt giảm chi tiêu, với mục tiêu thu thuế ròng 28,7 nghìn tỷ rupee (308,64 tỷ USD). Bà cho biết chính phủ đang triển khai biện pháp phía cung để xử lý lạm phát và xem xét ý kiến về thay đổi thuế với nhà đầu tư danh mục nước ngoài. Bà dự kiến gặp Bộ trưởng Tài chính Anh ngày 10/12 tại Đối thoại Kinh tế – Tài chính Ấn Độ – Anh.",
+    "category": "Kinh tế & Tài chính",
+    "section": "Phần B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://www.reuters.com/world/india/indias-finance-minister-confident-meeting-fy27-fiscal-deficit-target-2026-12-05/",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5868,
+    "analysis": "Tuyên bố đưa ra sau khi Ngân hàng Dự trữ Ấn Độ tăng lãi suất 50 điểm cơ bản lên 6% (tin đã đưa); Bộ trưởng khẳng định tăng trưởng nửa cuối năm tài khóa vẫn vững nhờ tiêu dùng và thu thuế hàng hóa – dịch vụ. Đây là tuyên bố của chính phủ, chưa phải số liệu thực hiện cuối kỳ.\nGiữ kỷ luật tài khóa song song thắt chặt tiền tệ giúp củng cố uy tín vĩ mô với nhà đầu tư; rủi ro đến từ giá dầu, giảm thuế tiêu thụ đặc biệt và trợ cấp phân bón cao hơn mà chính Bộ trưởng thừa nhận. Nguồn: Reuters, cập nhật khoảng 20:47 giờ Việt Nam ngày 05/12/2026, đối chiếu Moneycontrol/News18 cùng ngày.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "f1df3485ba7e13da1ce9ebeb98ccf2f0e92797e5251990d9e0be5f8a4c42562f"
+  },
+  {
+    "id": "bf6531c5c263d3860e3a9e18a8b77775b71f6b5a029dba018732ef6795965c49",
+    "title": "Canada thêm 23.900 việc làm trong tháng 11, thị trường đặt cược 95% ngân hàng trung ương tăng lãi suất",
+    "summary": "Kinh tế Canada tạo thêm ròng 23.900 việc làm trong tháng 11, tỷ lệ thất nghiệp giảm xuống 6,4%, là lần tăng việc làm đầu tiên kể từ tháng 7. Đồng đô la Canada mạnh lên mức cao nhất 3 tuần, giao dịch 1,4205 CAD/USD. Khảo sát Reuters cho thấy Ngân hàng Canada dự kiến tăng lãi suất qua đêm 25 điểm cơ bản lên 2,75% vào 09/12 và ít nhất một lần nữa trước giữa 2027; thị trường định giá khả năng tăng lãi suất tuần tới khoảng 95%. Chỉ số PMI Ivey tháng 11 giảm xuống 55,8 từ 58,3, thấp nhất 4 tháng.",
+    "category": "Kinh tế & Tài chính",
+    "section": "Phần B",
+    "sourceUrl": "https://www.reuters.com/markets/us/canadian-dollar-hits-three-week-high-jobs-data-boosts-rate-hike-bets-2026-12-04/",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5869,
+    "analysis": "Dữ liệu lao động vững củng cố lập trường thắt chặt của Ngân hàng Canada nhằm kiềm chế lạm phát trên mục tiêu, trong bối cảnh báo cáo việc làm yếu của Mỹ làm giảm kỳ vọng Fed tăng lãi suất trong 2027.\nChuỗi tăng lãi suất đồng bộ Bắc Mỹ (Fed 08–09/12, Canada 09/12) giữ áp lực lên tỷ giá và chi phí vốn toàn cầu, gồm cả VND; rủi ro phía Canada là thị trường nhà ở suy yếu. Nguồn: Reuters ngày 04/12/2026 (khoảng 22:55 giờ Việt Nam), đối chiếu khảo sát Reuters về lộ trình lãi suất Canada cùng ngày.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "729767cb09977147f6f8c1fd91673828a63e50b374e3451378d874b44cf90e5e"
+  },
+  {
+    "id": "508791eb40e8d334cd05451f8e6945b4d9d1444bfdbd9661eb7e4b73264a6705",
+    "title": "Niềm tin tiêu dùng Mỹ cải thiện tháng thứ hai liên tiếp, kỳ vọng lạm phát hạ nhiệt",
+    "summary": "Chỉ số niềm tin tiêu dùng của Đại học Michigan tăng lên 55,7 đầu tháng 12, từ mức cuối cùng 51,5 của tháng 11, cao hơn dự báo 53,0 của các nhà kinh tế được Reuters khảo sát. Kỳ vọng lạm phát 1 năm giảm xuống 3,5% từ 3,7%; kỳ vọng 5 năm giảm xuống 3,2% từ 3,3%. Giám đốc khảo sát Joanne Hsu lưu ý tài chính cá nhân hiện tại vẫn yếu đi do bất mãn về chi phí sinh hoạt, trong khi kỳ vọng tương lai cải thiện ở nhiều khía cạnh.",
+    "category": "Kinh tế & Tài chính",
+    "section": "Phần B",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.reuters.com/business/us-consumer-sentiment-improves-further-early-december-2026-12-04/",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5870,
+    "analysis": "Dữ liệu công bố ngày 04/12, cùng ngày báo cáo việc làm yếu của Mỹ, cho thấy hộ gia đình bớt bi quan hơn về triển vọng dù vẫn chịu áp lực giá cả — yếu tố Fed cân nhắc khi quyết định lãi suất ngày 08–09/12.\nKỳ vọng lạm phát hạ nhiệt hỗ trợ kịch bản Fed chỉ tăng thêm 2 lần trong 2027 và có thể đỡ tiêu dùng cuối năm, kênh cầu quan trọng cho hàng xuất khẩu Việt Nam; tuy nhiên chỉ số 55,7 vẫn ở vùng thấp lịch sử. Nguồn: Reuters ngày 04/12/2026 (khoảng 22:55 giờ Việt Nam), dữ liệu gốc từ khảo sát Đại học Michigan.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "74c46ffe8c6b47c409036fc1fab4afbfd81a5c6a9741bb8c95e4485eb3c15e53"
+  },
+  {
+    "id": "8ac78541dd4c95e19c509dec985f1329f9817e3f1e6bfc58f58c22ab1b55520c",
+    "title": "Thủ tướng Bỉ triệu tập đàm phán ngân sách khẩn cấp để tránh sụp đổ chính phủ",
+    "summary": "Thủ tướng Bỉ Bart De Wever ngày 05/12 triệu tập các đảng liên minh trở lại bàn đàm phán vào thứ Hai 07/12 nhằm tránh sụp đổ chính phủ sau nhiều tháng không thống nhất được ngân sách năm tới. Ông đặt hạn chót 31/12 cho thỏa thuận và cho rằng chính phủ phải tìm 10 tỷ euro (10,9 tỷ USD) tiết kiệm để giữ tài khóa đi đúng hướng; Ủy ban châu Âu dự báo thâm hụt ngân sách Bỉ năm nay 5,2% GDP, thuộc nhóm cao nhất khu vực euro. Đảng xã hội Flanders Vooruit đòi tăng thuế tài sản để giảm cắt giảm y tế – phúc lợi.",
+    "category": "Kinh tế & Tài chính",
+    "section": "Phần B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://www.reuters.com/business/finance/belgiums-pm-calls-coalition-budget-talks-monday-2026-12-05/",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5871,
+    "analysis": "Liên minh 5 đảng bế tắc ngân sách dẫn tới việc Thủ tướng đệ đơn từ chức ngày 02/11; Vua Philippe yêu cầu các bên nỗ lực tối đa tránh khủng hoảng.\nBế tắc kéo dài làm tăng rủi ro tài khóa cho một thành viên eurozone có thâm hụt cao và có thể gây áp lực lên trái phiếu châu Âu; thỏa thuận trước 31/12 sẽ hạ nhiệt rủi ro này. Nguồn: Reuters, khoảng 18:31 giờ Việt Nam ngày 05/12/2026 (một nguồn tại thời điểm kiểm chứng; số thâm hụt là dự báo của Ủy ban châu Âu).",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "b99572eed6922f4d3a491683f6c796d28de654a089ce3074f864af4ce8b24112"
+  },
+  {
+    "id": "f1c18b91e25e5a10333a584fc7a087374c8f0c6b87a96ce69eac26e08739b944",
+    "title": "Cổ phiếu HNX chuyển về HOSE, thị trường phân thành hai bảng từ 28/12/2026",
+    "summary": "Toàn bộ cổ phiếu niêm yết trên Sở Giao dịch Chứng khoán Hà Nội (HNX) dự kiến chuyển sang Sở Giao dịch Chứng khoán TP.HCM (HOSE) từ 28/12/2026, tập trung giao dịch cổ phiếu niêm yết tại một đầu mối. Thị trường sẽ phân thành Bảng Chính (Prime Board) và Bảng Tiêu chuẩn (Standard Board) theo 4 tiêu chí: vốn điều lệ tối thiểu 1.000 tỷ đồng, trạng thái giám sát bình thường, tỷ lệ cổ phiếu tự do chuyển nhượng tối thiểu 50% (hoặc vốn điều lệ điều chỉnh tối thiểu 500 tỷ đồng) và tỷ lệ sở hữu nước ngoài tối đa tối thiểu 50% (hoặc vốn điều lệ điều chỉnh tối thiểu 500 tỷ đồng). Ngày 23/12/2026 dự kiến là ngày giao dịch cuối cùng tại HNX.",
+    "category": "Kinh tế & Tài chính",
+    "section": "Phần B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://www.vietnamplus.vn/co-phieu-niem-yet-tap-trung-ve-hose-hinh-thanh-2-bang-giao-dich-tu-ngay-28122026-post1152561.vnp",
+    "imageUrl": "https://media.vietnamplus.vn/images/clWnAWh9EcuMa7xYpsgHhf3o-sZBt4lKJNH_YaHuNIxx_ctVfyRkD7YWv5nxA14lmLOP9V0rmf5nq4hWY1Sl_UB9LGWenQLQoi7wMRceHQE/ttxvn-chung-khoan-viet-nam-2101-7784.jpg.avif",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5872,
+    "analysis": "Việc phân bảng thực hiện theo Quyết định 37/2020/QĐ-TTg và Nghị định 155/2020/NĐ-CP cùng các sửa đổi; VNX cho biết quy chế phân loại đang hoàn tất các bước cuối cùng sau khi lấy ý kiến thành viên thị trường. Phân bảng không làm thay đổi quyền và nghĩa vụ của doanh nghiệp.\nCấu trúc hai bảng hướng tới nâng cao chất lượng hàng hóa, minh bạch quản trị và tạo cơ sở phát triển chỉ số, sản phẩm đầu tư mới; doanh nghiệp ở Bảng Tiêu chuẩn có thể chịu áp lực cải thiện quản trị để được nâng hạng. Nguồn: VietnamPlus (TTXVN), đăng 11:03 ngày 05/12/2026.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "a9650b631f0357e8171010d2c2e247c18efe89b1410291992eba00dfbcd934aa"
+  },
+  {
+    "id": "35aadb09d9607f2f18c8ea74aaf88634c4e42b7a52e1425e0823bcc338c5f0f2",
+    "title": "Chủ tịch Quốc hội Trần Thanh Mẫn sẽ thăm chính thức Kazakhstan và Nga từ 8–13/12",
+    "summary": "Theo thông cáo Bộ Ngoại giao ngày 05/12, Chủ tịch Quốc hội Trần Thanh Mẫn cùng Phu nhân và đoàn cấp cao thăm chính thức Kazakhstan và Nga từ 08–13/12/2026, đồng chủ trì Phiên họp lần thứ 5 Ủy ban hợp tác liên Nghị viện Việt Nam–Nga. Thương mại Việt Nam–Kazakhstan 10 tháng đầu 2026 đạt 614,8 triệu USD, tăng 41,2% cùng kỳ; thương mại Việt Nam–Nga 10 tháng đạt 4,46 tỷ USD, bằng 93,5% cả năm 2025; Nga có 253 dự án đầu tư tại Việt Nam với vốn đăng ký khoảng 1,09 tỷ USD.",
+    "category": "Chính trị & Xã hội",
+    "section": "Phần B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://tuoitre.vn/chu-tich-quoc-hoi-tran-thanh-man-cung-phu-nhan-sap-tham-kazakhstan-va-nga-100261205184315269.htm",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5873,
+    "analysis": "Việt Nam–Kazakhstan nâng cấp lên Đối tác chiến lược tháng 05/2025; Ủy ban liên Nghị viện Việt Nam–Nga là mô hình hợp tác liên nghị viện song phương cấp cao đầu tiên của Quốc hội Việt Nam, đã họp 4 phiên.\nChuyến thăm tiếp nối trao đổi cấp cao với hai đối tác trong Liên minh Kinh tế Á–Âu, mở cơ hội hợp tác năng lượng, logistics và giáo dục; đây là thông báo lịch trình, kết quả chuyến thăm chưa diễn ra. Nguồn: Tuổi Trẻ, đăng 19:09, cập nhật 19:14 ngày 05/12/2026, đối chiếu VTV cùng tối.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "ff939876f9083cceb551f89b3e3cfbf9687a0b8b76db0cb23dedbe7ff7d2d7f0"
+  },
+  {
+    "id": "9a42d4b9306e5d8b0c06bc70a1e735cfe89788e439b63477391462be35b6a0c8",
+    "title": "Chủ tịch nước tặng Huân chương Dũng cảm cho ông Thân Nhơn cứu người trước mũi tàu",
+    "summary": "Ngày 05/12, Tổng Bí thư, Chủ tịch nước Tô Lâm ký quyết định tặng Huân chương Dũng cảm cho ông Thân Nhơn (59 tuổi, xã Tam Anh, TP Đà Nẵng) vì hành động cứu người ngày 02/12/2026; lễ trao dự kiến ngày 06/12 với lãnh đạo Bộ Nội vụ và UBND TP Đà Nẵng. Khoảng 11h58 ngày 02/12 tại Km877+600 khu gian Diêm Phổ–Tam Kỳ, ông Nhơn kéo nạn nhân bất tỉnh khỏi đường ray ngay trước khi tàu SE2 (đầu máy 918, 12 toa, khoảng 460,7 tấn, tốc độ hơn 70 km/h) lao tới; tổ lái Trần Thanh Biên và Ngô Văn Hà hãm khẩn cấp và cũng được khen thưởng đột xuất.",
+    "category": "Chính trị & Xã hội",
+    "section": "Phần B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://tuoitre.vn/print/chu-tich-nuoc-ky-quyet-dinh-tang-thuong-huan-chuong-dung-cam-cho-ong-than-nhon-100261205203915518.htm",
+    "imageUrl": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/12/5/1099-17964832534061225404178.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5874,
+    "analysis": "Trước đó ông Nhơn đã nhận bằng khen của Chủ tịch UBND TP Đà Nẵng; sáng 05/12 ông từ chối các đề nghị quyên góp và gia đình không nhờ ai đứng ra kêu gọi.\nViệc ghi nhận cấp Nhà nước tôn vinh hành động cứu nạn đường sắt, đồng thời nhắc nhở an toàn tại đường ngang có cần chắn tự động. Nguồn: Tuổi Trẻ, tối 05/12/2026 (dấu thời gian bài 20:39 giờ Việt Nam), đối chiếu VnExpress cùng ngày về bối cảnh.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "878fe410d2f5f3f5ca36a5abaa4be8a8e35821e8283d3352268ecb8d66139b16"
+  },
+  {
+    "id": "feed4b052325644b5ff413191a0dedd171a2e833857ece19d36443d6794467ca",
+    "title": "Mưa lớn chiều 5/12 khiến TP.HCM ngập tại rốn ngập Hồ Học Lãm, xe chết máy hàng loạt",
+    "summary": "Chiều 05/12, trời tối sầm rồi mưa lớn trút xuống nhiều khu vực TP.HCM như phường Bình Đông, Chợ Lớn và An Lạc; tại rốn ngập Hồ Học Lãm (phường An Lạc), đường ngập sâu khiến nhiều xe chết máy, công nhân tan làm chiều thứ Bảy phải lội nước về nhà và người bán hàng rong mất khách. Thanh Niên cho biết rãnh áp thấp xích đạo hoạt động trở lại kết hợp vùng áp thấp trên Biển Đông gây mưa trái mùa mới tại Nam bộ.",
+    "category": "Chính trị & Xã hội",
+    "section": "Phần B",
+    "sourceUrl": "https://thanhnien.vn/troi-toi-sam-tphcm-mua-lon-chieu-712-nguoi-dan-chat-vat-qua-ron-ngap-den-ngom-185261205180002158.htm",
+    "imageUrl": "https://images2.thanhnien.vn/528068263637045248/2026/12/5/tnw-img5387-17964675859191843961572.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5875,
+    "analysis": "Đây là diễn biến thực tế nối tiếp cảnh báo vùng áp thấp Biển Đông đã đưa trước đó; dự báo từ 06/12 mưa trái mùa gia tăng và mở rộng sang nhiều khu vực, tâm mưa ở miền Tây gồm Cà Mau, Cần Thơ, Vĩnh Long và Đồng Tháp.\nNgập cục bộ vào giờ tan tầm gây ách tắc và thiệt hại sinh kế nhỏ lẻ, đồng thời cảnh báo nguy cơ ngập tiếp diễn trong những ngày tới tại Nam bộ. Nguồn: Thanh Niên, đăng 18:02, cập nhật 20:01 ngày 05/12/2026.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "82d4e8bdc649760540c75075a8435c48678990036487050b01e097751af1759d"
+  },
+  {
+    "id": "68ff243877311fc89a2b0d88d4a328a17902b64899883fa5613244ba93c98be6",
+    "title": "Ít nhất 30 người chết trong các vụ tấn công ở bang Plateau, Nigeria",
+    "summary": "Các tay súng tấn công nhiều làng ở khu vực Barkin Ladi, bang Plateau từ tối thứ Năm đến thứ Sáu; Reuters dẫn Hội Thanh niên Berom và chính quyền bang cho biết ít nhất 30 người chết và hàng chục nhà bị đốt. Anadolu dẫn cùng hội thanh niên cho biết hơn 1.000 nhà và một số nhà thờ bị phá hủy, hàng nghìn người phải rời nhà; riêng cộng đồng Exland ghi nhận 30 người chết tính đến 16h thứ Sáu và một số người còn mất tích.",
+    "category": "Chính trị & Xã hội",
+    "section": "Phần B",
+    "sourceUrl": "https://www.reuters.com/world/africa/least-30-killed-attacks-nigerias-plateau-state-youth-group-says-2026-12-05/",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5876,
+    "analysis": "Plateau là vùng giao thoa giữa miền Bắc đa số Hồi giáo và miền Nam đa số Kitô giáo, nơi bạo lực tái diễn do tranh chấp đất đai, sắc tộc và tôn giáo; Nigeria dự kiến bầu cử tổng thống và quốc hội ngày 16/01/2027.\nSố thương vong có thể tăng do khó liên lạc, gây áp lực an ninh và nhân đạo tại vùng nông nghiệp miền Trung Nigeria; quy mô nhà cháy chênh lệch giữa Reuters (hàng chục) và hội thanh niên (hơn 1.000) và chưa được cơ quan an ninh xác minh độc lập. Nguồn: Reuters ngày 05/12/2026 (ghi nhận tối 5/12 giờ Việt Nam), đối chiếu Anadolu Agency cùng ngày.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "7235ea61c1b54245adae3fe3f7d69636b105f41379ebad02dd22328bdd131d50"
+  },
+  {
+    "id": "849b53a96b63ca390f4544df83adcdbe1014284dd2dc7c5f2c20ad43191f3f46",
+    "title": "TSMC đính chính: tổng đầu tư Arizona vẫn 265 tỷ USD, không phải 365 tỷ USD",
+    "summary": "Tại lễ khởi công giai đoạn 5 nhà máy Phoenix ngày 04/12, Chủ tịch TSMC C.C. Wei nhắc khoản 100 tỷ USD và Tổng thống Trump nói tổng đầu tư thành 365 tỷ USD. TSMC sau đó nói với Reuters khoản 100 tỷ USD đã công bố từ tháng 7 và nằm trong tổng 265 tỷ USD chính thức, tức không phải khoản tăng thêm. Kế hoạch Arizona gồm 12 cơ sở fab và đóng gói tiên tiến cùng trung tâm R&D; TSMC nêu 40.000 việc làm xây dựng, 18.000 việc làm của hãng và 20.000 việc làm gián tiếp.",
+    "category": "Công nghệ & AI",
+    "section": "Phần B",
+    "sourceUrl": "https://www.reuters.com/world/asia-pacific/tsmc-says-it-has-not-increased-investment-arizona-factory-2026-12-05/",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5877,
+    "analysis": "TSMC là mắt xích trung tâm của chuỗi cung ứng chip AI cho Nvidia, Apple, AMD, Broadcom và Qualcomm; đây là diễn biến đính chính so với tin bổ sung 100 tỷ USD đã đưa sáng 05/12.\nĐính chính chính thức tránh thổi phồng con số; quy mô 265 tỷ USD vẫn là cam kết sản xuất chip tiên tiến lớn tại Mỹ, trong khi Nhà Trắng vẫn giữ con số 365 tỷ USD — hai phía chưa thống nhất. Nguồn: Reuters, bài đính chính ngày 05/12/2026, đối chiếu thông cáo chính thức của TSMC ngày 04/12.",
+    "tags": [
+      "Công nghệ & AI",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "65c5c0d5f1dc756d70b209dd78114f05070713fdcde9edff3dea13ca0fcc5205"
+  },
+  {
+    "id": "14d0897c30d9ec5085715adad78c185b3b5309b5f2d34c7f5aa3fa437207ec8c",
+    "title": "FT: hệ thống của Anthropic và OpenAI dễ tổn thương trước tin tặc nhà nước Trung Quốc",
+    "summary": "Financial Times dẫn các đánh giá an ninh cho biết mô hình của Anthropic và OpenAI vẫn rất dễ tổn thương trước tin tặc Trung Quốc và các quốc gia khác, với nguy cơ bị lạm dụng ở mức thảm khốc. Hai phòng thí nghiệm được xếp ở mức an ninh 3 trên thang tối đa 5 của RAND, hoặc thấp hơn một chút, theo hai nguồn tin quen thuộc. Reuters cho biết chưa thể kiểm chứng độc lập báo cáo này và hai công ty chưa phản hồi yêu cầu bình luận.",
+    "category": "Công nghệ & AI",
+    "section": "Phần B",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.channelnewsasia.com/business/anthropic-and-openai-systems-vulnerable-chinese-state-hackers-ft-reports-6605986",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5878,
+    "analysis": "Báo cáo xuất hiện khi các công ty công nghệ Mỹ thúc đẩy áp dụng mã hóa hậu lượng tử vì lo ngại AI giải được bài toán mật mã; NSA nói các phát hiện chưa công bố của các hãng AI tạo mối đe dọa đáng kể cho mã hóa nhưng rủi ro chưa tức thời và lan rộng. Giám đốc khoa học Anthropic Jared Kaplan kêu gọi cho phép đánh giá độc lập tiếp cận hệ thống nội bộ.\nNếu đánh giá đúng, khoảng cách giữa năng lực mô hình và an ninh vận hành của các phòng thí nghiệm frontier là rủi ro hệ thống cho doanh nghiệp và chính phủ dùng AI; hiện kết luận dựa trên nguồn tin của FT, chưa được Reuters xác minh. Nguồn: CNA dẫn Reuters/FT, đăng 03:11 giờ Việt Nam ngày 05/12/2026.",
+    "tags": [
+      "Công nghệ & AI",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "774cdec20c5bf183a6e0711e9cbd2e4aa0bf17f58336bbc9d5a8dd39085e5ac7"
+  },
+  {
+    "id": "1ad5dee322148bdde903d063189ade9825469f77e15a7cbfc00c4f7573658839",
+    "title": "10 lỗ hổng Veeam và OpenEMR đang bị khai thác thực tế",
+    "summary": "Trung tâm An ninh mạng Canada cảnh báo hai lỗ hổng Veeam Service Provider Console đã vá tháng 08/2026 (bản 9.3.0.35057) đang bị khai thác: CVE-2026-58072 (CVSS 9.0, ghi file tùy ý dẫn tới thực thi mã từ xa) và CVE-2026-58073 (CVSS 9.5, mạo danh agent để lấy thông tin xác thực); cả hai vào danh mục lỗ hổng bị khai thác của EU ngày 23/11. Với OpenEMR, VulnCheck ghi hơn 1.000 cuộc tấn công vào honeypot từ 09/11 từ 12 địa chỉ IP, khai thác 8 lỗ hổng (cao nhất CVE-2026-24849, CVSS 9.9) để trộm thông tin xác thực cơ sở dữ liệu, cài web shell và implant có SSH backdoor; một chiến dịch đi từ trộm thông tin xác thực tới web shell trong dưới 4 phút.",
+    "category": "Công nghệ & AI",
+    "section": "Phần B",
+    "sourceUrl": "https://thehackernews.com/2026/12/hackers-exploit-10-veeam-and-openemr.html",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEi5U7YGcWksEQiJoUlL40RDdHxbxG-ahWKrS2QVQxxVMREzc3sNAghds2i1f_iVluq-OEKYCW-WKvqDr2ODQHPNW6-H7MxgXCVmsc57pRK3IkkFAfAYprON0CoS05jdc6u1sooXXEBG7aR5z0mKKHBpRd9_VaFZSoweplyANRJtF-rh9DXtpMWbmzs5hK1u/s1600/open-veeam.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5879,
+    "analysis": "OpenEMR là phần mềm hồ sơ sức khỏe điện tử mã nguồn mở; hơn 100 lỗ hổng được công bố chỉ một ngày trước đợt khai thác đầu tiên được ghi nhận.\nNhà cung cấp dịch vụ sao lưu và cơ sở y tế dùng OpenEMR chưa vá đối mặt rủi ro trực tiếp; khuyến nghị cập nhật OpenEMR 8.5.0, hạn chế truy cập internet trực tiếp, kiểm tra web shell và khóa SSH. Chưa có chi tiết nạn nhân Veeam thành công. Nguồn: The Hacker News, ngày 05/12/2026 (trang không hiển thị giờ phút đăng).",
+    "tags": [
+      "Công nghệ & AI",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "860a0d939553fe60fa8c684bf35adce7b74709ba68d7a2bdd77657374f66d5e6"
+  },
+  {
+    "id": "10d4ec9f8ebe3f02d3901017bb60d9031996cdc738f0eddc8c3b050990a9df8f",
+    "title": "GL.iNet thừa nhận tự dùng reverse shell vào router khách hàng khi ứng phó sự cố",
+    "summary": "Trong cập nhật sự cố ngày 04/12, GL.iNet xác nhận các kết nối reverse shell tới 170.39.226.219 trong ngày 20–21/11 là hoạt động điều tra và khắc phục của chính hãng. Trước đó RemoteToHome Consulting báo hoạt động đáng ngờ trên 152/183 router khảo sát, gồm 24 reverse shell quyền root, 47 backdoor bền bỉ cũ và 81 dấu hiệu thực thi lệnh từ xa. GL.iNet nói kẻ tấn công khai thác lỗi cấu hình quyền trong dịch vụ nhắn tin GoodCloud, đã vá phía cloud ngày 20/11 lúc 05:44 UTC; hãng xin lỗi vì thông báo muộn, thuê đơn vị độc lập rà soát và phát hành firmware vá.",
+    "category": "Công nghệ & AI",
+    "section": "Phần B",
+    "sourceUrl": "https://www.bleepingcomputer.com/news/security/glinet-admits-using-reverse-shells-on-routers-during-breach-response/",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5880,
+    "analysis": "Vụ xâm nhập GoodCloud tháng 11 (đã đưa trước đó) khiến router và thiết bị KVM bị nhiễm mã độc tùy biến; việc hãng thừa nhận tự dùng reverse shell là diễn biến mới.\nRemoteToHome cho rằng hãng dùng cùng lỗ hổng command injection qua kết nối không mã hóa có thể bị chặn hoặc chuyển hướng để chiếm quyền root — đây là cáo buộc của nhà nghiên cứu, chưa có bằng chứng bên thứ ba đã chặn; câu hỏi về sự đồng ý của khách hàng và số thiết bị bị ảnh hưởng vẫn chưa được trả lời. Nguồn: BleepingComputer, đăng 22:05 giờ Việt Nam ngày 05/12/2026.",
+    "tags": [
+      "Công nghệ & AI",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "d1a7f730b5c390c14a16369a25de474f96784af4426eda07c147146bdb0b9450"
+  },
+  {
+    "id": "f95525f768f8265edf65c14c1850edb736c86226ac29253e2a45c6b84e2869bd",
+    "title": "YouTube cắt doanh thu đăng ký cho nhạc tạo hoàn toàn bằng AI, thêm công cụ phát hiện giọng hát bị nhái",
+    "summary": "YouTube loại nhạc tạo hoàn toàn bằng AI khỏi chia sẻ doanh thu đăng ký Premium và YouTube Music, đồng thời triển khai công cụ quét tự động phát hiện nội dung AI nhái giọng hát của nghệ sĩ tham gia để nghệ sĩ quyết định yêu cầu gỡ hoặc để lại. Nền tảng cũng ưu tiên nhạc do người làm trong gợi ý và gắn nhãn bài có AI đóng vai trò đáng kể; nhạc AI hoàn toàn vẫn có thể ở lại và kiếm tiền quảng cáo nếu đáp ứng quy định kiếm tiền. YouTube nói có hơn 150 triệu thuê bao Premium/Music theo số liệu tháng 10.",
+    "category": "Công nghệ & AI",
+    "section": "Phần B",
+    "sourceUrl": "https://www.storyboard18.com/digital/youtube-to-demonetise-fully-ai-generated-music-launch-voice-detection-tool-to-protect-artists-116146.htm",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5881,
+    "analysis": "Spotify cho biết đã gỡ 50 triệu bài bị xếp là AI slop hoặc spam khỏi gợi ý trong năm, cho thấy các nền tảng nhạc đang siết nội dung AI sản xuất hàng loạt.\nThay đổi tác động trực tiếp kinh tế của nhà sản xuất nhạc AI hàng loạt và bảo vệ thu nhập nghệ sĩ; rủi ro nằm ở phân loại nhạc hoàn toàn AI dựa trên khai báo đối tác và công cụ phát hiện tự động, chưa rõ tỷ lệ dương tính giả. Nguồn: Storyboard18, đăng 15:51 giờ Việt Nam ngày 05/12/2026, dựa trên bài blog của YouTube ngày 04/12.",
+    "tags": [
+      "Công nghệ & AI",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "55db6306b9f3d560166b2a6c8e889b0fc11dca95cf6a11ecf8c9d8fd6f8b65b4"
+  },
+  {
+    "id": "ef2e98a9c27df982f184cfa1171e5a52d33ce3409528f5b9295d7fe52a403d50",
+    "title": "\"Mua sự chú ý AI\" giá 100.000–200.000 USD bị phanh phui trên Hacker News",
+    "summary": "Nền tảng: Hacker News. Nội dung: bài \"Your attention costs $100k\" cho rằng các màn ra mắt AI tưởng viral tự nhiên trên X thực chất được agency Doomers AI tổ chức với giá khởi điểm 100.000 USD, nay tăng lên 200.000 USD; creator kỹ thuật trên X được trả khoảng 40–50 USD/1.000 lượt xem, bài ra mắt được gieo tới 80–100 tài khoản trong giờ đầu. Like/Reactions: 546 HN points. Comments/Replies: 261. Shares/Reposts: N/A (HN không công khai). Số bài độc lập: 1 thread HN chính kèm bài gốc cùng tác giả. Thời điểm ghi nhận: 22:16 ngày 05/12/2026 (giờ Việt Nam).",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "Phần B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://tornikeo.com/your-attention-costs-100k/",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5882,
+    "analysis": "Vì sao đang HOT: đứng đầu trang nhất HN trong khung tối, chạm nỗi nghi ngờ hype AI là marketing trả tiền. Quan điểm nổi bật: PR trả tiền không công khai làm mất niềm tin vào tín hiệu cộng đồng; một số ý kiến cho rằng công cụ được nhắc tới vẫn hữu ích thật và làn sóng ban đầu có phần không tự nhiên.\nĐiểm HOT: Chưa đủ dữ liệu (Like 546, Comments 261, Shares/Reposts N/A, thiếu chuỗi tăng trưởng 24h chuẩn hóa, chỉ 1 thread chính). Tác động: tăng hoài nghi về tính tự nhiên của các màn ra mắt AI và độ tin cậy của tín hiệu viral trên X/HN. Nguồn: bài gốc tornikeo.com, ghi nhận 22:16 ngày 05/12/2026.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "7209e319c2e8292d6c8ad869bf5e6eb4694b6b094a9b361fbb9aad77b558f51f"
+  },
+  {
+    "id": "07b763b3a61569a604a838569b6d76d35ea5525e8218fccb6ff3a5e98f917c0b",
+    "title": "California thúc đẩy quyền được gặp nhân viên hỗ trợ con người thay chatbot",
+    "summary": "Nền tảng: Hacker News. Nội dung: dự luật AB 1609 (Right to Human Customer Service Act) yêu cầu doanh nghiệp tư nhân lớn (doanh thu trên 500 triệu USD/năm) nỗ lực thiện chí kết nối khách hàng với nhân viên con người trong 15 phút khi được yêu cầu, cấm giả danh chatbot là người thật và phải công khai chatbot là AI; đây là dự luật đang trong quá trình lập pháp, chưa khẳng định đã thành luật. Like/Reactions: 306 HN points. Comments/Replies: 176. Shares/Reposts: N/A. Số bài độc lập: 1 thread HN, đối chiếu văn bản dự luật chính thức. Thời điểm ghi nhận: 22:16 ngày 05/12/2026 (giờ Việt Nam).",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "Phần B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5883,
+    "analysis": "Vì sao đang HOT: trải nghiệm bị chatbot chặn hoàn tiền hoặc hủy đăng ký là nỗi bức xúc phổ biến, gắn với làn sóng thay nhân viên hỗ trợ bằng AI. Quan điểm nổi bật: bot cố tình làm khách bỏ cuộc trước khi được hoàn tiền; ý kiến ngược lại cho rằng luật phản ứng theo năng lực LLM hiện tại, có thể đội chi phí và sớm lỗi thời; gốc rễ là doanh nghiệp lớn thiếu cạnh tranh.\nĐiểm HOT: Chưa đủ dữ liệu (Like 306, Comments 176, Shares/Reposts N/A, thiếu tăng trưởng 24h chuẩn hóa, 1 thread). Tác động: nếu thông qua, đây là tiền lệ pháp lý giới hạn việc thay thế hoàn toàn hỗ trợ con người bằng chatbot ở doanh nghiệp lớn. Nguồn: văn bản dự luật trên CalMatters Digital Democracy, ghi nhận 22:16 ngày 05/12/2026.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "e428e89a5bb262e6310217a9996c0b4f94aaf89cc906c141bf8411c43af2077a"
+  },
+  {
+    "id": "b6e7d1218bb6bee5943d27763552a32527055edd2bf763486fd3f44986deb304",
+    "title": "ESLint nói không với viết lại bằng Rust, tranh luận tốc độ công cụ JavaScript nóng lên",
+    "summary": "Nền tảng: GitHub Discussions + Hacker News. Nội dung: maintainer ESLint giải thích vì sao không viết lại bằng Rust: đội ngũ toàn tình nguyện viên bán thời gian, hệ sinh thái plugin/parser bằng JavaScript, V8 không hề chậm (vấn đề là deoptimization, GC và slow paths), thay đổi duyệt AST mới giảm 9–10% runtime trên codebase lớn; hướng đi là module native qua napi-rs cho parser thay vì viết lại toàn bộ. Like/Reactions: 78 HN points (reactions trên GitHub Discussion: N/A). Comments/Replies: 73 bình luận HN. Shares/Reposts: N/A. Số bài độc lập: 2 (GitHub Discussion và thread HN). Thời điểm ghi nhận: 22:16–22:17 ngày 05/12/2026 (giờ Việt Nam), thread HN đăng khoảng 21:16 cùng ngày.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "Phần B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://github.com/eslint/eslint/discussions/21626",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5884,
+    "analysis": "Vì sao đang HOT: tỷ lệ bình luận/điểm gần 1:1 cho thấy tranh luận gay gắt; tốc độ lint là chi phí CI thật khi phát triển có agent hỗ trợ. Quan điểm nổi bật: chuyển sang oxlint tiết kiệm khoảng 150 giờ compute/tuần theo một người dùng; ý kiến khác cho rằng bảo mật và cây dependency mới là vấn đề lớn; không viết lại thì các linter Rust thay thế sẽ tiếp tục chiếm thị phần.\nĐiểm HOT: Chưa đủ dữ liệu (Like 78, Comments 73, Shares/Reposts N/A, thiếu số bình luận GitHub chuẩn hóa). Tác động: ảnh hưởng lựa chọn toolchain JS/TS của nhiều đội phát triển và củng cố xu hướng công cụ Rust cạnh tranh ESLint. Nguồn: GitHub Discussion của ESLint, ghi nhận 22:16 ngày 05/12/2026.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "973e91ce07c902de859fd8ad43175da1afc41a2d39bc76fdf6c00fbf303337a2"
+  },
+  {
+    "id": "2e8e0200c9dbc0b2a5a4b5d3881fede83ca8ae29fcbfe86d4c22f190b0285dfe",
+    "title": "Skibidi Toilet 83 (part 3) leo bảng thịnh hành YouTube Việt Nam",
+    "summary": "Nền tảng: YouTube Việt Nam. Nội dung: tập mới của series hoạt hình Skibidi Toilet (trận Duchess vs G-Toilet) xuất hiện trong top 25 thịnh hành Việt Nam, kèm làn sóng video reaction và giải mã chi tiết ẩn. Like/Reactions: 224,1 nghìn likes; 5,6 triệu lượt xem (snapshot từ YouTube Data API mostPopular). Comments/Replies: N/A. Shares/Reposts: N/A. Số bài độc lập: video gốc kèm nhiều video reaction/theory đăng trong 1–2 ngày qua (quan sát qua tìm kiếm, không đếm toàn nền tảng). Thời điểm ghi nhận: khoảng 20:11 ngày 05/12/2026 (giờ Việt Nam).",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "Phần B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://www.youtube.com/watch?v=e07HktRsbKk",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5885,
+    "analysis": "Vì sao đang HOT: series có cộng đồng fan toàn cầu lớn; tập mới kích hoạt chuỗi nội dung phái sinh trong thời gian ngắn. Quan điểm nổi bật: các video theory tập trung vào quan hệ G-Toilet–Duchess và các chi tiết ẩn trong trận đấu.\nĐiểm HOT: Chưa đủ dữ liệu (Like 224,1 nghìn, lượt xem 5,6 triệu, Comments/Shares N/A, thiếu chuỗi tăng trưởng 24h chuẩn hóa). Tác động: giải trí thuần túy, cho thấy sức lan của nội dung hoạt hình web vào bảng thịnh hành Việt Nam. Nguồn: video gốc trên YouTube, ghi nhận khoảng 20:11 ngày 05/12/2026.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "d75450bb7f2eb2c422c220859587351d3a4eba77481460705302699d82e383fe"
+  },
+  {
+    "id": "d4fb84e4e8d163e2f2565071e51499278da3edf8da55468d1107f62532030c8e",
+    "title": "Keystone: thay phần cứng AI Key 799 USD của Ubiquiti bằng phần mềm mã nguồn mở tự host",
+    "summary": "Keystone tự host đóng vai AI Key/AI Port ảo cho UniFi Protect: tìm kiếm video bằng tiếng Anh tự nhiên, mô tả sự kiện, nhận diện người, xe và biển số bằng mô hình chạy local, hỗ trợ camera ONVIF bên thứ ba. Repo ghi nhận 948 stars và 66 forks khi kiểm tra ngày 05/12/2026; dự án không chính thức, không liên kết Ubiquiti, đã test Protect 7.3/7.4 theo thông tin dự án.",
+    "category": "Công nghệ & AI",
+    "section": "Phần D",
+    "sourceUrl": "https://github.com/seeARMS/keystone",
+    "collectedAt": "2026-12-05T17:54:52.097Z",
+    "sourceRow": 5886,
+    "analysis": "Công cụ phù hợp cho người dùng homelab và hệ camera nhỏ muốn có tính năng AI của UniFi Protect mà không mua AI Key 799 USD và AI Port 199 USD, đồng thời giữ dữ liệu trong mạng nội bộ.\nHạn chế: rủi ro tương thích và pháp lý vì mô phỏng giao thức nhận diện thiết bị của hãng, dù dự án không kèm firmware độc quyền; hiệu năng nhận diện chưa có đánh giá độc lập. Giá: mã nguồn mở trên GitHub (điều khoản theo repo). Nguồn: repo chính thức seeARMS/keystone trên GitHub, ghi nhận 21:59 ngày 05/12/2026 (giờ Việt Nam).",
+    "tags": [
+      "Công nghệ & AI",
+      "Phần D"
+    ],
+    "language": "vi",
+    "contentHash": "e2e0eb9579acbaab5adea9041ae70bc57dcb446ab0be2f00c1c01dc4570a6324"
   }
 ]
