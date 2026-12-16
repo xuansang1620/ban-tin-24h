@@ -1,9 +1,9 @@
 {
-  "lastUpdatedAt": "2026-12-15T13:17:01.195Z",
-  "inputRows": 7119,
-  "validRows": 7104,
+  "lastUpdatedAt": "2026-12-16T08:00:00.800Z",
+  "inputRows": 7235,
+  "validRows": 7220,
   "duplicates": 15,
   "rejectedRows": 0,
-  "outputRows": 7136,
+  "outputRows": 7252,
   "source": "https://docs.google.com/spreadsheets/d/1BKvEFsK-SjtW0CPBylrXOWSNIo7vDEWhEFemPsOs--Y/edit?gid=0#gid=0"
 }
