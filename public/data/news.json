@@ -133595,5 +133595,375 @@
     ],
     "language": "vi",
     "contentHash": "27e5f38b316b58248c277b840b3ad618efc41bf84ebb1c464dc64f4c05271d77"
+  },
+  {
+    "id": "5ce3b702878f5d4a8c14d001d4b27b4c37a0946aa5b2483050b37b08820982f1",
+    "title": "ECB dự kiến tăng lãi suất lên 2,75% hôm nay 17/12, thị trường chờ tín hiệu 2027",
+    "summary": "Reuters: 73/73 nhà phân tích khảo sát dự báo ECB tăng 25 điểm cơ bản lên 2,75% ngày 17/12, lần tăng thứ ba trong năm khi lạm phát từng gấp đôi mục tiêu 2% vì giá năng lượng.",
+    "category": "Kinh tế & Tài chính",
+    "section": "A – Top 5",
+    "sourceUrl": "https://www.reuters.com/business/ecb-hike-rates-again-investors-look-ahead-2027-2026-12-16/",
+    "collectedAt": "2026-12-17T01:45:51.344Z",
+    "sourceRow": 7307,
+    "analysis": "Khoảng nửa giới quan sát dự báo tăng thêm một lần, có thể tháng 3/2027; nửa còn lại cho rằng đây là lần cuối chu kỳ. PMI eurozone tháng 12 vừa xuống 51,3, thấp nhất 6 tháng.\nTín hiệu lộ trình ảnh hưởng euro, lợi suất trái phiếu và chi phí vốn châu Âu; tăng lãi khi tăng trưởng yếu làm rủi ro suy giảm đầu 2027 lớn hơn. Nguồn: Reuters, 16/12/2026.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "A – Top 5"
+    ],
+    "language": "vi",
+    "contentHash": "51152303bf0738fddb02c03bc7d60fff08613d48be042fb5e3bfa1f097eaf4aa"
+  },
+  {
+    "id": "197ef646617ee55b028bfda1b941a34a04c5d2ee647fd9d70ab9fb44ea0ab0a0",
+    "title": "Samsung nâng cam kết đầu tư chip tại Texas lên tối đa 133 tỷ USD",
+    "summary": "Tổng cam kết tăng từ hơn 37 tỷ lên tối đa 133 tỷ USD; khoảng 75 tỷ USD cho ba nhà máy mới ở Taylor làm logic chip 2nm hoặc tiên tiến hơn, gồm base die HBM và đóng gói tiên tiến. Fab Taylor đầu tiên đã vận hành, mục tiêu sản xuất hàng loạt 2027.",
+    "category": "Công nghệ & AI",
+    "section": "A – Top 5",
+    "sourceUrl": "https://www.reuters.com/business/samsung-increase-chips-investment-texas-133-billion-2026-12-16/",
+    "collectedAt": "2026-12-17T01:45:51.344Z",
+    "sourceRow": 7308,
+    "analysis": "Nhu cầu chip AI và chính sách đưa sản xuất bán dẫn tiên tiến về Mỹ; Bộ Thương mại Mỹ nói phần tăng thêm 96 tỷ USD, tổng 5 cơ sở tại Mỹ.\nTăng năng lực foundry/HBM ngoài châu Á; rủi ro tiến độ, chi phí và khách hàng neo chưa công bố. 133 tỷ là mức tối đa theo kế hoạch, chưa phải đã chi. Nguồn: Reuters 16/12.",
+    "tags": [
+      "Công nghệ & AI",
+      "A – Top 5"
+    ],
+    "language": "vi",
+    "contentHash": "53b5c96e185ea76e1d2ee88d9cb274b9a86e0076e32a5078a12b8de5da856c4a"
+  },
+  {
+    "id": "2834fb96e9c0805cba3abcc29fcdc8dd055337282828d0b088a594789887c963",
+    "title": "Ý cấm trẻ dưới 13 tuổi có tài khoản mạng xã hội",
+    "summary": "Ý cấm dưới 13 tuổi lập tài khoản mạng xã hội; 13–14 tuổi chỉ dùng tài khoản liên kết cha mẹ; từ 15 tuổi mới độc lập. Nền tảng phải xác minh tuổi theo hướng dẫn AGCOM trong 9 tháng; ứng dụng giáo dục được miễn.",
+    "category": "Chính trị & Xã hội",
+    "section": "A – Top 5",
+    "sourceUrl": "https://www.reuters.com/legal/government/italy-joins-global-crackdown-childrens-social-media-use-2026-12-16/",
+    "collectedAt": "2026-12-17T01:45:51.344Z",
+    "sourceRow": 7309,
+    "analysis": "Trong sắc lệnh an ninh của chính phủ Meloni, cùng làn sóng Australia cấm dưới 16, Anh dự kiến cấm dưới 16 từ tháng 5 tới, Thổ Nhĩ Kỳ/Hy Lạp cấm dưới 15.\nÁp lực tuân thủ với TikTok, YouTube, Meta; tranh luận sức khỏe tâm thần trẻ em, quyền riêng tư xác minh tuổi và lách luật. Nguồn: Reuters 16/12, crawl 03:24 17/12 GMT+7.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "A – Top 5"
+    ],
+    "language": "vi",
+    "contentHash": "17dfda4eb9f6afaae52dd7c3ee896cec7a6db39be65a9f7729b17bf195bc5ff9"
+  },
+  {
+    "id": "2727a6fdfae20885b0ad908cb31efa25ecffddb042e870408ce5675715d1c2c0",
+    "title": "Apple và Micron ký thỏa thuận chip nhớ sản xuất tại Mỹ trị giá 8,5 tỷ USD",
+    "summary": "Cam kết tài chính trực tiếp khoảng 8,5 tỷ USD sản xuất chip nhớ tại Manassas, Virginia cho modem 5G tự phát triển của Apple, dự kiến sản xuất từ 2028 kéo dài sau 2030; Micron đầu tư thêm hơn 1 tỷ USD mở rộng nhà máy.",
+    "category": "Kinh tế & Tài chính",
+    "section": "A – Top 5",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.reuters.com/business/retail-consumer/micron-apple-sign-85-billion-deal-us-made-memory-chips-2026-12-16/",
+    "collectedAt": "2026-12-17T01:45:51.344Z",
+    "sourceRow": 7310,
+    "analysis": "Củng cố chuỗi cung ứng bán dẫn nội địa Mỹ khi nhu cầu chip nhớ vượt cung; hai hãng không công bố thời gian bao phủ cam kết.\nKhông nên suy diễn thành doanh thu hằng năm; giảm phụ thuộc nhập khẩu chip nhớ cho thiết bị Apple. Nguồn: Reuters 16/12/2026.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "A – Top 5"
+    ],
+    "language": "vi",
+    "contentHash": "8043dcee9290f2853b305b6d5e6d23f4b51c323bb15ba75c60bb1485efa8e8d5"
+  },
+  {
+    "id": "7fcfe35a013a02f52cc44bb16d6b19ac1475ffe208242552c161418034c3d59f",
+    "title": "Replit mua Cline, agent lập trình mã nguồn mở hơn 15 triệu lượt tải",
+    "summary": "Thương vụ thứ tư và lớn nhất của Replit; toàn bộ đội Cline gia nhập ngay; Cline hơn 15 triệu lượt tải, hơn 100.000 người dùng hoạt động/ngày, giữ Apache 2.0. Giá không công bố chính thức.",
+    "category": "Công nghệ & AI",
+    "section": "A – Top 5",
+    "sourceUrl": "https://replit.com/news/replit-acquires-cline",
+    "collectedAt": "2026-12-17T01:45:51.344Z",
+    "sourceRow": 7311,
+    "analysis": "Replit bổ sung chạy agent on-premises/tại máy của Cline vào nền tảng cloud, doanh nghiệp chọn model và hạ tầng.\nĐua agent lập trình chuyển sang kiểm soát harness và triển khai riêng; số liệu 15 triệu/100.000 theo Replit, chưa kiểm chứng độc lập. Nguồn: Replit 16/12.",
+    "tags": [
+      "Công nghệ & AI",
+      "A – Top 5"
+    ],
+    "language": "vi",
+    "contentHash": "6e927c991e9e199546aa4f63ab80c90a89ac76db8264ce7b34fc194f45e28742"
+  },
+  {
+    "id": "c63f2716a42879ed81cccd1867069e1216039a2b70d24ad0b8b051a122206c2b",
+    "title": "Giá xăng dầu trong nước được dự báo giảm 600–1.600 đồng/lít chiều 17/12",
+    "summary": "Thương nhân đầu mối dự báo giảm 600–1.600 đồng/lít tại kỳ điều hành chiều 17/12, chưa tính Quỹ bình ổn. Giá hiện hành: E5 RON92 17.920, E10 RON95-III 18.730, diesel 0,05S 23.800 đồng/lít.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B – Theo lĩnh vực",
+    "sourceUrl": "https://thanhnien.vn/gia-xang-dau-hom-nay-16122026-trong-nuoc-giam-dong-loat-185261216080939728.htm",
+    "imageUrl": "https://images2.thanhnien.vn/thumb_w/640/528068263637045248/2023/1/14/dsc04403-1673681304680613451664.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-17T01:45:51.344Z",
+    "sourceRow": 7312,
+    "analysis": "Dự báo dựa trên giá thành phẩm châu Á và dầu thế giới giảm trước đó.\nNếu thành hiện thực, chi phí vận tải/sản xuất cuối năm giảm; đây chưa phải quyết định liên bộ. Nguồn: Thanh Niên 16/12 08:24 GMT+7.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B – Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "011ec24f006c8d5c744d865e81a4c2fb58e41441ee86061a553df0901795edd9"
+  },
+  {
+    "id": "3a7217814b3fd788232a0459f246da960fd55ee3ccaa38484d91703926a1b2b8",
+    "title": "VN-Index giằng co quanh 1.657 điểm trước phiên 17/12",
+    "summary": "VN-Index giảm 1,58 điểm ngày 16/12 đóng cửa 1.657,60; HNX-Index tăng 4,48 lên 230,83; thanh khoản HOSE 12.342 tỷ đồng, giảm 24,5%; 202 mã tăng, 122 mã giảm.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B – Theo lĩnh vực",
+    "region": "Việt Nam",
+    "sourceUrl": "https://vneconomy.vn/vn-index-giam-nhe-nha-dau-tu-cho-tin-hieu-xac-nhan-xu-huong.htm",
+    "imageUrl": "https://premedia.vneconomy.vn/files/uploads/2026/12/16/5700ada0c0fd4e149546abc3a7ca0eef-144364.gif?w=1200",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-17T01:45:51.344Z",
+    "sourceRow": 7313,
+    "analysis": "Công ty chứng khoán dự báo tích lũy 1.640–1.680, hỗ trợ 1.630, kháng cự 1.680–1.700; khối ngoại vẫn bán ròng HOSE.\nNhận định thị trường, không phải dự báo chắc chắn; thanh khoản thấp làm biến động dễ bị chi phối bởi dòng tiền lớn. Nguồn: VnEconomy, tổng hợp cho phiên 17/12.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B – Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "98eb2de9318e33df15f3add66dbb0234a5a095758e5d4d3aa5dd7c7c648670d7"
+  },
+  {
+    "id": "8c2504ddb25d4dca633f54e3268d153220846bbfc870e12c9f0d8e9af40b0ecb",
+    "title": "Vàng SJC sáng 17/12 neo 131,5–135,5 triệu đồng/lượng, đắt hơn thế giới khoảng 20 triệu",
+    "summary": "Rạng sáng 17/12 SJC/PNJ/Bảo Tín Mạnh Hải niêm yết vàng miếng 131,5–135,5 triệu đồng/lượng, đi ngang; nhẫn SJC 131,3–135,3 triệu. Vàng thế giới khoảng 3.645 USD/ounce lúc 04:30 VN, quy đổi khoảng 115 triệu đồng/lượng.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B – Theo lĩnh vực",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.vietnam.vn/gia-vang-hom-nay-17-12-vang-the-gioi-lao-doc-sjc-neo-gia-cao",
+    "collectedAt": "2026-12-17T01:45:51.344Z",
+    "sourceRow": 7314,
+    "analysis": "Chênh mua–bán 4 triệu đồng/lượng; giá trong nước không giảm theo thế giới.\nNgười mua ngắn hạn chịu rủi ro chênh lệch và khoảng cách khoảng 20 triệu so với quốc tế. Nguồn: Vietnam.vn tổng hợp sáng 17/12.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B – Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "36176556efe366ebbf34b2676822b29cc3c70d4b185272a341918d7af13587f9"
+  },
+  {
+    "id": "a29591f5b619dcdf1001a195d6bc0fc674c068acb35ae2c493cec90626521664",
+    "title": "Chứng khoán châu Á đóng cửa trái chiều 16/12: Kospi hồi phục, Hang Seng thấp nhất hơn một năm",
+    "summary": "AP: Nikkei 225 giảm 0,3% đóng cửa 58.033,11; Kospi tăng 0,6% lên 5.039,69 nhờ SK Hynix +1,8%; Taiex +2,1%; Hang Seng giảm 0,8% xuống 21.956,81, thấp nhất hơn một năm; Shanghai Composite -0,2% còn 3.622,14.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B – Theo lĩnh vực",
+    "sourceUrl": "https://www.theweek.in/wire-updates/business/2026/12/16/world-stocks-fall-after-losses-in-major-technology-stocks-deepen-on-wall-st.html",
+    "collectedAt": "2026-12-17T01:45:51.344Z",
+    "sourceRow": 7315,
+    "analysis": "Sau phiên bán tháo công nghệ Wall Street và lo ngại chi phí AI/lãi suất; SoftBank +7,2%, Tokyo Electron +3,8%.\nCho thấy AI trade phân hóa theo cổ phiếu thay vì bán tháo đồng loạt; Hong Kong vẫn yếu. Nguồn: AP qua The Week, 16/12.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B – Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "74b453ad419d6582fc9604a481cd5906e4cacf054cfa6e15d040f704bf43ae7d"
+  },
+  {
+    "id": "b83826ce98326c36034cebc51ab71de33b5782642377529825b09fef5d1d47af",
+    "title": "Pennsylvania thêm 2 ca tử vong liên quan sởi, tổng số lên 11",
+    "summary": "Sở Y tế Pennsylvania báo thêm 2 ca tử vong liên quan sởi, nâng tổng lên 11; hai người chưa tiêm vaccine ở hạt Lancaster và Mifflin. Bang ghi nhận 1.961 ca sởi xác nhận tại 46 hạt năm 2026.",
+    "category": "Chính trị & Xã hội",
+    "section": "B – Theo lĩnh vực",
+    "sourceUrl": "https://www.reuters.com/business/healthcare-pharmaceuticals/pennsylvanias-measles-related-death-toll-rises-11-outbreak-spreads-2026-12-16/",
+    "collectedAt": "2026-12-17T01:45:51.344Z",
+    "sourceRow": 7316,
+    "analysis": "Ổ dịch tiếp diễn, ca tử vong đã báo CDC Mỹ.\nCảnh báo rủi ro nhóm chưa tiêm chủng và áp lực y tế công cộng. Nguồn: Reuters dẫn Sở Y tế Pennsylvania 16/12, crawl 03:07 17/12 GMT+7.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B – Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "85584fa9c309888b75d895df91a4d84c0425cfc8e19a2b02d30912e1c0571ced"
+  },
+  {
+    "id": "edd45e487e5fe805c5471aaeef2d745c449dcded9c81916bb956810f44613c2e",
+    "title": "Brazil ghi nhận 3.002 ca mpox năm 2026, tranh cãi tiếp cận vaccine trước Carnaval",
+    "summary": "Brazil có 3.002 ca mpox xác nhận đến 16/12, São Paulo 932, Rio 825; Bộ Y tế xác nhận 4 ca tử vong liên quan, bang São Paulo báo thêm 1. Brazil nhận 25.000 liều vaccine qua quỹ PAHO ngày 10/12.",
+    "category": "Chính trị & Xã hội",
+    "section": "B – Theo lĩnh vực",
+    "sourceUrl": "https://www.reuters.com/business/healthcare-pharmaceuticals/brazilian-directors-death-30-puts-mpox-outbreak-spotlight-2026-12-16/",
+    "collectedAt": "2026-12-17T01:45:51.344Z",
+    "sourceRow": 7317,
+    "analysis": "Cái chết của đạo diễn 30 tuổi Caio Vieira ngày 11/12 làm dấy lên chỉ trích thiếu vaccine/thông tin; số ca thấp hơn đỉnh hơn 10.000 năm 2022 và giảm sau tuần 29/11.\nNguy cơ lây dịp Năm mới/Carnaval; áp lực phân phối vaccine nhóm nguy cơ cao. Nguồn: Reuters 16/12, crawl 03:56 17/12 GMT+7.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B – Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "364c9e5d08063137dc50b871038c7b64794a783739e18c88a9514ea2f7741cb1"
+  },
+  {
+    "id": "be4e064cb219c75c954bed1a6df2373d225d6faae9b233a17cf07fc347212612",
+    "title": "Hỗ trợ 500 triệu đồng cho gia đình nạn nhân vụ cháy Khu du lịch Đại Nam",
+    "summary": "Tối 16/12 chính quyền phường Phú An (TP.HCM) và doanh nghiệp thăm hỏi; doanh nghiệp hỗ trợ 500 triệu đồng và toàn bộ chi phí mai táng. Cháy tại Đảo King Kong khoảng 14:40, khống chế cơ bản 14:50, dập tắt 15:30; một người sinh năm 1988 tử vong.",
+    "category": "Chính trị & Xã hội",
+    "section": "B – Theo lĩnh vực",
+    "sourceUrl": "https://laodong.vn/xa-hoi/se-ho-tro-500-trieu-dong-cho-gia-dinh-nan-nhan-tu-vong-trong-vu-chay-o-khu-du-lich-dai-nam-1818324.ldo",
+    "imageUrl": "https://media-cdn-v2.laodong.vn/storage/newsportal/2026/12/16/1818324/Vu-Chay-1.jpg?w=660",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-17T01:45:51.344Z",
+    "sourceRow": 7318,
+    "analysis": "Diễn biến mới sau vụ cháy chiều 16/12; nguyên nhân/thiệt hại đang điều tra, VietnamNet/VOV cùng xác nhận 1 người tử vong.\nYêu cầu rà soát phòng cháy khu vui chơi đông người, vật liệu dễ cháy, thoát nạn. Nguồn: Lao Động tối 16/12.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B – Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "4ce5e9fe5eebe5deeff0323e6d151dbfd13b1eae07e35c2bb9f03fd72ea2566b"
+  },
+  {
+    "id": "8fba74d3938b56e7d4bf865b141a7c00c2bf75122a1dc31cb7bc9d086c170fe8",
+    "title": "Dự kiến tăng điểm sàn ngành Y, siết giảng viên ảo trong tuyển sinh 2027",
+    "summary": "Điểm sàn 11 ngành Y/Dược năm 2026 từ 18–22, tăng từ 17–20,5 năm trước; Bộ GD-ĐT cân nhắc tăng tiếp, thanh tra chỉ tiêu theo giảng viên thực dạy qua dữ liệu thu nhập/giờ giảng, yêu cầu bệnh viện thực hành cơ hữu/đồng cơ hữu. Khoảng 35/250 trường đào tạo Y khoa.",
+    "category": "Chính trị & Xã hội",
+    "section": "B – Theo lĩnh vực",
+    "sourceUrl": "https://vnexpress.net/du-kien-tang-diem-san-siet-giang-vien-ao-nganh-y-5156735.html",
+    "collectedAt": "2026-12-17T01:45:51.344Z",
+    "sourceRow": 7319,
+    "analysis": "Hội nghị tuyển sinh 2027 sáng 16/12; Thứ trưởng Lê Quân nêu siết chất lượng và thu hẹp chênh lệch đầu vào giữa các trường.\nCơ hội nâng chất lượng đào tạo y; rủi ro giảm chỉ tiêu trường yếu và áp lực nhân lực y tế. Nguồn: VnExpress 16/12.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B – Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "b9b5e114ff4a877b725dec71005a8f437d043d4171bb42e7c117fad0afb55b5d"
+  },
+  {
+    "id": "2bd7b5360b06dedca373dd5d528c06f886292c6a2ca984dcbc09429bc668ee3e",
+    "title": "Anthropic đưa Arm đồng phát triển chuẩn phần cứng cho AI agent điều khiển thiết bị thật",
+    "summary": "Arm thành đồng phát triển chính của Model Hardware Standard (MHS) cùng HHMI Janelia; chuẩn ở research preview từ 8/2026, dự kiến mở nguồn những tháng tới; đối tác gồm Infineon, NXP, Universal Robots, AWS, Oracle.",
+    "category": "Công nghệ & AI",
+    "section": "B – Theo lĩnh vực",
+    "sourceUrl": "https://siliconangle.com/2026/12/16/anthropic-brings-arm-onboard-to-advance-the-model-hardware-standard-for-physical-ai-devices/",
+    "collectedAt": "2026-12-17T01:45:51.344Z",
+    "sourceRow": 7320,
+    "analysis": "MHS muốn làm cho thiết bị vật lý điều MCP đã làm cho phần mềm: giao diện chung để agent khám phá/điều khiển máy với giới hạn an toàn từng thiết bị.\nNếu thành chuẩn mở, giảm chi phí tích hợp robot/phòng lab; rủi ro an toàn vật lý chưa có khung hoàn chỉnh. Số 46 lần kỳ vọng theo Anthropic. Nguồn: SiliconANGLE 16/12 23:00 GMT+7.",
+    "tags": [
+      "Công nghệ & AI",
+      "B – Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "167aa8c3dafc6e662836c7f880d5b91806c7f2848fd8ed5c61e4eeba638a4d9c"
+  },
+  {
+    "id": "af4a84003c12a3268ce54475bec9c44d5bbdf4532c120e3a52447780d14e17b5",
+    "title": "AI quét hơn 1 triệu bài báo, gắn cờ 500 bài có dấu hiệu dùng số ngẫu nhiên thay dữ liệu thật",
+    "summary": "Blacklight Science báo cáo 10/12 gắn cờ 500 bài; điều tra độc lập trên khoảng 8 triệu nghiên cứu gắn cờ khoảng 380 bài, 147 bài trùng danh sách. Một bài Nature 2026 đồng tác giả David Baker (Nobel Hóa học 2024) nằm trong danh sách, Baker nói đang điều tra.",
+    "category": "Công nghệ & AI",
+    "section": "B – Theo lĩnh vực",
+    "sourceUrl": "https://www.smithsonianmag.com/smart-news/a-startup-founder-used-ai-to-identify-500-scienific-papers-that-may-have-relied-on-made-up-data-including-one-by-a-nobel-laureate-180990063/",
+    "imageUrl": "https://th-thumbnailer.cdn-si-edu.com/tKEUn3iFahxrR5aUZS6t72JwGVM=/1026x684/filters:focal(3000x2014:3001x2015)/https://tf-cmsv2-smithsonianmag-media.s3.amazonaws.com/filer_public/e7/19/e719bbb7-8346-4244-ba64-9a09d13479db/fraud-data.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-17T01:45:51.344Z",
+    "sourceRow": 7321,
+    "analysis": "Đối chiếu chuỗi số từ bộ tạo số ngẫu nhiên (thường seed 42) với dữ liệu mở; Blacklight không khẳng định ý đồ gian lận, có thể là số giữ chỗ/mô phỏng không ghi rõ.\nAI thành công cụ kiểm tra liêm chính khoa học quy mô lớn; rủi ro thiệt hại danh tiếng nếu thiếu kiểm tra thủ công. Nguồn: Smithsonian Magazine 16/12.",
+    "tags": [
+      "Công nghệ & AI",
+      "B – Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "4035a780e24b20c7fbf928f5c314f455b1b35e5770f48f24c91db9a6bd7e3939"
+  },
+  {
+    "id": "002b09f60da08722c88a3e9e0ca8c17147b18c6ab5e06b0330100bc9601570da",
+    "title": "Viber khẳng định không đọc tin nhắn, không dùng hội thoại huấn luyện AI tại Việt Nam",
+    "summary": "David Tse (Rakuten Viber) nói Việt Nam thuộc top 10 thị trường, MAU tăng 8% cùng kỳ, doanh thu B2C tại Việt Nam tăng hơn 90%, hồ sơ Viber Dating tăng hơn 40%; tích hợp OpenAI ở tab riêng tách khỏi hội thoại.",
+    "category": "Công nghệ & AI",
+    "section": "B – Theo lĩnh vực",
+    "region": "Việt Nam",
+    "sourceUrl": "https://vnexpress.net/giam-doc-viber-chung-toi-khong-doc-tin-nhan-nguoi-dung-5156050.html",
+    "collectedAt": "2026-12-17T01:45:51.344Z",
+    "sourceRow": 7322,
+    "analysis": "Viber định vị người đi làm coi trọng riêng tư, không đặt mục tiêu đánh bại Zalo; mô hình Viber Plus thay khai thác dữ liệu quảng cáo.\nCạnh tranh nhắn tin chuyển sang riêng tư/trả phí; số liệu và cam kết theo lãnh đạo Viber, chưa kiểm toán độc lập. Nguồn: VnExpress 16/12 07:00 GMT+7.",
+    "tags": [
+      "Công nghệ & AI",
+      "B – Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "ee034fd2b6dd9893c50f7b35a99fc1759326492b9026e1f06b863f0e47c0dc57"
+  },
+  {
+    "id": "532a87f352b87c58f56abe1969fa5bafa83c53cb09ea15b67915b7c49ce646fe",
+    "title": "Zero-day iOS Hotd0g công bố công khai sau 5 tháng báo Apple không phản hồi",
+    "summary": "Exploit thoát sandbox iOS 15.0–27.3 RC qua siriactionsd + PhotosFileProvider, đọc/ghi container app khác (không gồm Keychain/TCC/Health trực tiếp); tác giả lostfnm nói báo Apple từ 24/07/2026, không nhận phản hồi/bản vá nên công bố và mất tiền thưởng bug bounty.",
+    "category": "Công nghệ & AI",
+    "section": "B – Theo lĩnh vực",
+    "sourceUrl": "https://github.com/lostfnm/hotd0g",
+    "collectedAt": "2026-12-17T01:45:51.344Z",
+    "sourceRow": 7323,
+    "analysis": "Thảo luận Hacker News hạng 2 lúc quan sát, 1.760 points/899 comments lúc 05:49 17/12 GMT+7.\nÁp lực Apple ra bản vá/advisory; nhà phát triển rà soát dữ liệu ngoài Keychain; rủi ro khai thác ngắn hạn. Nguồn: Hacker News, quan sát 05:49 17/12.",
+    "tags": [
+      "Công nghệ & AI",
+      "B – Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "242a7134488aa047c5e4dd82b67a4a679411760b4769aab7428e86562f7ff200"
+  },
+  {
+    "id": "9bc382a94348c249ca579c47c84f3aeb212b61b51a111f3ab4cd9f10f431303b",
+    "title": "Nvidia mất gần nửa vốn hóa từ đỉnh tháng 10 lan truyền mạnh trên Reddit",
+    "summary": "Nền tảng Reddit 8 thread/5 subreddit; Like/Upvotes khoảng 30,6K tổng (thread lớn nhất r/wallstreetbets 10.117), Comments khoảng 3,2K (thread lớn nhất 836), Shares/Reposts N/A; quan sát 06:16 17/12 GMT+7, dữ liệu tổng hợp cập nhật 04:33 GMT+7. Điểm HOT: Chưa đủ dữ liệu.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "B – Theo lĩnh vực",
+    "sourceUrl": "https://submouse.com/trending/nvidia-stock/",
+    "collectedAt": "2026-12-17T01:45:51.344Z",
+    "sourceRow": 7324,
+    "analysis": "Nvidia đóng cửa thấp nhất từ tháng 5/2025, mất khoảng 2,9 nghìn tỷ USD so với đỉnh tháng 10; Dow giảm gần 800 điểm xóa thành quả 2026 theo thảo luận.\nVì sao HOT: lan đa cộng đồng tài chính–công nghệ–chính trị; quan điểm chia rẽ tháo chạy vị thế vs lo định giá AI/xuất khẩu chip; tác động risk-off cổ phiếu AI. Số liệu qua SubMouse/Arctic Shift, có thể trễ.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "B – Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "14ddc480072fc97d6b499b98552d538f77c82dd1c83bfaa53d135f2e4fe3df85"
+  },
+  {
+    "id": "7414f027355c76def8f21ff9d2503633f1fd42a4de24daba5d5ae528629995ad",
+    "title": "Liverpool thắng Bournemouth 4–2 dẫn đầu tìm kiếm thể thao tại Việt Nam",
+    "summary": "Nền tảng Google Trends Việt Nam; Like N/A, Comments N/A, Shares/Reposts N/A; chỉ số 20N+ lượt tìm kiếm, tăng 1.000%, bắt đầu khoảng 3 giờ trước quan sát 06:16 17/12 GMT+7, kèm 2 mục liên quan. Điểm HOT: Chưa đủ dữ liệu.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "B – Theo lĩnh vực",
+    "region": "Việt Nam",
+    "sourceUrl": "https://www.reuters.com/sports/soccer/liverpool-youngsters-shine-league-cup-win-over-bournemouth-palace-also-advance-2026-12-16/",
+    "collectedAt": "2026-12-17T01:45:51.344Z",
+    "sourceRow": 7325,
+    "analysis": "Liverpool thắng 4–2 tại Anfield tứ kết Carabao Cup rạng sáng 17/12 VN (McConnell 36', Muñoz 40' và 50', Nyoni 58'; Diakité 62', Adli 73'), vào bán kết.\nVì sao HOT: trận 03:00 VN, 6 bàn và cầu thủ trẻ tỏa sáng; tác động ngắn hạn lưu lượng báo thể thao/highlight. Nguồn kiểm chứng trận: Reuters 16/12.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "B – Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "9caca6d8fdc5362876be08bd3b919a757988d909fecd05751256b9098df837c3"
+  },
+  {
+    "id": "84c61c982cb43ac6502c2f19c6246c93d58bdcb096f2ff5b375923d84e2af00a",
+    "title": "openpilot 1.0 ra khỏi beta sau 10 năm gây thảo luận trên Hacker News",
+    "summary": "Nền tảng Hacker News hạng 5; Like/Points 565, Comments 217, Shares/Reposts N/A; 1 thread chính; quan sát 05:49 17/12 GMT+7. Điểm HOT: Chưa đủ dữ liệu.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "B – Theo lĩnh vực",
+    "sourceUrl": "https://blog.comma.ai/1.0release/",
+    "collectedAt": "2026-12-17T01:45:51.344Z",
+    "sourceRow": 7326,
+    "analysis": "comma.ai phát hành openpilot 1.0 ngày 15/12: Autospeed bật mặc định, một mô hình end-to-end lái–ga–phanh, hỗ trợ 335 mẫu xe/26 hãng, cảnh báo buồn ngủ luôn bật.\nVì sao HOT: mốc 1.0 sau một thập kỷ của hệ hỗ trợ lái mã nguồn mở; thận trọng vì vẫn cần người giám sát, số an toàn chủ yếu từ hãng, pháp lý tại Việt Nam là rào cản.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "B – Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "93537dc7c97de6cd8e8d349fc34ce387a040ec1862f276facc798ff827983615"
+  },
+  {
+    "id": "e615b6ee1f20a46cc25a4f63205dda14c2be3ec544f6358cf136a7f22f5d593a",
+    "title": "Meta Muse ra mắt tại Ấn Độ trên iOS và WhatsApp, có gói miễn phí",
+    "summary": "Muse là agent cá nhân mua sắm, đặt du lịch, gửi email qua app iOS và WhatsApp; Android sắp ra. CNA: hai gói trả phí 1.599 rupee (17,38 USD) và 8.999 rupee (97,82 USD)/tháng bên cạnh miễn phí; một số nguồn khác ghi giá khác nên kiểm tra màn hình đăng ký.",
+    "category": "Công nghệ & AI",
+    "section": "D – Công nghệ đáng thử",
+    "sourceUrl": "https://www.channelnewsasia.com/asia/meta-launches-muse-ai-agent-india-6719701",
+    "collectedAt": "2026-12-17T01:45:51.344Z",
+    "sourceRow": 7327,
+    "analysis": "Ra mắt 16/12 tại thị trường lớn nhất của Meta, vài ngày sau khi Meta đóng cửa agent đối thủ khỏi WhatsApp.\nỨng dụng thực tế: giao việc nhiều bước qua WhatsApp; hạn chế: mới Ấn Độ/iOS, lo ngại quyền riêng tư và điều tra truy cập hội thoại mã hóa được nêu trong các bài liên quan. Nguồn: CNA 16/12.",
+    "tags": [
+      "Công nghệ & AI",
+      "D – Công nghệ đáng thử"
+    ],
+    "language": "vi",
+    "contentHash": "3f552cfe8df71fd322f595d5b7ba2262c96edd2eb86bb719641a5970ada2282f"
   }
 ]
