@@ -42348,5 +42348,410 @@
     ],
     "language": "vi",
     "contentHash": "90c6aba4208619473fade577bf955a732e209c55fb3a1f0b9452d82579d36ed6"
+  },
+  {
+    "id": "55626f713b778a20ae7eb320b4be6849665415bc37ae4c88ed45983f6ab43207",
+    "title": "BoJ tăng lãi suất lên 1,5%, cao nhất 31 năm",
+    "summary": "Ngân hàng Trung ương Nhật Bản tăng lãi suất chính sách thêm 25 điểm cơ bản lên 1,5% với tỷ lệ phiếu 7-2, mức cao nhất từ năm 1995; Thống đốc Kazuo Ueda họp báo 06:30 GMT.",
+    "category": "Top 5",
+    "section": "Phần A",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.reuters.com/markets/asia/boj-raises-interest-rates-31-year-high-2026-12-18/",
+    "collectedAt": "2026-12-18T06:29:39.534Z",
+    "sourceRow": 7458,
+    "analysis": "Lạm phát lõi Nhật Bản tháng 11 đạt 2,6%, trên mục tiêu 2%; yên yếu quanh 161,59/USD trước quyết định. Đây là lần tăng thứ ba trong năm 2026 theo các nguồn thị trường.\nChi phí vay yên tăng, áp lực lên carry trade và dòng vốn châu Á; cơ hội cho ngân hàng Nhật, rủi ro nếu Ueda phát tín hiệu tăng tiếp năm 2027.",
+    "tags": [
+      "Top 5",
+      "Phần A"
+    ],
+    "language": "vi",
+    "contentHash": "c2382fc484fa8ac305ba3ce01a48a1336fee968c2c13d8d05fbcfe3a2d4e0a86"
+  },
+  {
+    "id": "a6fc1ec52152c2b3356a00e6ea1b858e07037b5385436b37d850807083e1c3ee",
+    "title": "Dầu Brent 89,54 USD, hướng tới tăng 5% trong tuần vì tấn công tàu dầu",
+    "summary": "Brent giảm nhẹ 0,13% xuống 89,54 USD/thùng lúc 01:45 GMT, WTI 81,37 USD; cả hai vẫn hướng tới tăng khoảng 5% trong tuần sau khi tăng 4% hôm thứ Năm.",
+    "category": "Top 5",
+    "section": "Phần A",
+    "sourceUrl": "https://www.reuters.com/business/energy/oil-slips-middle-east-tanker-attacks-reboot-risk-premium-2026-12-18/",
+    "collectedAt": "2026-12-18T06:29:39.534Z",
+    "sourceRow": 7459,
+    "analysis": "Iran bị cáo buộc đánh ít nhất 8 tàu dầu hôm thứ Năm, nhiều nhất một ngày kể từ khi chiến tranh Mỹ-Israel với Iran bắt đầu tháng 2; 6 tàu chở dầu thô.\nPhí rủi ro Hormuz duy trì, đe dọa lạm phát năng lượng và chi phí vận tải; chưa ghi nhận gián đoạn dòng chảy vật chất lớn qua eo biển.",
+    "tags": [
+      "Top 5",
+      "Phần A"
+    ],
+    "language": "vi",
+    "contentHash": "97ed89e1a07c0265e32c1191850c68615132d34651e3eb88a9775a2316ddfb59"
+  },
+  {
+    "id": "91f48685e24fb578ea1f13bd48f503d55d0a7fa0a2431234c4294ad692c742b5",
+    "title": "Anh tới Berlin đàm phán Iran và an toàn hàng hải Hormuz",
+    "summary": "Ngoại trưởng Anh Ed Miliband tới Berlin thứ Sáu gặp Pháp, Đức, Italy cùng Saudi Arabia, Pakistan, Ai Cập và Thổ Nhĩ Kỳ.",
+    "category": "Top 5",
+    "section": "Phần A",
+    "sourceUrl": "https://www.reuters.com/world/asia-pacific/britains-miliband-visit-berlin-friday-iran-talks-2026-12-18/",
+    "collectedAt": "2026-12-18T06:29:39.534Z",
+    "sourceRow": 7460,
+    "analysis": "Đàm phán nhằm giải pháp ngoại giao cho xung đột Iran và khôi phục lưu thông an toàn qua Hormuz, trong bối cảnh tấn công tàu dầu leo thang.\nNếu có cam kết hộ tống/giảm leo thang, phí bảo hiểm và giá dầu có thể hạ; thất bại sẽ giữ rủi ro nguồn cung ở mức cao.",
+    "tags": [
+      "Top 5",
+      "Phần A"
+    ],
+    "language": "vi",
+    "contentHash": "287ff7019de5b9cb3c7e775a868822ed1c564218cf6d03fed367f809e57d813d"
+  },
+  {
+    "id": "04e37458c20394f44c77b5a283fc569bf5bdafb48c9c4db818814c01a4509fd4",
+    "title": "Hàn Quốc duyệt chuyển 7,6 tỷ USD cho nhà máy điện Texas phục vụ trung tâm dữ liệu AI",
+    "summary": "Chính phủ Hàn Quốc phê duyệt chuyển 7,6 tỷ USD sang Mỹ, dự kiến hoàn tất trước 22/12; đây là đợt thứ hai cho nhà máy điện khí lớn cấp điện cho trung tâm dữ liệu AI ở Texas.",
+    "category": "Top 5",
+    "section": "Phần A",
+    "region": "Việt Nam",
+    "sourceUrl": "https://www.reuters.com/business/energy/south-korea-approves-76-billion-us-investment-project-texas-2026-12-18/",
+    "collectedAt": "2026-12-18T06:29:39.534Z",
+    "sourceRow": 7461,
+    "analysis": "Khoản tiền thuộc gói đầu tư 350 tỷ USD của Hàn Quốc vào Mỹ, theo yêu cầu ngày 15/10 của Bộ Thương mại Mỹ.\nCho thấy nhu cầu điện của AI đang kéo vốn xuyên biên giới quy mô lớn; rủi ro tập trung vào khí đốt và tiến độ hạ tầng điện.",
+    "tags": [
+      "Top 5",
+      "Phần A"
+    ],
+    "language": "vi",
+    "contentHash": "412cbf14dacd5883c74cfdf0b02d107b3d02ab283422d06f8128e5e7c209313a"
+  },
+  {
+    "id": "1ec455b0a09162b04f60ac8de806e294a2143edb6fcd8ecddd7e4b2a2044218b",
+    "title": "Trump khép lại năm đối mặt giới hạn quyền lực trong và ngoài nước",
+    "summary": "Reuters phân tích đồng minh châu Âu công khai phản bác tại G20 về Ukraine, Quốc hội Mỹ bác phủ quyết của Trump về hồ sơ Epstein, và đảng Cộng hòa mất cả hai viện sau bầu cử tháng 11.",
+    "category": "Top 5",
+    "section": "Phần A",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.reuters.com/world/us/trump-ends-year-confronting-limits-his-power-2026-12-17/",
+    "collectedAt": "2026-12-18T06:29:39.534Z",
+    "sourceRow": 7462,
+    "analysis": "Chiến tranh Iran đẩy giá nhiên liệu và làm suy yếu cam kết kinh tế; Trump vẫn giữ quyền điều hành chính sách đối ngoại lớn.\nKhả năng áp đặt thỏa thuận Ukraine/Iran và chương trình nghị sự trong nước bị thu hẹp; biến động chính sách Mỹ vẫn là rủi ro cho thương mại toàn cầu.",
+    "tags": [
+      "Top 5",
+      "Phần A"
+    ],
+    "language": "vi",
+    "contentHash": "d65e1255d378d2b464fa0284e1587c076c45ca63873f5cf762a134c644639e6d"
+  },
+  {
+    "id": "5347917f360ae89e153272bb945123ff5691f0cf7d7283885741667d1a5e4459",
+    "title": "Chứng khoán châu Á tăng sau phiên công nghệ Mỹ, futures Nasdaq giảm 0,9% vì Micron",
+    "summary": "MSCI châu Á-Thái Bình Dương tăng 1%, Nikkei +1,3%, KOSPI +0,3%; futures Nasdaq giảm 0,9% sau kết quả Micron gây thất vọng về kiểm soát xuất khẩu và nhu cầu tiêu dùng.",
+    "category": "Kinh tế & Tài chính",
+    "section": "Phần B",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.reuters.com/world/china/global-markets-global-markets-2026-12-18/",
+    "collectedAt": "2026-12-18T06:29:39.534Z",
+    "sourceRow": 7463,
+    "analysis": "Nasdaq đóng cửa tăng hơn 4% phiên trước nhờ làn sóng mua lại cổ phiếu AI bị bán tháo nhiều tuần.\nTâm lý AI hồi phục nhưng mong manh; nhà đầu tư vẫn chất vấn tốc độ sinh lời của chi tiêu hạ tầng AI.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "dcb0347156fab5d154ca8dfce75fe393bfea7074eac4618c550187a1afcb29c0"
+  },
+  {
+    "id": "9d81e7a59747a454cbac4a6fc8bf3ed910dfbfa8e0029a6952f2cee8fc988dde",
+    "title": "Vàng hướng tới tuần giảm thứ hai, thị trường định giá 84% khả năng Fed tăng lãi tháng 1",
+    "summary": "Vàng giao ngay giảm 0,2% xuống 3.686,95 USD/ounce lúc 00:30 GMT, futures tháng 2 giảm 0,7% xuống 3.706,40 USD; bạc giảm 0,5% xuống 43,18 USD.",
+    "category": "Kinh tế & Tài chính",
+    "section": "Phần B",
+    "sourceUrl": "https://www.reuters.com/world/india/gold-poised-second-weekly-fall-fed-rate-concerns-loom-2026-12-18/",
+    "collectedAt": "2026-12-18T06:29:39.534Z",
+    "sourceRow": 7464,
+    "analysis": "Lạm phát dai dẳng và đơn trợ cấp thất nghiệp Mỹ thấp kỷ lục hơn 57 năm củng cố kỳ vọng Fed tăng tiếp sau lần tăng lên 4,00-4,25% tuần trước.\nLãi suất thực cao gây áp lực vàng/bạc; xuất khẩu vàng Thụy Sĩ tháng 11 tăng 16% lên 125,8 tấn nhờ nhu cầu Ấn Độ.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "ec517f853188b4a1baaf7c5e9f37590a46779129297c5343f035e2734b8967d6"
+  },
+  {
+    "id": "f83d946cacbad31224196db58b326a49622cc1cad6610e8dc283eb8e2398efa8",
+    "title": "Cà phê Tây Nguyên vượt 70.000 đồng/kg, hồ tiêu lùi về 129.500 đồng/kg",
+    "summary": "Cà phê tăng 300-600 đồng/kg lên 69.800-70.600 đồng/kg, Đắk Nông cao nhất 70.600; hồ tiêu giảm 1.000 đồng tại Đắk Lắk/Đắk Nông xuống 131.000, thấp nhất Gia Lai 129.500 đồng/kg.",
+    "category": "Kinh tế & Tài chính",
+    "section": "Phần B",
+    "sourceUrl": "https://voh.com.vn/thi-truong/gia-nong-san-ngay-1812-ca-phe-vuot-70000-dongkg-ho-tieu-mat-gia-687009.html",
+    "imageUrl": "https://image.voh.com.vn/voh/image/2026/12/18/lua-gao-nong-dan-nong-nghiep-dong-ruong-dong-lua-anh-g-h-081447.png",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-18T06:29:39.534Z",
+    "sourceRow": 7465,
+    "analysis": "Robusta London kỳ hạn tháng 1/2027 tăng 1,52% lên 2.674 USD/tấn; gạo nguyên liệu IR 504 và CL cùng giảm 100 đồng/kg.\nThu nhập vùng cà phê cải thiện ngắn hạn; người trồng tiêu/gạo chịu áp lực giá, cần theo dõi nhu cầu xuất khẩu.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "241b663b79e4bf7865d0ed592ab08e0af7fb821376b9c82c8199023b83c63a32"
+  },
+  {
+    "id": "15c77493456da8bb326e218d2462562a316d7e8f98151d9b42c614304fea381b",
+    "title": "Liên danh Đồng Tâm-Qair duy nhất đăng ký điện gió 200 MW, 8.507 tỷ đồng tại Quảng Trị",
+    "summary": "Dự án Phúc Lộc Thọ công suất 200 MW, sản lượng 515,86 GWh/năm, diện tích 69 ha; vận hành thương mại chậm nhất năm 2029.",
+    "category": "Kinh tế & Tài chính",
+    "section": "Phần B",
+    "sourceUrl": "https://vietstock.vn/2026/12/lien-danh-tap-doan-dong-tam-va-qair-international-dang-ky-dien-gio-hon-85-ngan-ty-tai-quang-tri-768-1525094.htm",
+    "collectedAt": "2026-12-18T06:29:39.534Z",
+    "sourceRow": 7466,
+    "analysis": "Quảng Trị chấp thuận chủ trương ngày 15/9/2026; Đồng Tâm lần đầu làm nhà đầu tư nguồn điện, liên danh với Qair International của Pháp.\nMở cơ hội điện gió gần bờ và vốn ngoại; rủi ro ở lựa chọn nhà đầu tư một hồ sơ, thủ tục đất/biển và tiến độ 18 tháng sau giao đất.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "4acbc00bc42977aa4ad25ff54f5cabd61c7f4368b834106a8395490fab7bb57a"
+  },
+  {
+    "id": "2d17a4e11e8cabbbce4d5b0537e81fd83004def95ce2e8ca848e2f0acb3eb5ae",
+    "title": "Bitcoin 45.090 USD, giảm gần 50% trong năm khi USD mạnh lên",
+    "summary": "Bitcoin giảm 2% xuống 45.090 USD, Ether giảm 3% xuống 1.447 USD; chỉ số USD 106,2, euro 1,0727 và bảng Anh 1,2785 USD.",
+    "category": "Kinh tế & Tài chính",
+    "section": "Phần B",
+    "sourceUrl": "https://www.reuters.com/business/yen-sags-markets-brace-boj-hike-dollar-eyes-best-run-since-2023-2026-12-18/",
+    "collectedAt": "2026-12-18T06:29:39.534Z",
+    "sourceRow": 7467,
+    "analysis": "USD hướng tới chuỗi tăng dài nhất hơn ba năm, yên gần đáy 4,5 tháng trước quyết định BoJ; thị trường định giá Fed tăng lãi tháng 1.\nTài sản rủi ro và tiền mã hóa chịu áp lực thanh khoản; USD mạnh làm tăng chi phí nhập khẩu cho các nền kinh tế châu Á.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "99c622d932fefcfe129536cbf5764b7078ba0ed4621346b4d24ede874b933c43"
+  },
+  {
+    "id": "3b6b1f2b04c6ac9049a8eaf12c3b5490f03d556580f53e3bb5cce342ce20c597",
+    "title": "Khởi tố 8 người liên quan phim ca nhạc Bạn và Bè cổ xúy bạo lực",
+    "summary": "Công an TP.HCM khởi tố, bắt tạm giam 8 bị can theo khoản 2 Điều 288 Bộ luật Hình sự; phim dài 1 giờ 6 phút 49 giây, có 24 phân đoạn bạo lực, đạt 314.798 lượt xem và khoảng 4.100 lượt thích trên YouTube.",
+    "category": "Chính trị & Xã hội",
+    "section": "Phần B",
+    "sourceUrl": "https://www.vietnamplus.vn/khoi-to-8-nguoi-lien-quan-san-xuat-phat-tan-phim-ca-nhac-co-xuy-bao-luc-post1155341.vnp",
+    "collectedAt": "2026-12-18T06:29:39.534Z",
+    "sourceRow": 7468,
+    "analysis": "Vụ việc phát hiện khi mở rộng điều tra vụ Hiệp Đen; phim sản xuất khoảng đầu năm 2019 với khoảng 40 người tham gia.\nSiết trách nhiệm nội dung số của người nổi tiếng; điều tra còn mở rộng vai trò từng cá nhân, chưa phải kết luận có tội.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "8b32e8448d470b56135ed3d34f7263c96007ff7c7f7a109000ab9f7259aec49d"
+  },
+  {
+    "id": "75e857d282a607a4a6f0b6ab6567fd78a2c434a806869c0cb122b1d69a6ddfc9",
+    "title": "Hỗ trợ ăn trưa trẻ mẫu giáo diện chính sách tăng lên 360.000 đồng/tháng",
+    "summary": "Nghị định 443/2026/NĐ-CP nâng mức hỗ trợ từ 160.000 lên 360.000 đồng/trẻ/tháng, tối đa 9 tháng/năm học, cho trẻ vùng đặc biệt khó khăn, hộ nghèo/cận nghèo và một số diện chính sách.",
+    "category": "Chính trị & Xã hội",
+    "section": "Phần B",
+    "sourceUrl": "https://eva.vn/tin-tuc/nang-muc-ho-tro-an-trua-cho-tre-mau-giao-len-360000-dong-thang-c73a692560.html",
+    "collectedAt": "2026-12-18T06:29:39.534Z",
+    "sourceRow": 7469,
+    "analysis": "Chính sách đồng bộ với hỗ trợ trẻ nhà trẻ bán trú và trẻ 3-5 tuổi; con lao động khu công nghiệp được hỗ trợ tối thiểu 160.000 đồng/tháng.\nGiảm gánh nặng cho gia đình khó khăn, hỗ trợ dinh dưỡng mầm non; địa phương cần bố trí ngân sách và rà soát đúng đối tượng.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "873f80d1a2afb5ef1b44b52eb2d7a72e243871c0e3731c57443f47b94ab41d73"
+  },
+  {
+    "id": "906908aba5950f275fdc421a391d223ecfa7d053668e72445852e40fc6d9e0d2",
+    "title": "Dự thảo siết chương trình quốc tế 100% lớp 1-9, mở rộng ở THPT",
+    "summary": "Bộ GDĐT đề xuất không dạy chương trình nước ngoài 100% ở mầm non, tiểu học, THCS; bỏ trần 50% học sinh Việt Nam và mở cho mọi trường tư thục THPT.",
+    "category": "Chính trị & Xã hội",
+    "section": "Phần B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://danviet.vn/dai-bieu-quoc-hoi-trinh-thi-tu-anh-danh-xung-quoc-te-chua-phai-bao-chung-chat-luong-giao-duc-d1483589.html",
+    "imageUrl": "https://i.ex-cdn.com/danviet.vn/files/content/2026/12/18/trinh-thi-tu-anh-1396jpg-0757.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-18T06:29:39.534Z",
+    "sourceRow": 7470,
+    "analysis": "Đại biểu Trịnh Thị Tú Anh ủng hộ phân hóa theo cấp nhưng yêu cầu bảo đảm tiếng Việt, lịch sử, văn hóa, kiểm định chất lượng và quy định chuyển tiếp dài hạn.\nTăng lựa chọn du học tại chỗ ở THPT; rủi ro quá tải chương trình tích hợp và chi phí chuyển đổi cho gia đình nếu thiếu đối sánh môn học.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "a6948581c3c39cb443654db7559cddd5f3c4f3041720e98f4f3c332f8f2731db"
+  },
+  {
+    "id": "b23165bac50decaba40fc989a31def17a800eeae0a98967303c122e53f5f03f9",
+    "title": "Đồng Nai khởi công 1.365 căn nhà ở xã hội tại Long Bình, vốn 3.715 tỷ đồng",
+    "summary": "Dự án trên 3,1 ha gồm khoảng 1.676 căn hộ, trong đó 1.365 căn nhà ở xã hội và 310 căn thương mại, phục vụ khoảng 3.785 cư dân.",
+    "category": "Chính trị & Xã hội",
+    "section": "Phần B",
+    "sourceUrl": "https://kinhtemoitruong.vn/dong-nai-cung-cap-1365-can-ho-nha-o-xa-hoi-tai-phuong-long-binh-120693.html",
+    "imageUrl": "https://ktmt.vnmediacdn.com/images/2026/12/18/150-1797554557-noh.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-18T06:29:39.534Z",
+    "sourceRow": 7471,
+    "analysis": "Được chấp thuận chủ trương và giao chủ đầu tư theo Quyết định 2689 ngày 8/9/2026, khởi công sáng 17/12.\nTăng nguồn cung nhà ở cho công nhân tại thủ phủ công nghiệp; tiến độ, giá bán và điều kiện mua cần công bố minh bạch.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "b662b9dec7aef766b2198adb3b800c61d7c1f1bac19a64006bfd5b8403b25711"
+  },
+  {
+    "id": "63c682d44b78c1edd363e89d7782c952e1be707a1d7e867108ac25a4e52c95a1",
+    "title": "Mỹ dự kiến quy định chip AI bị đưa vào Trung Quốc sẽ tự ngừng hoạt động",
+    "summary": "Bộ trưởng Thương mại Howard Lutnick nói quy định trong khoảng một tháng tới sẽ yêu cầu hãng chip gắn phần mềm tương đương GPS, chip vào Trung Quốc sẽ bị brick và tắt.",
+    "category": "Công nghệ & AI",
+    "section": "Phần B",
+    "region": "Quốc tế",
+    "sourceUrl": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+    "collectedAt": "2026-12-18T06:29:39.534Z",
+    "sourceRow": 7472,
+    "analysis": "Phát biểu tại phiên điều trần Thượng viện 17/12 về chip Nvidia bị chuyển hướng; Nvidia đã yêu cầu một số nhà cung cấp neocloud ngoài Mỹ dùng Fleet Intelligence.\nChuyển thực thi kiểm soát xuất khẩu vào phần cứng; rủi ro dương tính giả làm hỏng GPU đắt tiền và lo ngại khách hàng về quyền kiểm soát từ xa.",
+    "tags": [
+      "Công nghệ & AI",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "8b2a55061261444f38a3bf8314a1e4ab7083e174c3aedce22a133eba1d481702"
+  },
+  {
+    "id": "9d57c76e01d9a18451896dbad99a17fdb5b14ffb43b6f2eac48ca85d2ba53c5c",
+    "title": "CISA thêm 22 lỗ hổng bị khai thác, 18 hạn vá 19/12",
+    "summary": "Danh mục KEV ngày 16/12 gồm Cisco, Fortinet FortiWeb, Microsoft Windows, Apple, Apache, SAP, Veeam, Next.js và Chromium; 18 lỗi hạn 19/12, 4 lỗi hạn 30/12.",
+    "category": "Công nghệ & AI",
+    "section": "Phần B",
+    "sourceUrl": "https://itbusinessdigest.com/cisa-kev-22-flaws-patch-first/",
+    "collectedAt": "2026-12-18T06:29:39.534Z",
+    "sourceRow": 7473,
+    "analysis": "CISA chỉ đưa vào KEV khi có bằng chứng khai thác thực tế; 12 lỗi được gắn yêu cầu kiểm tra xâm nhập, không chỉ vá.\nDoanh nghiệp dùng thiết bị biên và nền tảng doanh nghiệp cần vá khẩn, rà soát log; cập nhật không chứng minh hệ thống chưa bị xâm nhập.",
+    "tags": [
+      "Công nghệ & AI",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "45119de88f5dae86892b21dce37d439db04c915f03274369a9e9115f6c7738db"
+  },
+  {
+    "id": "cdf07a061a4a60d407f295346cc21d87944f2647b20a2df8483b880f2c02de93",
+    "title": "Anna's Archive ngừng hoạt động sau khi bị khóa máy chủ",
+    "summary": "Đội vận hành nói bị khóa khỏi máy chủ do hành động thực thi có vẻ rõ ràng, không thể tiếp tục và nhiều khả năng là kết thúc của trang; dữ liệu phần lớn đã được sao lưu.",
+    "category": "Công nghệ & AI",
+    "section": "Phần B",
+    "sourceUrl": "https://www.engadget.com/2348992/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/",
+    "imageUrl": "https://www.engadget.com/img/gallery/shadow-library-search-engine-annas-archive-goes-offline-after-an-apparent-enforcement-action/intro-1797505440.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-18T06:29:39.534Z",
+    "sourceRow": 7474,
+    "analysis": "Trang từng chịu phán quyết mặc định 322 triệu USD vụ Spotify/các hãng đĩa và 19,5 triệu USD vụ 13 nhà xuất bản, kèm lệnh cấm tên miền/hạ tầng.\nGiảm kênh truy cập sách/bài báo lậu quy mô lớn; rủi ro trang giả mạo và mất bảo tồn dữ liệu hợp pháp cần phân biệt.",
+    "tags": [
+      "Công nghệ & AI",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "569f6936498c9a03cc818958fe377558f6056ed0a04097c247ca1032be653289"
+  },
+  {
+    "id": "d7946875ec63693a1895fcbc15000f467ab8ef83d50b5c7676f5dec26e14d4ca",
+    "title": "google-gemini/gemini-skills vào GitHub Trending, khoảng 5.955 sao",
+    "summary": "Kho kỹ năng cho Gemini API, SDK và tương tác model/agent xếp thứ 4 GitHub Trending ngày 18/12 theo nguồn tổng hợp, thêm 265 sao trong ngày, 641 fork.",
+    "category": "Công nghệ & AI",
+    "section": "Phần B",
+    "sourceUrl": "https://github.com/google-gemini/gemini-skills",
+    "collectedAt": "2026-12-18T06:29:39.534Z",
+    "sourceRow": 7475,
+    "analysis": "Repo Apache-2.0 gồm kỹ năng gemini-api-dev, gemini-api-cli, embeddings/RAG và Live API cho coding agent.\nGiúp agent viết mã API đúng thực hành mới; README lưu ý không phải sản phẩm Google được hỗ trợ chính thức.",
+    "tags": [
+      "Công nghệ & AI",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "f4c8f243912f490215341c9aa75655ca5021b739dd7fdd833c80a49004bc632f"
+  },
+  {
+    "id": "d27d4c59b71b55db7a46f7ebaee81fb4d47893dfe73c098ef77a440cbdbfa548",
+    "title": "Tranh luận về Jensen Huang và Nvidia trên Hacker News",
+    "summary": "Nền tảng Hacker News qua tổng hợp last30days; Like/Points 4.586; Comments 3.841; Shares/Reposts N/A; số bài/cộng đồng độc lập chưa đủ dữ liệu; ghi nhận sáng 18/12/2026; Điểm HOT: Chưa đủ dữ liệu.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "Phần B",
+    "sourceUrl": "https://www.last30days.ai/today/2026-12-18",
+    "collectedAt": "2026-12-18T06:29:39.534Z",
+    "sourceRow": 7476,
+    "analysis": "Nội dung xoay quanh việc Huang trở lại CEO Nvidia, điều trần xuất khẩu chip và quản trị; số liệu là points/comments của HN, không phải Like/Share mạng xã hội.\nCho thấy mức tranh luận công nghệ/chính sách rất cao; không xếp hạng HOT chính thức vì thiếu shares, tăng trưởng và lan truyền đa cộng đồng có bằng chứng.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "5b16b21664d8b81700f3cafeb15f0401f5e60e76caf879a621963987beec78f1"
+  },
+  {
+    "id": "f036673daf31244bc06a91a9fbd4c5b8edeedbb45a2189eefcdf2e9378183e19",
+    "title": "DeepSeek-V4.1-Flash-1214 được thảo luận mạnh trên Hacker News",
+    "summary": "Nền tảng Hacker News qua tổng hợp last30days; Like/Points 2.367; Comments 1.010; Shares/Reposts N/A; ghi nhận sáng 18/12/2026; Điểm HOT: Chưa đủ dữ liệu. Model phát hành 14/12, trọng số MIT, benchmark do hãng tự báo cáo.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "Phần B",
+    "sourceUrl": "https://tech-insider.org/deepseek-v4-1-flash-1214-open-weights-parallel-tool-calls-computer-use/",
+    "collectedAt": "2026-12-18T06:29:39.534Z",
+    "sourceRow": 7477,
+    "analysis": "Bản cập nhật nhấn mạnh tự chủ agent, gọi công cụ song song và computer use, giá API không đổi theo nguồn phân tích.\nQuan tâm tới model mở rẻ cho agent tăng; cần kiểm chứng độc lập benchmark và rủi ro quyền truy cập desktop.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "0a6d0698ddc2e1db1cf6cecf2f916255e86e9a0b6b5c4d86fe020b589678e954"
+  },
+  {
+    "id": "7fb4534f29a951de74794a6208dee506696ce85942ce25e0ea0cf6aaa5962ecc",
+    "title": "freefall tăng khoảng 8.581 sao GitHub trong 24 giờ",
+    "summary": "Nền tảng GitHub qua upcurrent; Stars tổng 25.729, tăng ước tính 8.581/24h, 4.543 fork; Like/Comments/Shares N/A; ghi nhận 00:01 UTC 18/12/2026; Điểm HOT: Chưa đủ dữ liệu.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "Phần B",
+    "sourceUrl": "https://upcurrent.dev/daily/2026-12-18.html",
+    "collectedAt": "2026-12-18T06:29:39.534Z",
+    "sourceRow": 7478,
+    "analysis": "Agent giọng nói/màn hình mã nguồn mở cho macOS, dùng nhiều model, ra mắt ít ngày sau OpenAI Skydive.\nTốc độ sao cho thấy nhu cầu agent điều khiển máy tính; sao không tương đương người dùng thật và số tăng là ước tính của nguồn tổng hợp.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "02c9f6bccf66e46197f4645ccdac1d35fe17417dc3557e78ecaaf84737b6e958"
+  },
+  {
+    "id": "3b0e5ffc65958ccd7180b14d3aa6de37097176ca1ee6cde8f9b7f01a3ee6772d",
+    "title": "DeskDive: agent điều khiển desktop Rust khoảng 17 MB",
+    "summary": "Binary native Rust cho Linux, Windows, macOS; nhà phát triển báo cáo chụp 1080p dưới 6 ms, click 10-15 ms, hỗ trợ nhiều model và MCP cho coding agent; mã nguồn mở, chi phí model tùy nhà cung cấp.",
+    "category": "Công nghệ & AI",
+    "section": "Phần D",
+    "sourceUrl": "https://github.com/lymvista/DeskDive",
+    "collectedAt": "2026-12-18T06:29:39.534Z",
+    "sourceRow": 7479,
+    "analysis": "Ra mắt tháng 12/2026 như lựa chọn mở thay thế Skydive; có cổng xác nhận hành động phá hủy và dừng khẩn cấp theo tài liệu dự án.\nHữu ích thử tự động hóa giao diện và kiểm thử; phần mềm rất mới, binary chưa ký ở một số nền tảng và cấp quyền màn hình/input cần thận trọng.",
+    "tags": [
+      "Công nghệ & AI",
+      "Phần D"
+    ],
+    "language": "vi",
+    "contentHash": "1765a82b7ccd0c2635c1208a5ff52eb4b872ad2f3bf6ba71136b4fba049716f8"
+  },
+  {
+    "id": "0a7e06e914cd7efa8f2f8e3db2d9ee274a48b8febbc82d38c894221b85b2d111",
+    "title": "DeepSeek-V4.1-Flash-1214 cho agent và computer use",
+    "summary": "Bản cập nhật 14/12 trên web, app và API với tên gọi deepseek-flash, giá không đổi theo DeepSeek; trọng số MIT trên Hugging Face/ModelScope.",
+    "category": "Công nghệ & AI",
+    "section": "Phần D",
+    "sourceUrl": "https://api-docs.deepseek.com/news/news261214/",
+    "collectedAt": "2026-12-18T06:29:39.534Z",
+    "sourceRow": 7480,
+    "analysis": "Hãng nhấn mạnh tự chủ hơn, ít tốn công hơn; số benchmark là tự báo cáo, chưa đủ kiểm chứng độc lập tại thời điểm bản tin.\nĐáng thử cho tác vụ agent chi phí thấp và triển khai mở; cần tự đánh giá chất lượng, bảo mật khi cấp quyền điều khiển máy tính.",
+    "tags": [
+      "Công nghệ & AI",
+      "Phần D"
+    ],
+    "language": "vi",
+    "contentHash": "0aca64d7b53d3f481ac997669c4fc9ed17b81a3d3dd4f2b8f83e55cae045e892"
   }
 ]
