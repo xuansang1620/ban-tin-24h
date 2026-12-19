@@ -138366,5 +138366,430 @@
     ],
     "language": "vi",
     "contentHash": "1664456ec57266d2380a8d17f550d2e449fcbc3024565ebdf7911e993df43efd"
+  },
+  {
+    "id": "0858d3a8a60da82cc210bcadeccf63d80fb615390d21665d4bc5e650607dbdf4",
+    "title": "Wall Street đóng cửa tăng phiên thứ ba, Nasdaq thoát vùng điều chỉnh",
+    "summary": "Đóng cửa 18/12: S&P 500 +1,46% lên 7.301,33; Dow +1,23% lên 49.574,63; Nasdaq +1,92% lên 24.888,18, tăng 10% từ đáy 20/11. Lợi suất Mỹ 10 năm 4,978%, 2 năm 4,815%; USD +0,4%; vàng -1,49% còn 3.659,10 USD/ounce; Micron -6,2%.",
+    "category": "Kinh tế & Tài chính",
+    "section": "A - TOP 5",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.wsj.com/finance/stocks/u-s-stocks-extend-rally-amid-improving-consumer-and-ai-sentiment-930a981b",
+    "collectedAt": "2026-12-19T00:28:45.033Z",
+    "sourceRow": 7571,
+    "analysis": "Số đóng cửa cuối cùng thay số trong phiên kỳ 02:15; tâm lý tiêu dùng cải thiện, lạc quan AI quay lại, tín hiệu đàm phán Mỹ-Trung về điện toán/bán dẫn xây dựng.\nKhẩu vị rủi ro hỗ trợ châu Á đầu tuần, nhưng lợi suất gần 5% và định giá AI 2027 vẫn ép tỷ giá, vàng và dòng vốn mới nổi. Nguồn WSJ, đóng cửa 04:00 19/12 GMT+7.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "A - TOP 5"
+    ],
+    "language": "vi",
+    "contentHash": "7ef64d8aa0c5e6fbf5a1c380f7cccf8efb112a2c02018b652b15543ceb420bd3"
+  },
+  {
+    "id": "5912a0f06f33c417355d0070047e999a310dcce7d46c0e89ab07867c66f66291",
+    "title": "Brent chốt trên 90 USD/thùng, tăng 6,2% trong tuần",
+    "summary": "Brent thanh toán 90,02 USD/thùng (+0,4% phiên, +6,2% tuần; Reuters ghi 90,01); WTI 81,25 USD (-0,3% phiên, +5,2% tuần).",
+    "category": "Năng lượng",
+    "section": "A - TOP 5",
+    "sourceUrl": "https://www.wsj.com/finance/commodities-futures/oil-declines-market-caught-between-geopolitical-risk-rising-supply-503db0a4",
+    "collectedAt": "2026-12-19T00:28:45.033Z",
+    "sourceRow": 7572,
+    "analysis": "Tấn công tàu ở Trung Đông tăng phí rủi ro, suy yếu kỳ vọng dư cung 2027; Barclays cảnh báo tồn kho thương mại có thể chặt hơn dự kiến dù thặng dư 0,9 triệu thùng/ngày.\nNeo trên 90 USD gây áp lực lạm phát năng lượng, vận tải và lập luận thắt chặt tiền tệ; thanh khoản cuối năm mỏng khuếch đại biến động. WSJ/Dow Jones Market Data, thanh toán 03:15 19/12 GMT+7.",
+    "tags": [
+      "Năng lượng",
+      "A - TOP 5"
+    ],
+    "language": "vi",
+    "contentHash": "5f5362f078e1e46d50cd9fca4808081898b47a2059246fd0df1825eacbee0b3b"
+  },
+  {
+    "id": "8ff694c68b210406e6f0dd7e69930b0a72278d66cfd42a732123ba803f13234f",
+    "title": "Hội đồng Bảo an thông qua lộ trình rút UNIFIL khỏi Lebanon",
+    "summary": "Nghị quyết 2844 thông qua 13-0, Nga và Trung Quốc bỏ phiếu trắng. Nhiệm vụ UNIFIL kết thúc 31/12/2026, khoảng 7.500 quân rút dần, hoàn tất chậm nhất cuối 2027; hạn 31/03/2027 quyết định hỗ trợ quốc tế tiếp theo.",
+    "category": "Chính trị & Xã hội",
+    "section": "A - TOP 5",
+    "region": "Quốc tế",
+    "sourceUrl": "https://news.un.org/en/story/2026/12/1169034",
+    "collectedAt": "2026-12-19T00:28:45.033Z",
+    "sourceRow": 7573,
+    "analysis": "Lebanon cảnh báo khoảng trống an ninh khi khoảng 300.000 người còn di dời; Pháp chuẩn bị phái bộ châu Âu/đa quốc gia, Mỹ nhấn mạnh Hezbollah giải giáp theo khu vực.\nGiảm răn đe quốc tế ở miền nam Lebanon trước khi có cơ chế thay thế, rủi ro Israel-Hezbollah và năng lượng khu vực năm 2027. UN News 04:13 19/12 GMT+7, cập nhật 05:27.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "A - TOP 5"
+    ],
+    "language": "vi",
+    "contentHash": "a952a580bcdfe3d6113c7a072905160ea2eca8e0704a0f089a4b5d8cd8216d74"
+  },
+  {
+    "id": "f778a4e4e9646b1d18823311be958372135bf684462bfafe3bb8a458f748108b",
+    "title": "Mỹ mở hoàn thuế quan cho nhà nhập khẩu nhỏ, tối đa 30 tỷ USD",
+    "summary": "Chính quyền Trump đồng ý xử lý hoàn thuế cho nhà nhập khẩu nhỏ bị loại khỏi đợt trước; nhóm này có thể nhận tối đa 30 tỷ USD, chính phủ có 60 ngày cập nhật hệ thống điện tử. Đến 24/11 đã hoàn 138/166 tỷ USD thuế bị phán trái luật.",
+    "category": "Thương mại Mỹ",
+    "section": "A - TOP 5",
+    "region": "Việt Nam",
+    "sourceUrl": "https://www.reuters.com/legal/government/us-agrees-extend-trump-tariff-refunds-smaller-importers-2026-12-18/",
+    "collectedAt": "2026-12-19T00:28:45.033Z",
+    "sourceRow": 7574,
+    "analysis": "Tòa Tối cao tháng 2 bác thuế theo IEEPA; hệ thống ban đầu bị cho ưu ái doanh nghiệp lớn, thỏa thuận giải quyết vụ kiện tập thể trong lúc cân nhắc kháng cáo.\nHỗ trợ thanh khoản doanh nghiệp nhỏ nhưng tăng áp lực tài khóa và tiền lệ pháp lý thuế quan. Reuters, crawl 03:22 19/12 GMT+7.",
+    "tags": [
+      "Thương mại Mỹ",
+      "A - TOP 5"
+    ],
+    "language": "vi",
+    "contentHash": "8506409a5a874ed87b39015141c5a9b98ecdac1b2600163e727cab8ca3ea5e40"
+  },
+  {
+    "id": "f131a08d266a7dd558d0e9b2654566af66c6bf987ee8be841a4bb3fc19b6945c",
+    "title": "Sáng 19/12 SJC lên 136 triệu đồng/lượng khi vàng thế giới giảm",
+    "summary": "04:30 19/12 vàng thế giới 3.638 USD/ounce (-2,07%), quy đổi khoảng 115 triệu đồng/lượng, thấp hơn SJC khoảng 21 triệu. SJC 132-136 triệu đồng/lượng (+500.000 hai chiều), chênh mua-bán 4 triệu, có nơi 5,5 triệu; nhẫn SJC 131,8-135,8 triệu.",
+    "category": "Kinh tế & Tài chính",
+    "section": "A - TOP 5",
+    "region": "Quốc tế",
+    "sourceUrl": "https://taichinhcongnghe.vn/bai-viet/gia-vang-hom-nay-19-12-sjc-bat-tang-the-gioi-doi-mat-cu-roi-moi-280400",
+    "collectedAt": "2026-12-19T00:28:45.033Z",
+    "sourceRow": 7575,
+    "analysis": "Kỳ vọng Fed tăng lãi suất tháng 1/2027, BoJ lên 1,5% ngày 18/12 và rút vốn ETF vàng Bắc Mỹ 2,4 tỷ USD nửa cuối tháng 11 ép giá thế giới.\nGiá nội địa ngược chiều thế giới, chênh lệch rất lớn; mua ngắn hạn chịu rủi ro cao do spread rộng. Tài chính Công nghệ 04:30 19/12 GMT+7.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "A - TOP 5"
+    ],
+    "language": "vi",
+    "contentHash": "4d85eeb2d8818a23d4916f0da292efa8ffc6bd48647d1973a059847ce413b12a"
+  },
+  {
+    "id": "ed591b70063f57c4134c7792ac709f62391618587af17e21ac10763deee164fe",
+    "title": "Chứng khoán châu Âu đóng cửa tăng đồng loạt hơn 0,8%",
+    "summary": "DAX +1,21% lên 25.479,00; CAC 40 +0,99% lên 8.154,32; FTSE 100 +0,84% lên 10.684,83; IBEX 35 +0,88%; FTSE MIB +1,08%. Lợi suất 10 năm Đức 3,175%, Anh 5,011%, Pháp 4,523%.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B - Kinh tế",
+    "region": "Quốc tế",
+    "sourceUrl": "https://investinglive.com/stocks/european-stocks-close-higher-as-us-stocks-extend-their-rebound-into-the-weekend/",
+    "collectedAt": "2026-12-19T00:28:45.033Z",
+    "sourceRow": 7576,
+    "analysis": "Đà hồi phục Mỹ/công nghệ kéo châu Âu dù ECB, BoJ tăng lãi suất, BoE giữ nguyên; cả tuần vẫn trái chiều.\nKhẩu vị rủi ro cải thiện cuối tuần nhưng chưa xóa áp lực lãi suất cao. InvestingLive 23:56 18/12 GMT+7.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B - Kinh tế"
+    ],
+    "language": "vi",
+    "contentHash": "cfca94c44f67f9639dae52cfb6d2580a26ecd068792c13d1d196750a69719f13"
+  },
+  {
+    "id": "52e4bbb1704ac3e1aec5d38ca43e91da50a8d1e3cf6ec29badfabd65aff5c792",
+    "title": "Bundesbank nâng dự báo tăng trưởng Đức, cảnh báo lạm phát 2027 lên 3,2%",
+    "summary": "GDP Đức dự báo +1,0% năm 2026, +1,1% năm 2027; lạm phát HICP 2,7% năm 2026 lên 3,2% năm 2027, lõi 3,1%; thâm hụt 4,1% GDP năm 2026, nợ Maastricht 71,4% GDP năm 2029.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B - Kinh tế",
+    "sourceUrl": "https://www.aa.com.tr/en/europe/german-economy-in-upswing-but-inflation-and-deficits-to-rise-bundesbank-states/4164096",
+    "collectedAt": "2026-12-19T00:28:45.033Z",
+    "sourceRow": 7577,
+    "analysis": "Chi tiêu chính phủ, xuất khẩu và nhu cầu tư nhân hỗ trợ tăng trưởng; năng lượng, chi phí lao động giữ áp lực giá, tăng trưởng tiềm năng chỉ khoảng 0,4%/năm.\nCủng cố lập luận ECB khó nới lỏng sớm, dư địa tài khóa Đức thu hẹp. Anadolu dẫn Bundesbank 18/12.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B - Kinh tế"
+    ],
+    "language": "vi",
+    "contentHash": "017ae5314eb7980484f4bf0dcb61acb6e0a739c7fa439ef032bc32ddf689f856"
+  },
+  {
+    "id": "f95a68d8e33602d19897abc5e422cd56855ca8c29c883f42a00338a543bc7e1e",
+    "title": "Brazil dự báo nợ liên bang có thể tăng tới 16% năm 2027",
+    "summary": "Nợ công liên bang cuối 2027 dự báo 10,9-11,5 nghìn tỷ real (tối đa khoảng 2,03 nghìn tỷ USD), từ ước tính 9,9 nghìn tỷ real năm 2026. Trong 2,1 nghìn tỷ real đáo hạn năm tới, 56,7% gắn lãi suất thả nổi Selic 13,75%.",
+    "category": "Tài khóa Brazil",
+    "section": "B - Kinh tế",
+    "sourceUrl": "https://www.reuters.com/world/americas/brazil-sees-federal-debt-climbing-much-16-2027-2026-12-18/",
+    "collectedAt": "2026-12-19T00:28:45.033Z",
+    "sourceRow": 7578,
+    "analysis": "Chi phí vay cao ép tài chính; Brazil tiếp tục phát hành USD, mở rộng euro/yuan và tiếp cận Euroclear/Clearstream.\nNgân sách rất nhạy với lãi suất; Selic giảm về 13,00% cuối năm tới theo khảo sát sẽ nhẹ refinancing nhưng rủi ro tài khóa cao. Reuters, crawl 01:48 19/12 GMT+7.",
+    "tags": [
+      "Tài khóa Brazil",
+      "B - Kinh tế"
+    ],
+    "language": "vi",
+    "contentHash": "475f99a01f97e80cff27167b89504e6caf251b8cda4fb4ffc6db0b84293a32a0"
+  },
+  {
+    "id": "3633b54bc6d0a845bf96f22a7df3a39219859ae097c5f81b79e681d7835645d8",
+    "title": "Nợ xấu công ty tài chính tăng 14,9%, tỷ lệ NPL lên 9%",
+    "summary": "FiinRatings khảo sát 16 công ty: 6 tháng đầu 2026 dư nợ xấu +14,9%, nhanh hơn dư nợ cho vay +9,6%; NPL từ 8,6% năm 2025 lên 9,0%, nợ cần chú ý 5,9%. Khoảng 58,7 nghìn tỷ đồng tăng thêm 12-18 tháng chiếm 18,6% danh mục.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B - Kinh tế",
+    "sourceUrl": "https://vneconomy.vn/du-no-tang-them-tai-cac-cong-ty-tai-chinh-gan-59-nghin-ty-trong-vong-1-nam-qua-ap-luc-no-xau-tang.htm",
+    "imageUrl": "https://premedia.vneconomy.vn/files/uploads/2026/12/17/d54abba5e1b1426eb6f389462abcb271-144578.png?w=1200",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-19T00:28:45.033Z",
+    "sourceRow": 7579,
+    "analysis": "NPL từng giảm từ đỉnh 12,8% năm 2023 nhờ siết cho vay, chấm điểm tín dụng; nhóm nước ngoài NPL 4,9%, Home Credit 1,5%.\nÁp lực dự phòng, lợi nhuận cuối 2026-2027, nhất là nhóm độc lập; đối trọng đề xuất nâng trần vay tiêu dùng. VnEconomy 09:06 18/12 GMT+7.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B - Kinh tế"
+    ],
+    "language": "vi",
+    "contentHash": "f206e131c1be3531b60200a0b222afb394003e88997dee1bd83a7807c7c9617b"
+  },
+  {
+    "id": "784024098600e4fd197e2c02761f0fd53ea859da3f621f760d619b7b690f227d",
+    "title": "Houthi tấn công cơ sở điện thứ hai ở Jazan trong ba ngày",
+    "summary": "Liên minh Saudi nói trạm phân phối điện Al-Madaya, Jazan bị tấn công; cháy nhỏ, tác động khách hàng rất hạn chế, không thương vong, điện khôi phục. Tuyên bố Houthi đánh nhà máy lọc dầu/khí chưa xác minh độc lập, Saudi chưa xác nhận thiệt hại.",
+    "category": "Năng lượng Trung Đông",
+    "section": "B - Kinh tế",
+    "sourceUrl": "https://www.arabnews.com/saudi-arabia/houthis-attack-second-power-facility-in-space-of-3-days-in-saudi-arabias-jazan-region-3017017",
+    "imageUrl": "https://assets.maestronewsroom.com/media/30f6532d-717b-4366-9158-9c455299fcd9/proxies/30fb342b-8515-424e-8d85-9407a11ddac3.webp",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-19T00:28:45.033Z",
+    "sourceRow": 7580,
+    "analysis": "Sau khi Saudi nói đánh chặn tên lửa/UAV hôm trước; nhà máy lọc dầu Jazan công suất danh định 400.000 thùng/ngày, chưa xác nhận gián đoạn sản lượng/xuất khẩu.\nThiệt hại xác nhận nhỏ nhưng mở rộng mục tiêu hạ tầng điện/dầu khí tăng phí rủi ro khi Brent trên 90 USD. Arab News, khoảng 03:20-03:41 19/12 GMT+7 nếu giờ Saudi.",
+    "tags": [
+      "Năng lượng Trung Đông",
+      "B - Kinh tế"
+    ],
+    "language": "vi",
+    "contentHash": "526aae7675096de60e92fcf10adb52acb894a863a87d65ffbdaaf88cc32bc619"
+  },
+  {
+    "id": "c4971fadc445bbc30268ad5d0343c878bc1bb99944d20d92a4b0477b6418b06d",
+    "title": "VKS đề nghị 5 án chung thân vụ Nhật Nam lừa gần 5.000 tỷ đồng",
+    "summary": "VKS đề nghị chung thân Vũ Thị Thúy (lừa đảo) cộng 14-15 năm rửa tiền, tổng hợp chung thân; thêm 4 án chung thân cấp phó/Ban chiến lược. 11 bị cáo liên đới bồi thường gần 5.000 tỷ, Thúy 3.133 tỷ (63%), mới nộp 17 tỷ (0,5%).",
+    "category": "Chính trị & Xã hội",
+    "section": "B - Xã hội",
+    "sourceUrl": "https://vnexpress.net/vks-de-nghi-5-an-chung-than-trong-vu-bds-nhat-nam-lua-5-000-ty-dong-5157652.html",
+    "collectedAt": "2026-12-19T00:28:45.033Z",
+    "sourceRow": 7581,
+    "analysis": "Nhật Nam ký hơn 43.000 hợp đồng, huy động hơn 9.100 tỷ; gần 40.000 hợp đồng của gần 14.000 người bị chiếm đoạt gần 5.000 tỷ, hứa lợi nhuận 7-8%/tháng, hợp đồng khống, lấy tiền sau trả trước.\nMới là đề nghị VKS, chưa phải bản án; thu hồi cho bị hại là trung tâm. VnExpress 15:24 18/12, cập nhật 16:57 GMT+7.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B - Xã hội"
+    ],
+    "language": "vi",
+    "contentHash": "9a21b7d7145abe7deab5737da0fe520204a558846302753e9eac08040c3cf2e1"
+  },
+  {
+    "id": "2a0b5c5d2d0d88750ff952a4835d55746a3fb5aa2fc740d982b1a6e44bcc2478",
+    "title": "Hơn 1.800 sinh viên sư phạm phải bồi hoàn 80,7 tỷ đồng, mới thu 34%",
+    "summary": "46 cơ sở, gần 269.000 lượt thụ hưởng từ 2021-2022; nhu cầu hơn 15.430 tỷ, đã chi khoảng 13.780 tỷ (88,9%). Hơn 1.800 sinh viên bồi hoàn khoảng 80,7 tỷ, mới thu chừng 34%.",
+    "category": "Chính trị & Xã hội",
+    "section": "B - Xã hội",
+    "sourceUrl": "https://vnexpress.net/hon-1-800-sinh-vien-su-pham-phai-tra-lai-80-7-ty-dong-5157739.html",
+    "collectedAt": "2026-12-19T00:28:45.033Z",
+    "sourceRow": 7582,
+    "analysis": "Nghị định 116/2020: miễn học phí, sinh hoạt phí 3,63 triệu/tháng tối đa 10 tháng/năm, cam kết làm giáo dục trong 2 năm sau tốt nghiệp, tối thiểu khoảng 8 năm.\nĐiểm nghẽn bố trí việc làm, dữ liệu liên thông, quy trình thu hồi 4 năm, thiếu chế tài quá hạn. VnExpress 19:58 18/12 GMT+7.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B - Xã hội"
+    ],
+    "language": "vi",
+    "contentHash": "7429e1c24d18cfef2397b28e1d7c0349c9c0295b8431030026f94ba3e3802e20"
+  },
+  {
+    "id": "ab82e42a7912e049f29e5fc5f489e3c4cce4bde3a875e20c2f97e6add9666a8a",
+    "title": "Ngữ văn giữ 6 tác phẩm bắt buộc, giảm 28% đọc mở rộng, cho dùng AI từ lớp 9",
+    "summary": "Thời lượng 105-420 tiết/năm; 6 tác phẩm bắt buộc giữ nguyên; văn bản đọc mở rộng lớp 1-12 giảm 661 xuống 476 (-28%). Lớp 9 dùng AI nếu giáo viên cho phép, phải nêu phần gợi ý AI; THPT kiểm chứng, bác bỏ gợi ý không phù hợp.",
+    "category": "Chính trị & Xã hội",
+    "section": "B - Xã hội",
+    "sourceUrl": "https://vnexpress.net/du-kien-sua-giam-tai-chuong-trinh-mon-ngu-van-o-pho-thong-nhu-the-nao-5157398.html",
+    "collectedAt": "2026-12-19T00:28:45.033Z",
+    "sourceRow": 7583,
+    "analysis": "Chia sẻ tối 17/12, dự thảo sẽ lấy ý kiến rộng rãi; chưa phải căn cứ đổi cấu trúc đề thi tốt nghiệp THPT.\nGiảm tải, đọc sâu, đưa năng lực AI vào môn nhân văn; rủi ro trung thực đánh giá và chênh lệch tiếp cận AI. VnExpress 14:52 18/12, cập nhật 20:18 GMT+7.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B - Xã hội"
+    ],
+    "language": "vi",
+    "contentHash": "22f56262caa6a1b79d56d7926c8b8355c0cbaa652c400360ffaaf0528fcbd354"
+  },
+  {
+    "id": "05c9fd8c1953ca9342bd8bd88c7d1c3a674de46eb82380b52690f8210f30a10d",
+    "title": "TP.HCM và Nam Bộ gần 35°C dịp Giáng sinh do El Niño mạnh",
+    "summary": "Ngoài trời TP.HCM thường 35-36°C; 1-15/12 cao hơn trung bình nhiều năm gần 4°C. Không khí lạnh 21-23/12 giảm 1-2°C rồi tăng lại; Giáng sinh có thể vượt 34°C trong lều khí tượng, cảm nhận cao hơn 1-2°C.",
+    "category": "Khí hậu",
+    "section": "B - Xã hội",
+    "sourceUrl": "https://vnexpress.net/thoi-tiet-tp-hcm-va-nam-bo-gan-35-do-c-dip-giang-sinh-5157596.html",
+    "collectedAt": "2026-12-19T00:28:45.033Z",
+    "sourceRow": 7584,
+    "analysis": "Trái ngược các năm trước thấp nhất 20-24°C, có năm 19°C; tháng 1/2027 phía Nam cao hơn trung bình 1-2°C.\nSức khỏe lao động ngoài trời, điện làm mát, khô hạn, thiếu nước, xâm nhập mặn mùa khô 2026-2027. VnExpress 13:45 18/12, cập nhật 19:58 GMT+7.",
+    "tags": [
+      "Khí hậu",
+      "B - Xã hội"
+    ],
+    "language": "vi",
+    "contentHash": "a358a320c60c47a0d474d83bc03171193f4e9774b17ddf969585e3e139458929"
+  },
+  {
+    "id": "710346b85c6d2090a05e84ce4084d96e91dc0c56b4520f154b48d76cdab43901",
+    "title": "Ra mắt Mạng lưới chuyên gia AI Việt Nam toàn cầu với 32 thành viên chủ chốt",
+    "summary": "Quyết định 4800/QĐ-BKHCN ngày 18/12 phê duyệt 32 thành viên chủ chốt; Bộ trưởng Vũ Hải Quân làm Chủ tịch. Bốn trọng tâm: hạ tầng nghiên cứu AI, dữ liệu, ứng dụng khu vực công/doanh nghiệp nhất là SME, nhân lực AI.",
+    "category": "Công nghệ & AI",
+    "section": "B - Công nghệ",
+    "region": "Việt Nam",
+    "sourceUrl": "https://mst.gov.vn/ket-noi-chuyen-gia-viet-toan-cau-giai-bon-bai-toan-lon-ve-ai-197261218215956543.htm",
+    "imageUrl": "https://mic.mediacdn.vn/thumb_w/720/639352410187198464/2026/12/18/dsc07461-179760511534212855699.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-19T00:28:45.033Z",
+    "sourceRow": 7585,
+    "analysis": "Diễn đàn AI Việt Nam toàn cầu chiều 18/12 tại Hà Nội, hơn 200 đại biểu; NAFOSTED thường trực, tài trợ tối đa 100% nghiên cứu cơ bản, 80% ứng dụng/giải pháp xã hội, 50% phát triển công nghệ.\nKết nối chuyên gia trong/ngoài nước vào bài toán quốc gia; hiệu quả phụ thuộc cơ chế đặt hàng, tránh hành chính hóa. Bộ KH&CN 18/12/2026.",
+    "tags": [
+      "Công nghệ & AI",
+      "B - Công nghệ"
+    ],
+    "language": "vi",
+    "contentHash": "202ba749140bb22951cfd6ecf7dcaaf317902728ccc2a54a9f31ea1a1150720a"
+  },
+  {
+    "id": "1ed89477977b05fbfd29768a52f4e2b65708e855f9e851cafc49aafd35259ecd",
+    "title": "Science chọn AI biến đổi toán học là Đột phá của năm 2026",
+    "summary": "Science nêu OpenAI tuyên bố giải Navier-Stokes, tung 722 bản thảo trong một buổi tối, OpenAI/Anthropic bác bỏ giả thuyết thời gian hàm mũ; 20/11 tuyên bố chứng minh Riemann bằng 17 triệu dòng Lean, rút còn 300.000 dòng cuối tháng 11.",
+    "category": "Công nghệ & AI",
+    "section": "B - Công nghệ",
+    "sourceUrl": "https://www.science.org/content/article/breakthrough-2026",
+    "collectedAt": "2026-12-19T00:28:45.033Z",
+    "sourceRow": 7586,
+    "analysis": "Nhiều kết quả chưa qua bình duyệt, OpenAI rút 3 bản thảo trong 1 ngày; Navier-Stokes dùng 10.000 agent trong 88 giờ. Terence Tao gọi là math 2.0.\nAI chuyển từ hỗ trợ sang tạo tri thức mới, nhưng kiểm chứng, hiểu chứng minh và chi phí tính toán là nút thắt. Science 17/12/2026.",
+    "tags": [
+      "Công nghệ & AI",
+      "B - Công nghệ"
+    ],
+    "language": "vi",
+    "contentHash": "d3c52c95e9383ecd88b6ac78811ca55961ff259fdcacb8ebda5e425c4d12ab0a"
+  },
+  {
+    "id": "4e36946f34065a01f9e23eb3a54819a3572df23ee37c00717c761fb51437425e",
+    "title": "CISA thêm 10 lỗ hổng bị khai thác: 8 Mitel, 2 Acronis, hạn vá Mitel 21/12",
+    "summary": "CVE-2026-146868 CVSS 9,9 tải file nguy hiểm, CVE-2026-146888 CVSS 9,0 chèn lệnh; nâng cấp MiCollab 10.3 HF1 (10.3.0.105)+. Acronis cPanel/WHM CVE-2026-152070/152079 cùng CVSS 8,8, hạn 01/01/2027.",
+    "category": "An ninh mạng & Bảo mật",
+    "section": "B - Công nghệ",
+    "sourceUrl": "https://www.ipcrime.com/2026/12/18/cisa-kev-2026-12-18-10-exploited-vulnerabilities/",
+    "collectedAt": "2026-12-19T00:28:45.033Z",
+    "sourceRow": 7587,
+    "analysis": "Đợt KEV mới ngày 18/12 giờ Mỹ, khác đợt PingAM trước đó; hệ thống liên lạc doanh nghiệp và hosting Linux đang bị khai thác thực tế.\nVá cuối tuần, ưu tiên hệ thống phơi internet. Tổng hợp CISA KEV 03:47 19/12 GMT+7.",
+    "tags": [
+      "An ninh mạng & Bảo mật",
+      "B - Công nghệ"
+    ],
+    "language": "vi",
+    "contentHash": "92a539e5a0e2931a5f6fdc3db937efcd340c61dd34d24f826c3e14ca46a734d1"
+  },
+  {
+    "id": "245510d3bd0740e12df3047919761cbc885595980d50b321a39587dcec86e355",
+    "title": "Ngân hàng Mỹ chuyển trách nhiệm AI agent sang khách hàng, điều khoản PNC hiệu lực 19/12",
+    "summary": "Citibank, Bank of America, JPMorgan cảnh báo/sửa điều khoản: hành động agent do người dùng ủy quyền coi là người dùng ủy quyền kể cả agent lỗi/trái prompt/rò dữ liệu; PNC hiệu lực 19/12/2026. Trần trách nhiệm OpenAI 100 USD hoặc phí 12 tháng, Meta 250 USD.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B - Công nghệ",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.theverge.com/report/1057810/ai-agents-liability-banking-shopping-law",
+    "collectedAt": "2026-12-19T00:28:45.033Z",
+    "sourceRow": 7588,
+    "analysis": "Khoảng trống pháp lý khi agent mua sai, đặt phòng không hoàn, báo sai số dư; cơ quan tài chính New York đầu tháng 12 yêu cầu thông tin dùng AI.\nNgười cấp quyền cho agent gánh rủi ro lớn nhất; cần giới hạn quyền, xác nhận giao dịch giá trị cao. The Verge, tổng hợp 17-18/12.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B - Công nghệ"
+    ],
+    "language": "vi",
+    "contentHash": "3d788274378c5dad1f2dfbd1178e3db807b0b2200f04c8f30f2ee5db6c9f73c2"
+  },
+  {
+    "id": "ef3d7f0cd78044b0f8ee20f0fdd7f8b1d733b73ffb7565c483f5ccd37b0897e7",
+    "title": "Louisiana duyệt thêm 7 nhà máy điện khí cho trung tâm dữ liệu Meta Hyperion",
+    "summary": "Ủy ban Dịch vụ Công Louisiana bỏ phiếu 4-1 ngày 16/12 duyệt Entergy xây 7 nhà máy khí 5,2-5,3 GW, chi phí khoảng 15-16 tỷ USD, tổng 10 nhà máy; nhu cầu đỉnh gấp 4 lần New Orleans. Meta hợp đồng 20 năm, Entergy nói Meta trả 100% chi phí điện, khách hàng lợi 4 tỷ USD/20 năm.",
+    "category": "Công nghệ & AI",
+    "section": "B - Công nghệ",
+    "sourceUrl": "https://iaminer.com/news/louisiana-approves-seven-gas-plants-for-meta-data-center-as-permitting-law-faces-first-tes",
+    "collectedAt": "2026-12-19T00:28:45.033Z",
+    "sourceRow": 7589,
+    "analysis": "Sierra Club cho phê duyệt trái luật BAAJA ký 03/12, ước phát thải tới 18 triệu tấn CO2/năm.\nPhép thử chia sẻ chi phí điện trung tâm dữ liệu: Big Tech hay hộ dân trả, đánh đổi khí hậu. The Verge qua tổng hợp 18/12.",
+    "tags": [
+      "Công nghệ & AI",
+      "B - Công nghệ"
+    ],
+    "language": "vi",
+    "contentHash": "7492fdc6e2adf1e9d180f865b33bb8bc7a47321c3e63785f0c35ed1a95392b8e"
+  },
+  {
+    "id": "d5aa6b50d143ec65fbee4da5b294a68191d69cdd6ef565cdbca0d8e9c543f8ae",
+    "title": "Everything Is Shit Now: bảng theo dõi dịch vụ số xuống cấp",
+    "summary": "Nền tảng Hacker News Show HN; trang theo dõi enshittification từ 2005: tăng giá, quảng cáo, paywall, gỡ tính năng, khóa API. Like/Reactions 626 points; Comments 325; Shares N/A; 1 thread chính; ghi nhận khoảng 06:17 19/12/2026 GMT+7. Điểm HOT: Chưa đủ dữ liệu.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "B - Hot Trends",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50950460",
+    "collectedAt": "2026-12-19T00:28:45.033Z",
+    "sourceRow": 7590,
+    "analysis": "Snapshot sáng 19/12 khác roundup 18/12 (784 points/457 comments), không cộng dồn.\nQuan điểm: người dùng mệt mỏi khóa nền tảng; đối trọng: chi phí vận hành, lạm dụng API. Tác động: áp lực minh bạch thay đổi dịch vụ.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "B - Hot Trends"
+    ],
+    "language": "vi",
+    "contentHash": "8fcac0da6abbdc8db0d6ff37482a2bb7d2dc34f31e21b652f4c7d20eceaee229"
+  },
+  {
+    "id": "46b790f3abfc5669d6c4ec1c67628c387bf002b5609a216441845bdd119bd35e",
+    "title": "Clip GPT-6.3 Astra tái tạo tài liệu bị xé lan truyền, kiểm chứng trái chiều",
+    "summary": "Nền tảng Reddit r/singularity; Like 20.686 upvotes; Comments 1.678; Shares N/A; thread đăng 03:09 16/12 GMT+7, The Verge kiểm chứng 18/12. Điểm HOT: Chưa đủ dữ liệu (thiếu shares, tăng trưởng 24h).",
+    "category": "Reddit",
+    "section": "B - Hot Trends",
+    "sourceUrl": "https://cyberttak.com/news/gpt-6-3-astra-spying-claims-what-holds-up-in-tests-55108597",
+    "collectedAt": "2026-12-19T00:28:45.033Z",
+    "sourceRow": 7591,
+    "analysis": "Clip tuyên bố đoán PIN, đọc môi, tái tạo tài liệu xé, đọc chữ từ chuyển động bút; The Verge thử phần lớn thổi phồng, riêng đọc chữ từ chuyển động bút không nhìn giấy thì hoạt động.\nRủi ro tin demo chọn lọc thành năng lực thật; cần kiểm chứng độc lập trước dùng cho giám sát/an ninh.",
+    "tags": [
+      "Reddit",
+      "B - Hot Trends"
+    ],
+    "language": "vi",
+    "contentHash": "6e36a8579f070569fc81994754fbd723aca0638339f1725b0b49945ca270a3f0"
+  },
+  {
+    "id": "47c3d69e48e0eac74f7aefcf699485d476cc7a69b5605d149c74fefbe367f7f6",
+    "title": "GitHub: Orca dẫn tăng trưởng tuần, sculta bùng nổ agent 3D",
+    "summary": "Nền tảng GitHub; Orca 194.184 stars, +17.850 trong tuần tới snapshot 19/12, 12.549 forks; sculta 32.246 stars sáng 19/12 khoảng 17 ngày sau tạo. Comments N/A; Shares/forks sculta N/A. Điểm HOT: Chưa đủ dữ liệu.",
+    "category": "GitHub",
+    "section": "B - Hot Trends",
+    "sourceUrl": "https://zhuikan.com/b/weekly",
+    "collectedAt": "2026-12-19T00:28:45.033Z",
+    "sourceRow": 7592,
+    "analysis": "Orca chạy hạm đội coding agent bằng subscription người dùng desktop/mobile/remote; sculta engine 3D Rust cho AI agent CLI+MCP, GPL-3.0.\nAgent điều phối đa máy và công cụ chuyên ngành qua MCP tiếp tục hút nhà phát triển; stars không bằng người dùng thật.",
+    "tags": [
+      "GitHub",
+      "B - Hot Trends"
+    ],
+    "language": "vi",
+    "contentHash": "da63b6b67297ca62fc1ef14676a25e8f4777a054ec185b170232a7ac2bdf7f28"
+  },
+  {
+    "id": "793cd1d84027ed06b526b04c488cc66de1ae20c6771476c8b623d1d192c851b3",
+    "title": "EFF Just the Links tắt AI Overviews trên Google/Bing",
+    "summary": "Miễn phí, mã nguồn mở; sửa URL tìm kiếm Bing thêm noAI=1, Google dùng tbs=1 để bỏ tóm tắt AI; toggle toolbar; EFF nói không thu thập/chia sẻ dữ liệu tìm kiếm. Chrome, Safari, Firefox, Edge, Chromium, mobile Firefox/Safari.",
+    "category": "Tiện ích trình duyệt",
+    "section": "D - Công nghệ đáng thử",
+    "sourceUrl": "https://www.eff.org/node/112560",
+    "imageUrl": "https://www.eff.org/files/2026/11/25/just-the-lynx-banner-2_1.png",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-19T00:28:45.033Z",
+    "sourceRow": 7593,
+    "analysis": "Ra mắt 14/12, EFF 18/12 kêu gọi Google cho mọi người tắt AI Search như trường học sau thỏa thuận FTC 1 tỷ USD.\nChỉ chặn AI Overview, không lọc bài AI trong kết quả; workaround Google có thể bị đổi, duyệt riêng có thể gặp CAPTCHA. Giá miễn phí.",
+    "tags": [
+      "Tiện ích trình duyệt",
+      "D - Công nghệ đáng thử"
+    ],
+    "language": "vi",
+    "contentHash": "c18cb1a497fc5f99a62222ed50cfa8d3a47950588e13f508a25d538d10162148"
+  },
+  {
+    "id": "e1d8f0d0e4925af2ddfbc177803e4cf1fd8b592434aa5fbbac8276521397d562",
+    "title": "Pool Sign in with Photos cấp quyền ảnh chọn lọc cho app",
+    "summary": "SDK Swift iOS: app yêu cầu đúng nhóm ảnh cần thiết, người dùng chạm chọn ảnh gợi ý thay cấp toàn bộ thư viện; lập chỉ mục/xử lý trên thiết bị; source-available. Miễn phí tới 100.000 MAU của app, sau đó thu phí chưa công bố.",
+    "category": "SDK iOS",
+    "section": "D - Công nghệ đáng thử",
+    "sourceUrl": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+    "imageUrl": "https://techcrunch.com/wp-content/uploads/2026/12/6pool-sign-in-with-photos.png?w=680",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-19T00:28:45.033Z",
+    "sourceRow": 7594,
+    "analysis": "Demo Breakup tìm/xóa ảnh người yêu cũ; ứng dụng cá nhân hóa từ gu, chuyến đi, sản phẩm trong ảnh/screenshot.\nProduction cần giấy phép; chưa công bố độ chính xác, lưu dữ liệu phía app nhận ảnh, giá tầng trả phí.",
+    "tags": [
+      "SDK iOS",
+      "D - Công nghệ đáng thử"
+    ],
+    "language": "vi",
+    "contentHash": "ea9dd61d7890798b0a40b96645a99e722677a69f8ff4c4cde0c34829847e83f1"
   }
 ]
