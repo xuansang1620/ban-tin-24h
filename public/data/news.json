@@ -141156,5 +141156,386 @@
     ],
     "language": "vi",
     "contentHash": "4efb6fd30a4458ffcb03c0b31696ff9722e57a86a803a83ee941d7d8591406bd"
+  },
+  {
+    "id": "b1195a3e5d9debe7481d990e8c7d33397e4adbe018de661c4200780e22607b69",
+    "title": "Bộ Nội vụ Úc bị tấn công mạng, đóng một số cổng dịch vụ trực tuyến",
+    "summary": "Bộ Nội vụ Úc ngày 20/12 cho biết đang xử lý vụ tấn công ảnh hưởng số lượng giới hạn dịch vụ trực tuyến không cốt lõi, tạm đưa một số biểu mẫu/cổng xuống điều tra. Trước đó Kmart, Aldi Úc báo cáo sự cố riêng; Woolworths phải dừng bán hàng online nhiều tuần. Chưa rõ dữ liệu bị lộ hay thủ phạm.",
+    "category": "An ninh mạng & Bảo mật",
+    "section": "A",
+    "sourceUrl": "https://www.reuters.com/world/australias-home-affairs-hit-by-cyber-attack-online-services-2026-12-20/",
+    "collectedAt": "2026-12-20T06:12:34.025Z",
+    "sourceRow": 7725,
+    "analysis": "Làn sóng tấn công nhắm hơn chục thương hiệu lớn và cơ quan nhà nước Úc trong 2 tuần; Thủ tướng Albanese nói đang điều tra liên quan nhóm tội phạm.\nCơ quan phụ trách an ninh quốc gia bị đánh cho thấy rủi ro lan sang khu vực công đúng cao điểm Giáng sinh; doanh nghiệp cần rà soát nhà cung cấp bên thứ ba. Nguồn: Reuters, khoảng 09:15 20/12/2026 GMT+7.",
+    "tags": [
+      "An ninh mạng & Bảo mật",
+      "A"
+    ],
+    "language": "vi",
+    "contentHash": "af4aef712e1268d9f7e4c0b2853ea2870402ad120e18ef683ce5861e69df5733"
+  },
+  {
+    "id": "492e7fe7a193bdcc59d37a671f933a02657371e9aaf690ee731f24b1c8f19a75",
+    "title": "Chứng chỉ tiền gửi lên tới 9%/năm, cổ phiếu ngân hàng nhỏ tăng mạnh",
+    "summary": "VPBank chào chứng chỉ tiền gửi tới 9%/năm (từ 100 triệu đồng, 1-6 tháng), Techcombank 8,8%, MB 8,2%, trong khi tiết kiệm thường 1-3 tháng chỉ 2,1-4,75%/năm. Tuần 14-18/12 VN-Index chốt 1.643,33 điểm (-1,01%) nhưng KLB +20,53% lên 22.900 đồng/cp, BAB +20,19%, NVB +17,53%; khối ngoại bán ròng gần 1.286 tỷ đồng cổ phiếu ngân hàng.",
+    "category": "Kinh tế & Tài chính",
+    "section": "A",
+    "region": "Việt Nam",
+    "sourceUrl": "https://kinhtexaydung.petrotimes.vn/diem-tin-tai-chinh-ngan-hang-ngay-20-12-lai-suat-chung-chi-tien-gui-len-9-nam-749603.html",
+    "imageUrl": "https://cdn.petrotimes.vn/stores/news_dataimages/2026/122026/20/09/chung-chi-tien-gui20261220092626.png?rt=20261220092627",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-20T06:12:34.025Z",
+    "sourceRow": 7726,
+    "analysis": "Ngân hàng cạnh tranh huy động cuối năm qua chứng chỉ tiền gửi thay vì nâng lãi tiết kiệm phổ thông. Lưu ý: tổng hợp một nguồn, cần đối chiếu biểu lãi suất từng ngân hàng.\nNgười gửi có kênh lãi cao hơn nhưng phải đọc kỹ điều kiện; chi phí vốn tăng có thể truyền sang lãi vay 2027. Nguồn: PetroTimes, 09:27 20/12/2026.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "A"
+    ],
+    "language": "vi",
+    "contentHash": "c913b8607b5d36d6677368f7fcc0d8a3f4041d52a16a14e6effa439b59ab0892"
+  },
+  {
+    "id": "32b6adde68cd44cd34feb011444e21451ab68c46cd79f52ad73aa8e344f8ef18",
+    "title": "Syria và Nepal yêu cầu LHQ điều tra độc lập vụ pháo kích giết 4 lính gìn giữ hòa bình",
+    "summary": "Syria, Nepal kêu gọi điều tra độc lập do LHQ dẫn đầu về vụ pháo binh Israel ngày thứ Tư làm 4 lính gìn giữ hòa bình Nepal thiệt mạng ở vùng đệm Syria-Golan. Israel nói đã mở điều tra riêng, hứa truy trách nhiệm. UNDOF hiện diện tại vùng đệm từ 1974.",
+    "category": "Quốc tế",
+    "section": "A",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.reuters.com/world/asia-pacific/syria-nepal-push-independent-un-probe-israeli-fire-that-killed-four-peacekeepers-2026-12-19/",
+    "collectedAt": "2026-12-20T06:12:34.025Z",
+    "sourceRow": 7727,
+    "analysis": "Vụ chết người nhất với UNDOF trong nhiều thập kỷ; nguyên nhân/ý đồ pháo kích chưa có kết luận.\nNguy cơ xói mòn cơ chế giám sát ngừng bắn Israel-Syria và quan hệ với Nepal. Nguồn: Reuters, khoảng 21:15 19/12/2026 GMT+7.",
+    "tags": [
+      "Quốc tế",
+      "A"
+    ],
+    "language": "vi",
+    "contentHash": "dd8e3e7d20211e10c043c6f052dde60662b30a4ca01a34f96182075bf7a3783a"
+  },
+  {
+    "id": "f5cb05e32c2237807a7d383fc116cb3ad9c2efc1104f4d9b219cff482af53d07",
+    "title": "Bangladesh: ít nhất 6 người chết trong đụng độ liên quan kế hoạch trở về của bà Hasina",
+    "summary": "Ít nhất 6 người chết, hơn 50 bị thương ngày thứ Bảy tại Gopalganj, Madaripur khi người ủng hộ cựu Thủ tướng Sheikh Hasina chặn cao tốc, đụng độ lực lượng an ninh. Bà Hasina lưu vong ở Ấn Độ từ 8/2024, bị tuyên án tử hình vắng mặt; chính phủ Dhaka từ chối cấp hộ chiếu, yêu cầu dẫn độ.",
+    "category": "Quốc tế",
+    "section": "A",
+    "region": "Việt Nam",
+    "sourceUrl": "https://www.channelnewsasia.com/world/six-killed-bangladesh-protest-sheikh-hasina-6727341",
+    "imageUrl": "https://dam.mediacorp.sg/image/upload/s--nfapUyOM--/c_crop,h_1332,w_1666,x_161,y_-1/c_fill,g_center,h_598,w_747/f_auto,q_auto/v1/mediacorp/cna/image/2026/12/20/afp-20261219-e3224ct-v1-highres-bangladeshpoliticsunrest.jpg?itok=U-xXFtm1",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-20T06:12:34.025Z",
+    "sourceRow": 7728,
+    "analysis": "Kế hoạch trở về trong tháng 12 kích hoạt bất ổn. Số chết chưa thống nhất: AP/Nikkei ít nhất 5, Reuters 6, nguồn khác 7.\nNguy cơ đối đầu ngoại giao Dhaka-New Delhi và bất ổn đường phố. Nguồn: Reuters qua CNA, cập nhật 05:40 20/12/2026 GMT+7.",
+    "tags": [
+      "Quốc tế",
+      "A"
+    ],
+    "language": "vi",
+    "contentHash": "b233d9c629610ac1281576eea76814c61b7d9b62064c98161b8e13dd4bf92f94"
+  },
+  {
+    "id": "c783bbc48228d682fc361da042ea7749415f4a3d5e7d53218cc8da1f9488417e",
+    "title": "AI agent đã gọi hơn 2,6 triệu cuộc tới doanh nghiệp Mỹ, ngân hàng siết trách nhiệm người dùng",
+    "summary": "Pindrop ghi nhận hơn 2,6 triệu cuộc gọi do AI thực hiện tới doanh nghiệp Mỹ được giám sát từ tháng 7; sau tính năng gọi ra của Meta Muse, lượng gọi bot tăng hơn 1.000 cuộc/tháng trong mạng lưới. Một nhà cung cấp y tế: bot chiếm 3% cuộc gọi cá nhân, 20% B2B; một bot gọi 60 tổ chức tài chính hơn 350 lần.",
+    "category": "Công nghệ & AI",
+    "section": "A",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro",
+    "collectedAt": "2026-12-20T06:12:34.025Z",
+    "sourceRow": 7729,
+    "analysis": "Wells Fargo sửa điều khoản để khách hàng chịu trách nhiệm hành động của agent ủy quyền.\nTổng đài phải phân biệt người/bot, chống nghẽn tuyến, gian lận; rủi ro pháp lý chuyển sang người ủy quyền. Nguồn: BBC, ghi nhận khoảng 08:12 20/12/2026 GMT+7 (trang BBC chưa mở trực tiếp được khi kiểm tra).",
+    "tags": [
+      "Công nghệ & AI",
+      "A"
+    ],
+    "language": "vi",
+    "contentHash": "8dff243c161e969aa766e02a81a86b86930d21f2609db63f9e10571e11ac2341"
+  },
+  {
+    "id": "019a5ad2ec31c9ea9d9484c180209d7d70c2c3bae0b04328512970c671aa22ca",
+    "title": "Vàng SJC giảm tuần thứ hai: 131,5-135,5 triệu đồng/lượng, người mua lỗ 4,5-8,5 triệu",
+    "summary": "Sáng 20/12 vàng miếng SJC 131,5-135,5 triệu đồng/lượng, giảm 500.000 đồng sau một tuần; nhẫn SJC 131,3-135,3 triệu. Vàng thế giới 3.656 USD/ounce, giảm 73 USD so cuối tuần trước, quy đổi ~115,7 triệu, thấp hơn SJC 19,8 triệu; chênh mua-bán 4 triệu.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B",
+    "region": "Quốc tế",
+    "sourceUrl": "https://thanhnien.vn/gia-vang-hom-nay-20122026-nguoi-mua-lo-nang-sau-mot-tuan-185261219170031199.htm",
+    "imageUrl": "https://images2.thanhnien.vn/thumb_w/640/528068263637045248/2026/8/26/tnw-vang-pq-17877312207481855559836.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-20T06:12:34.025Z",
+    "sourceRow": 7730,
+    "analysis": "USD mạnh, kỳ vọng Fed tăng lãi suất 2027 gây áp lực; đối chiếu HTV cùng mức giá.\nRủi ro mua đuổi cuối năm lớn, chênh trong-ngoài vẫn rất cao. Nguồn: Thanh Niên, 07:13 20/12/2026.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "f062f44c3fa34a06933e0765b121114e4185880e9eb76f27b83f84f3febe1de5"
+  },
+  {
+    "id": "a91ae69cf6b1ba7d22c642b03de9a08b0c12ce6dfba4605e9c6362ee95749867",
+    "title": "Lần đầu xuất khẩu thủy tinh Việt Nam thu gần 1,5 tỷ USD",
+    "summary": "11 tháng 2026 xuất khẩu thủy tinh đạt hơn 1,49 tỷ USD, tăng 13,5%, vượt cả năm 2025, cao nhất từ trước (Cục Hải quan). Singapore ~599 triệu USD (gần 40%), Mỹ 387 triệu, Trung Quốc 81 triệu tăng gần 5,9 lần; nhập khẩu gần 1,6 tỷ nên vẫn nhập siêu ~83 triệu USD.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://vnexpress.net/lan-dau-xuat-khau-thuy-tinh-thu-gan-1-5-ty-usd-5158070.html",
+    "collectedAt": "2026-12-20T06:12:34.025Z",
+    "sourceRow": 7731,
+    "analysis": "Doanh nghiệp mạnh ở bao bì phổ thông, yếu ở thủy tinh kỹ thuật cao, bao bì dược/mỹ phẩm.\nKỷ lục xuất khẩu nhưng giá trị gia tăng phân khúc cao còn hạn chế. Nguồn: VnExpress, 08:38 20/12/2026.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "83a18aadb4944c3c9245006e830cc6e054bed059d1c39bf2c3450bc24ddf0397"
+  },
+  {
+    "id": "5a540412c275b20ffa7a3ae8b8e861977fdfc7fb333c37747d541162ec19d614",
+    "title": "Bitcoin vượt 47.000 USD, 313 triệu USD vị thế bán khống BTC/ETH bị thanh lý",
+    "summary": "Bitcoin tăng hơn 6% trong 24 giờ vượt 47.000 USD, Ether +8,5% lên ~1.565 USD. CoinGlass: 313 triệu USD bán khống bị thanh lý (BTC 171,6 triệu, ETH 141,8 triệu). ETF Bitcoin Mỹ hút ròng 12,6 triệu USD thứ Sáu, chấm dứt 6 phiên rút ~1,15 tỷ USD.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.coindesk.com/markets/2026/12/19/bitcoin-tops-usd47-000-in-6-jump-as-crypto-rally-wipes-out-usd313m-in-btc-eth-shorts",
+    "collectedAt": "2026-12-20T06:12:34.025Z",
+    "sourceRow": 7732,
+    "analysis": "Open interest tương lai BTC giảm 1,74% khi giá tăng: đà tăng chủ yếu do đóng bán khống, không phải tiền mới.\nThị trường mong manh trước PCE Mỹ 23/12 và đáo hạn phái sinh cuối năm. Nguồn: CoinDesk, cập nhật 00:08 20/12/2026 GMT+7.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "940643705341170bec61276cbc254082ac58ca146d5b953cb147f5bbe95d031f"
+  },
+  {
+    "id": "1fd3a220a06750594840c96a177d7796cbcd35a14292675a84b94e937195c192",
+    "title": "Trung Quốc hủy ra mắt và chiếu sớm Dune: Part Three sau phát ngôn về Dalai Lama",
+    "summary": "Buổi ra mắt, sự kiện chiếu 21-22/12 bị hủy theo Weibo chính thức của phim; Bảo tàng Điện ảnh Quốc gia hủy chiếu sớm 19-20/12. Nhà thiết kế phục trang nói trang phục nhân vật chính lấy cảm hứng từ Dalai Lama. Chưa rõ lịch phát hành 31/12 có bị rút.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.gmanetwork.com/news/topstories/world/1013178/china-cancels-premiere-early-screenings-of-dune-part-three-over-reported-dalai-lama-link/story/",
+    "collectedAt": "2026-12-20T06:12:34.025Z",
+    "sourceRow": 7733,
+    "analysis": "Hai phần Dune trước thu 268 triệu NDT (2021) và 359 triệu NDT (2024) tại Trung Quốc (Maoyan). Lý do hủy chưa được cơ quan Trung Quốc xác nhận chính thức.\nRủi ro doanh thu đáng kể ở thị trường điện ảnh lớn thứ hai thế giới. Nguồn: Reuters qua GMA, 07:46 20/12/2026 GMT+7.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "e00be183e6db8d4ca147ad65019641a4a12cd83bcab9ce5404a444427ace5385"
+  },
+  {
+    "id": "77d67822c59e0183ccb7568beafe477546d2893d93a879c76176410257449c9b",
+    "title": "Hà Nội yêu cầu kiểm điểm trách nhiệm tại 3 dự án giao thông",
+    "summary": "Sở Xây dựng Hà Nội yêu cầu Ban Duy tu kiểm điểm tập thể, cá nhân, khắc phục tồn tại tại nút giao Pháp Vân-bến xe Nước Ngầm-ngõ 15 Ngọc Hồi; nút giao QL2-đường dẫn cao tốc Nội Bài-Lào Cai; mở rộng đường Hùng Vương. Yêu cầu giảm trừ khối lượng không thực hiện khi nghiệm thu, quyết toán.",
+    "category": "Chính trị & Xã hội",
+    "section": "B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://danviet.vn/so-xay-dung-ha-noi-yeu-cau-kiem-diem-trach-nhiem-tai-3-du-an-giao-thong-d1484075.html",
+    "imageUrl": "https://i.ex-cdn.com/danviet.vn/files/content/2026/12/20/ban-sao-ngoc-hoi-0852.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-20T06:12:34.025Z",
+    "sourceRow": 7734,
+    "analysis": "Ba công trình cửa ngõ/trung tâm được kiểm tra quản lý, chất lượng thi công. Một nguồn.\nSiết kỷ luật đầu tư công, chống thất thoát; cần theo dõi tiến độ khắc phục. Nguồn: Dân Việt, 09:02 20/12/2026.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "835083e549d19bc8a2af85d91a2dabbdba23142feb9a0612b9fca4b680f8e072"
+  },
+  {
+    "id": "94a6b2b046edee1d487b950f6e7f9d2be832446203aed1a5fa77d1d12746d3fd",
+    "title": "Chính phủ sẽ tổng rà soát chính sách người có công hướng tới 27/7/2027",
+    "summary": "Chiều 19/12 Thủ tướng Lê Minh Hưng thăm Trung tâm Điều dưỡng thương binh Long Đất (TP.HCM) nhân 80 năm Toàn quốc kháng chiến. Chính phủ sẽ tổng rà soát chính sách thương binh, liệt sĩ, gia đình liệt sĩ, Mẹ Việt Nam anh hùng, người có công hướng tới 80 năm Ngày Thương binh-Liệt sĩ 27/7/2027.",
+    "category": "Chính trị & Xã hội",
+    "section": "B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://thanhnien.vn/tri-an-cham-lo-thiet-thuc-doi-voi-nguoi-co-cong-va-gia-dinh-185261219214238581.htm",
+    "imageUrl": "https://images2.thanhnien.vn/528068263637045248/2026/12/19/photo-1797694076664-17976940781681398610734.jpeg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-20T06:12:34.025Z",
+    "sourceRow": 7735,
+    "analysis": "Hoạt động tri ân đồng loạt dịp 19/12 tại nhiều địa phương.\nTín hiệu điều chỉnh chính sách ưu đãi 2027, cần chờ văn bản cụ thể. Nguồn: Thanh Niên, 07:40 20/12/2026.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "260adbd42bb74c12ba1e1fdd4c7ae9efe43901fb2283c9c68b25ac0aaa3f3597"
+  },
+  {
+    "id": "f972d6f1ad25b7005271b3e7d0d36d765669aa2477f77962c5eb0103fcc6bb97",
+    "title": "Lampedusa: người di cư thiệt mạng tăng lên 19, gồm 9 trẻ em",
+    "summary": "Lực lượng cứu hộ Ý vớt thêm thi thể sau vụ xuồng chở khoảng 50 người đâm đá chìm ngoài khơi Lampedusa, số chết tăng lên 19 (9 phụ nữ, 9 trẻ em, 1 thiếu niên), 32 người được cứu. IOM ước tính ít nhất 1.205 người chết/mất tích trên tuyến Địa Trung Hải trung tâm năm nay. Diễn biến mới so với số 15 chết kỳ trước.",
+    "category": "Chính trị & Xã hội",
+    "section": "B",
+    "sourceUrl": "https://www.channelnewsasia.com/world/italy-lampedusa-shipwreck-migrants-death-toll-19-6727236",
+    "collectedAt": "2026-12-20T06:12:34.025Z",
+    "sourceRow": 7736,
+    "analysis": "Tổng số người trên xuồng chưa chắc chắn (người sống sót nói 49, tổng chết+sống sót là 51 theo AP).\nÁp lực lên chính sách cứu hộ/biên giới Ý-EU. Nguồn: AFP qua CNA, 21:59 19/12/2026 GMT+7.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "3b9c5f82299adbdc4e70ba343c794203db1f5763ee82e95e1f16add1067c4a55"
+  },
+  {
+    "id": "265c12c5a4f0fa8e568b64bff71b77c408427bb9229d9dd3ce08b4f6158273ca",
+    "title": "Mỹ chuẩn bị bắt giữ người tị nạn Somalia sau quyết định của Ngoại trưởng Rubio",
+    "summary": "ICE được cho là chuẩn bị bắt hàng nghìn người tị nạn Somalia chưa có thẻ xanh sau khi Ngoại trưởng Rubio xác định nhóm này gây hậu quả đối ngoại bất lợi nghiêm trọng. Nhà Trắng: hơn 4.400 công dân Somalia có thể vào thủ tục trục xuất, trong hơn 150.000 người được nhận tị nạn từ 1991; ~8.600 người tái định cư từ 10/2022 không bị ảnh hưởng theo tổ chức hỗ trợ.",
+    "category": "Chính trị & Xã hội",
+    "section": "B",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.thetimes.com/us/american-politics/article/somali-refugees-deported-trump-administration-marco-rubio-x00ppzh08",
+    "collectedAt": "2026-12-20T06:12:34.025Z",
+    "sourceRow": 7737,
+    "analysis": "Lần đầu điều khoản đối ngoại Luật Nhập cư nhắm toàn bộ một quốc tịch tị nạn; cáo buộc khủng bố/gian lận là tuyên bố một phía của chính quyền Mỹ, Global Refuge phản bác.\nNhiều khả năng bị kiện; DHS chưa công bố lịch chính thức. Nguồn: The Times khoảng 08:15 20/12, đối chiếu Al Jazeera 19/12/2026 GMT+7.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "58fbe0f4ff50dad0f22b260e99122878697ad6ae3f207aaeecb506a248c3202e"
+  },
+  {
+    "id": "33150b8bcacb21548f2180407670753d931376843da54bad1966742e4658fa11",
+    "title": "Việt Nam cần kỹ sư AI làm chủ công nghệ lõi, không chỉ đông nhà phát triển",
+    "summary": "Việt Nam có hơn 61.000 nhà phát triển, 180 startup trong Nvidia Inception, trong khi Hàn Quốc hơn 700 startup dù dân số khoảng một nửa. Viettel AI dùng 80 tỷ token huấn luyện VAI-1.3; trợ lý ảo tòa án phục vụ 15.000 cán bộ, ~3 triệu lượt dùng, giảm hơn 30% khối lượng việc. Mục tiêu ~10.000 nhân lực AI trình độ cao vào 2030.",
+    "category": "Công nghệ & AI",
+    "section": "B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://vnexpress.net/viet-nam-can-ky-su-ai-co-the-lam-chu-cong-nghe-loi-5158020.html",
+    "collectedAt": "2026-12-20T06:12:34.025Z",
+    "sourceRow": 7738,
+    "analysis": "Phát biểu tại Diễn đàn AI Việt Nam toàn cầu 18/12; Mạng lưới chuyên gia AI Việt Nam toàn cầu vừa thành lập.\nĐiểm nghẽn là đội huấn luyện mô hình lớn, dữ liệu tiếng Việt, benchmark, GPU cho đại học. Nguồn: VnExpress, 09:00 20/12/2026.",
+    "tags": [
+      "Công nghệ & AI",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "5c512524dbe914ba2768ddb9bfbc0a1a673bf5a281867ffd7f4ce7c64360a9c2"
+  },
+  {
+    "id": "f14db776d489b4edd7ed696035c004ca2f08ccd7394f3e63b27593f182e61327",
+    "title": "Nvidia yêu cầu neocloud kiểm tra cả khách hàng của khách hàng thuê GPU",
+    "summary": "Tài liệu tuân thủ CNBC xem được yêu cầu nhà cung cấp cloud AI thẩm định liên tục công ty hạ nguồn, lưu hồ sơ, báo cáo vi phạm kiểm soát xuất khẩu. Fleet Intelligence của Nvidia bao phủ hơn 100.000 GPU, bắt buộc với neocloud ngoài Mỹ từ 30/11.",
+    "category": "Công nghệ & AI",
+    "section": "B",
+    "region": "Quốc tế",
+    "sourceUrl": "https://winbuzzer.com/2026/12/18/nvidia-asks-ai-cloud-providers-to-vet-their-customers-customers-xcxwbn/",
+    "collectedAt": "2026-12-20T06:12:34.025Z",
+    "sourceRow": 7739,
+    "analysis": "Quy định Mỹ hiệu lực 19/11 hạn chế Trung Quốc/Macau tiếp cận từ xa chip AI tiên tiến kể cả qua trung gian.\nKiểm soát xuất khẩu chuyển sang giám sát người dùng cuối suốt thời gian thuê compute; chi phí tuân thủ tăng. Nguồn: CNBC 18/12 qua WinBuzzer 19/12/2026.",
+    "tags": [
+      "Công nghệ & AI",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "1e1b2ae6f5578d3b18caf00b115468020f9ddf3274c8738ddfea9e86b34329e4"
+  },
+  {
+    "id": "e80a60af1067d76aacea87133219c96490acfe5988eca0695b365080a871c935",
+    "title": "Trưởng nhóm diễn giải mô hình DeepMind nghỉ việc, cảnh báo AI đi quá nhanh",
+    "summary": "Neel Nanda, dẫn dắt đội interpretability của Google DeepMind 3 năm, nghỉ việc 18/12, gia nhập METR. Ông ước tính khả năng đọc chuỗi suy luận mô hình còn là công cụ an toàn đáng tin cậy chỉ khoảng 6-12 tháng nữa (Guardian; 3-12 tháng trên X). Ông nói không phải whistleblower, không cáo buộc Google gây hại bí mật.",
+    "category": "Công nghệ & AI",
+    "section": "B",
+    "sourceUrl": "https://www.thestatesman.com/technology/google-deepmind-researcher-neel-nanda-resigns-warns-of-potential-ai-chernobyl-1503676237.html",
+    "collectedAt": "2026-12-20T06:12:34.025Z",
+    "sourceRow": 7740,
+    "analysis": "Tốc độ toàn ngành vượt khả năng hiểu/kiểm soát mô hình; Google từ chối bình luận.\nÁp lực điều tiết nhịp frontier AI, đầu tư đánh giá độc lập; rủi ro mô hình che giấu suy luận. Nguồn: The Statesman dẫn Guardian/X, 19/12/2026.",
+    "tags": [
+      "Công nghệ & AI",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "7961efb377738453bf7f0be67fe2197321c2b4cb35b3dc30dac5f9fcb9dc775a"
+  },
+  {
+    "id": "46ff935820b9dfa1ee7715ec837f86257aa5bed370c32c5ae85e2c9c2ef0274f",
+    "title": "Exalate Cloud bị xâm nhập, đồng bộ Jira/Salesforce/ServiceNow/Zendesk bị tạm dừng",
+    "summary": "Bên trái phép truy cập một phần môi trường Exalate Cloud 16/12, phát hiện 17/12. Atlassian, Salesforce, Zendesk tạm vô hiệu hóa ứng dụng, thu hồi token; bảo trì 19-20/12 dừng mọi node Cloud. Chưa có thời gian khôi phục; RCA sơ bộ dự kiến 21/12, RCA sâu 30/12.",
+    "category": "Công nghệ & AI",
+    "section": "B",
+    "sourceUrl": "https://status.exalate.com/incidents/l5vdzxzzg0pr",
+    "collectedAt": "2026-12-20T06:12:34.025Z",
+    "sourceRow": 7741,
+    "analysis": "Exalate là lớp đồng bộ quản lý công việc/CRM; token tích hợp lộ có thể cho phép đọc/sửa dữ liệu trong phạm vi quyền.\nRủi ro chuỗi cung ứng SaaS; doanh nghiệp cần rà soát audit log từ 16/12. Nguồn: Exalate Status, cập nhật 18:15 19/12/2026 GMT+7.",
+    "tags": [
+      "Công nghệ & AI",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "da17eca9085b224a9003963c942fc3eea8b85e4872d48ec8270f789c54736ab4"
+  },
+  {
+    "id": "7a1015d57dd3446df5968f238826a7100cd4d11704b4b9b796e05d2f3aa447f3",
+    "title": "NoModem: LTE trên ESP32-S3 giá 5 USD, không chip modem, không SIM vật lý",
+    "summary": "GitHub Trending: 5.373 stars, +797 stars/ngày, 584 forks (+113) lúc 10:16 20/12/2026 GMT+7. Hacker News: 716 points (snapshot 01:14 UTC 20/12), 178 comments (snapshot 18/12). Shares/Reposts: N/A. Ít nhất 2 nền tảng độc lập (GitHub+HN). Repo biến radio Wi-Fi ESP32-S3 thành SDR chạy stack LTE với SoftSIM, thử nghiệm chỉ trên cell lab.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "B",
+    "sourceUrl": "https://github.com/jonathanmuller/NoModem",
+    "collectedAt": "2026-12-20T06:12:34.025Z",
+    "sourceRow": 7742,
+    "analysis": "Điểm HOT: Chưa đủ dữ liệu (thiếu shares, chuỗi tăng trưởng chuẩn hóa). Vì sao HOT: ý tưởng phần cứng 5 USD làm LTE, repo ~3 ngày hơn 5.000 stars.\nQuan điểm: ấn tượng kỹ thuật vs cảnh báo chỉ dùng lab được phép, không thay module chứng nhận, giới hạn MTU 80 byte, chưa IPv6/SMS/roaming. Tác động: nghiên cứu IoT chi phí thấp, rủi ro pháp lý nếu phát sóng ngoài lab.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "de753890e4f3c7784bcb74e000e130b1bfd2f4ec2ed2eaf9c406fa074a329cd5"
+  },
+  {
+    "id": "aa13126b2a4504038ba96ccf8f8c92b5148843001c45bfee65059938a60b731f",
+    "title": "Barcelona thắng Real Sociedad 3-0 dù đá thiếu người, dẫn Real Madrid 11 điểm",
+    "summary": "Google Trends VN: barcelona đấu với real sociedad 20 N+ lượt tìm kiếm, tăng 1.000%, +4 mục liên quan, quan sát 10:16 20/12/2026 GMT+7. Like/Comments/Shares: N/A. Barca thắng 3-0 (Raphinha phút 1, 5; Cancelo 51) dù Gerard Martin thẻ đỏ phút 38; dẫn đầu La Liga 51 điểm, hơn Real Madrid 11 điểm, chuỗi 12 trận thắng.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "B",
+    "sourceUrl": "https://vnexpress.net/barca-bo-xa-real-11-diem-du-da-thieu-nguoi-5158060.html",
+    "collectedAt": "2026-12-20T06:12:34.025Z",
+    "sourceRow": 7743,
+    "analysis": "Điểm HOT: Chưa đủ dữ liệu. Vì sao HOT: cú đúp 5 phút đầu, thắng đậm thiếu người hơn 50 phút trước kỳ nghỉ lễ. Reuters, VnExpress, Dân Trí cùng đưa tin.\nCủng cố ứng viên vô địch La Liga, áp lực lên Real Madrid tối 20/12; thủ môn Joan Garcia gãy mũi. Bài bối cảnh: https://vnexpress.net/barca-bo-xa-real-11-diem-du-da-thieu-nguoi-5158060.html",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "9eeb0e0c54a26ab5431919124ba3cdd3a04515bfebdb2106d2e9bb301641af5d"
+  },
+  {
+    "id": "3005929660b330214881a7d1ab9710eacf3bd4ab3cbcc24490f0d25df9b9bc22",
+    "title": "Xteink X4 Classic 59 USD: máy đọc sách E Ink bỏ túi, kho ứng dụng mở",
+    "summary": "Màn hình E Ink 4,3 inch, 6 nút vật lý, pin 920mAh (reviewer sạc 1 lần trong 3 tuần), hỗ trợ nhiều định dạng, firmware/app bên thứ ba, kho ứng dụng/widget mở. Giá TechCrunch nêu 59 USD. Hạn chế: không cảm ứng, không đèn nền, bỏ USB-C thay đầu nối Pogo từ tính; kho app mở làm giảm tính không xao nhãng. Lưu ý: thiết bị đọc sách, không phải công cụ AI; kỳ này không có công cụ AI mới đủ tiêu chí chưa đưa.",
+    "category": "Công nghệ & AI",
+    "section": "D",
+    "sourceUrl": "https://factioz.com/news/xteink-x4-classic-review-a-portable-59-e-reader-that-trades-usb-c-and-touch-for-buttons-and-an-app-store",
+    "collectedAt": "2026-12-20T06:12:34.025Z",
+    "sourceRow": 7744,
+    "analysis": "Review TechCrunch 01:00 20/12/2026 GMT+7 qua bản tổng hợp; cần kiểm tra giá storefront trước khi mua.\nĐọc di chuyển, tránh hệ sinh thái sách đóng. Nguồn tổng hợp dẫn TechCrunch.",
+    "tags": [
+      "Công nghệ & AI",
+      "D"
+    ],
+    "language": "vi",
+    "contentHash": "849509d759b76c212ad7774055fdf96c76b654ad29d49a3f0ad8a9eacfab3fb6"
+  },
+  {
+    "id": "08bc51d103df76e0f1d62f459171b0abd298bd87851661d3ce320a08d9ba0697",
+    "title": "Hồ Tuấn An thắng trận MMA đầu tiên trên quê nhà",
+    "summary": "Google Trends VN: từ khóa hồ tuấn an 20 N+ (20.000+) lượt tìm kiếm, tăng 700%, +26 mục liên quan, quan sát 10:16 20/12/2026 GMT+7. Like/Comments/Shares: N/A. Tối 19/12 tại Cung thể thao Quần Ngựa, Hồ Tuấn An thắng điểm đồng thuận trước Tô Hợp Đề Giang (Trung Quốc), trận chính hạng 56kg LION Championship 38.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "B",
+    "region": "Quốc tế",
+    "sourceUrl": "https://tuoitre.vn/hai-lan-lo-hen-voi-ufc-ho-tuan-an-ve-nuoc-danh-bai-vo-si-trung-quoc-10026122007415474.htm",
+    "collectedAt": "2026-12-20T06:12:34.025Z",
+    "sourceRow": 7745,
+    "analysis": "Điểm HOT: Chưa đủ dữ liệu. Vì sao HOT: võ sĩ gốc Việt trở về, thắng đối thủ Trung Quốc, hai lần lỡ hẹn UFC. Đưa tin đồng thời Tuổi Trẻ, Thanh Niên, Cục TDTT.\nTăng chú ý MMA Việt Nam, mùa LION 2027; chưa xác nhận dự Road to UFC 2027. Nguồn: Tuổi Trẻ 09:02 20/12/2026; Trends VN.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "f096a7365c9e890e5547c93dc2302febbbfb10b07f10bc4b5ea255be0c391b62"
   }
 ]
