@@ -142305,5 +142305,735 @@
     ],
     "language": "vi",
     "contentHash": "06b6e70bf238e8032e939519c64eff6d11cbc359546c71188e12a8b635adcc9c"
+  },
+  {
+    "id": "ad46763a1de9decfd7c88b50ca2f0cfcf8059a1a4fa81927809afd081b8e97cc",
+    "title": "Ukraine phóng hơn 200 UAV, tên lửa vào cầu Crimea, giao thông đình chỉ",
+    "summary": "Giới chức Crimea do Nga bổ nhiệm nói Ukraine dùng hơn 200 UAV/tên lửa; truyền thông Nga nói >350 UAV và vài tên lửa Neptune bị bắn hạ (chưa kiểm chứng độc lập). Cầu chưa hư hại nghiêm trọng theo kênh quân sự Nga, đường sắt đình chỉ kiểm tra.",
+    "category": "Top 5",
+    "section": "A",
+    "sourceUrl": "https://vnexpress.net/ukraine-phong-hon-200-uav-ten-lua-nham-vao-cau-crimea-5158183.html",
+    "imageUrl": "https://i2-vnexpress.vnecdn.net/2026/12/20/SETTOP-1797765490-7814-1797766237.png?w=1200&h=675&q=100&dpr=1&fit=crop&s=bKO3cgNBffh_fgh6TLSbNw",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7788,
+    "analysis": "Lần tập kích lớn thứ hai trong 3 ngày, trước ngừng bắn lễ dự kiến.\nRủi ro leo thang Biển Đen, gián đoạn hậu cần Crimea; cơ hội đàm phán nếu ngừng bắn giữ được.",
+    "tags": [
+      "Top 5",
+      "A"
+    ],
+    "language": "vi",
+    "contentHash": "9570f697d24107dc5daf94f5afc1877a18374825112320124163e7534fb73ec1"
+  },
+  {
+    "id": "b965a4e3b86423f4e1744bad1b3b2c4fb800b41fe15fd27192d4c6d729e440dc",
+    "title": "Nổ súng giữa tuần hành 200.000 người ủng hộ Hezbollah ở Beirut, 1 chết 2 bị thương",
+    "summary": "Khoảng 200.000 người tuần hành 20/12 phản đối giải giáp Hezbollah; Reuters dẫn quan chức an ninh Lebanon: súng nổ gần nhóm rời đoàn, 1 chết 2 bị thương. Tổng thư ký Naim Qassem nói biểu tình còn tiếp diễn.",
+    "category": "Top 5",
+    "section": "A",
+    "sourceUrl": "https://tuoitre.vn/no-sung-giua-cuoc-tuan-hanh-cua-200000-nguoi-ung-ho-hezbollah-100261220214713728.htm",
+    "imageUrl": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/20/afp20261220e3392ctv1highreslebanonpoliticsprotesthezbollah-1797777653553807161463-301-0-1641-2560-crop-17977779420841635100949.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7789,
+    "analysis": "Lớn nhất kể từ khi biểu tình bùng phát gần 3 tuần, quanh thỏa thuận Beirut-Israel.\nRủi ro bất ổn Lebanon, va chạm vũ trang; áp lực lên chính phủ về giải giáp.",
+    "tags": [
+      "Top 5",
+      "A"
+    ],
+    "language": "vi",
+    "contentHash": "217cc5e27c44d130a86e0c1b0c846e0786cceb9e9bac6d7d6996519d323a2d5e"
+  },
+  {
+    "id": "607db94d14bb8e6406f55caf2e407e58681c49e0ae907e87890600aca629359c",
+    "title": "Ngân hàng cho vay siết điều kiện với OpenAI giữa lo ngại tín dụng",
+    "summary": "FT (Reuters dẫn, chưa kiểm chứng độc lập) nói lenders áp điều kiện chặt hơn, gồm hợp đồng vay ngắn hơn. The Information: OpenAI có thể đốt 45 tỷ USD tiền mặt 2026 (từ dự báo 25 tỷ) và 40 tỷ USD 2027.",
+    "category": "Top 5",
+    "section": "A",
+    "sourceUrl": "https://www.reuters.com/business/finance/openai-faces-harsher-demands-lenders-ft-reports-2026-12-20/",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7790,
+    "analysis": "Chi tiêu nhân tài, compute, hạ tầng tăng nhanh khi mở rộng.\nChi phí vốn AI frontier tăng; rủi ro định giá/đòn bẩy, cơ hội cho nhà cung cấp vốn chọn lọc.",
+    "tags": [
+      "Top 5",
+      "A"
+    ],
+    "language": "vi",
+    "contentHash": "e883d8625bb8436d52a514acaef4a03d2d75814b1e75ea86b35d7d29e465b0e6"
+  },
+  {
+    "id": "bb0ce14be49712970cf09dc196876ef4b5aafd15e0ccedbdce463cd257f869e4",
+    "title": "Alphabet nộp 362 triệu USD thuế EU ngoài Ireland dù doanh thu châu Âu ~100 tỷ USD",
+    "summary": "Báo cáo thuế theo quốc gia đầu tiên tại EU: Alphabet nộp 362 triệu USD ngoài Ireland năm 2025, doanh thu châu Âu ~100 tỷ; >90% lợi nhuận ghi tại Mỹ, thuế Mỹ 17 tỷ USD. Google Ireland doanh thu 95 tỷ euro, lợi nhuận 1,2 tỷ.",
+    "category": "Top 5",
+    "section": "A",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.reuters.com/business/media-telecom/alphabet-pays-362-million-eu-tax-outside-ireland-despite-100-billion-european-2026-12-20/",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7791,
+    "analysis": "Minh bạch thuế xuyên quốc gia của big tech dưới quy định EU.\nÁp lực chính sách thuế số EU; rủi ro tranh cãi phân bổ lợi nhuận quảng cáo.",
+    "tags": [
+      "Top 5",
+      "A"
+    ],
+    "language": "vi",
+    "contentHash": "63d37be8556dd48839bbb0a46a72ff07c9594b8b7e3db3c1b92a774df9c31c2b"
+  },
+  {
+    "id": "23fd2ae4a6cbd5aa7810fd926c3424ecde21258461ec8ca225c1cac721695cfb",
+    "title": "Chứng khoán Vùng Vịnh đóng cửa tăng, Saudi +1,3% bất chấp Houthi đánh Jeddah",
+    "summary": "TASI +1,3% lên 9.968, Al Rajhi +1,5%, SNB +1,2%, Aramco +0,4%; Qatar +0,4%, Ai Cập +0,6%. Nhà đầu tư nhìn qua vụ drone Houthi đánh Khazeen Gas Jeddah theo liên quân Saudi.",
+    "category": "Top 5",
+    "section": "A",
+    "sourceUrl": "https://www.reuters.com/world/middle-east/most-gulf-stocks-close-higher-saudi-shares-extend-rebound-2026-12-20/",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7792,
+    "analysis": "Bắt nhịp rally toàn cầu thứ Sáu; rủi ro Fed tăng lãi tháng 1 còn đó.\nTâm lý năng lượng/tài chính Vùng Vịnh bền hơn kỳ vọng; rủi ro lãi suất và tấn công hạ tầng.",
+    "tags": [
+      "Top 5",
+      "A"
+    ],
+    "language": "vi",
+    "contentHash": "664c19e142dfebdabaf8e6b012567c59f26a7cbcb97ec6b7de2dc0a65888c084"
+  },
+  {
+    "id": "e23d2147d65eadcaf0b433d57c42bb1ac4d1dd7d7729aefac0b8b29311b19003",
+    "title": "Khởi công cụm công nghiệp Trực Tuấn 67ha, vốn 1.288 tỷ đồng tại Ninh Bình",
+    "summary": "Dự án HTQ làm chủ đầu tư, định hướng xanh/công nghệ cao; lô đất đầu tiên bàn giao quý III/2027, hoàn thành quý II/2028. Cách nút giao cao tốc Ninh Bình-Hải Phòng ~1km.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B",
+    "sourceUrl": "https://stockbiz.vn/en/news/ninh-binh-breaks-ground-on-truc-tuan-industrial-cluster-with-total-investment-of-vnd-1288-billion/43219272",
+    "imageUrl": "https://static.fireant.vn/Upload/20261220/images/1ae30e2a9d98472aa2d13ae8f20a434e20261220165300.jpg?width=1200",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7793,
+    "analysis": "Mở rộng quỹ đất công nghiệp ven biển phía Bắc.\nCơ hội việc làm, nhà đầu tư thứ cấp; rủi ro tiến độ giải phóng/thu hút.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "b71ff3d82736a62a2259a9090db5eba399fd88fb7a4c05ec06a5cbd2a7134db7"
+  },
+  {
+    "id": "33fbd0b1cdb7374954c8def1ad085635248d6a2aa917dd2bc50f71a0bf390ce8",
+    "title": "EVNNPT thi công trạm cắt 500kV Hòa Bình 2, hoàn thành quý II/2028",
+    "summary": "Triển khai 20/12 tại Phú Thọ; 6 modul 3/2, 14 ngăn máy cắt và 2 ngăn phân đoạn; đồng bộ tiếp nhận điện nhập khẩu Lào và giải tỏa nguồn Tây Bắc.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B",
+    "sourceUrl": "https://www.npt.com.vn/d6/vi-VN/news/EVNNPT-trien-khai-thi-cong-Du-an-Tram-cat-500kV-Hoa-Binh-2-va-duong-day-500kV-dau-noi-6-191-12932",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7794,
+    "analysis": "Nhu cầu truyền tải 500kV tăng cùng nguồn mới/nhập khẩu.\nGiảm nghẽn lưới, an ninh điện; rủi ro tiến độ vốn vay/thi công.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "d79060298b494877c1f43ce99aa381ae019bbd7fea3ae6cd0833077393579a6c"
+  },
+  {
+    "id": "2b1446eee7241a6e346560e0101ada9ac8bd882f0951f5705957751b2feb40c3",
+    "title": "Đà Nẵng đề xuất 2.885 tỷ đồng mở rộng đường ven biển 28,3km lên 6 làn",
+    "summary": "Trục Hoàng Sa-Võ Nguyên Giáp-Trường Sa-Lạc Long Quân, 2 hầm chui Hồ Xuân Hương/Hai Bà Trưng; xây dựng ~1.960 tỷ, GPMB >395 tỷ; thi công dự kiến quý III/2027-2029, khai thác quý I/2030.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://cafef.vn/da-nang-tinh-chi-gan-2900-ty-len-doi-tuyen-duong-ven-bien-dai-gan-30-km-188261220131452046.chn",
+    "imageUrl": "https://cafefcdn.com/thumb_w/1200/203337114487263232/2026/12/20/avatar1797747263600-17977472639071912345621.webp",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7795,
+    "analysis": "Trục Đà Nẵng-Hội An quá tải du lịch/đô thị.\nGiảm ùn tắc, tăng giá trị ven biển; rủi ro GPMB và thi công kéo dài.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "a0bd4053d9e41bc15442f35f422def21c44e804904d0e639446628ad8d0883cb"
+  },
+  {
+    "id": "6fcf2735742fa51ce9c2700d7b067095731e0c5629244d8703d7b2c0bdce5442",
+    "title": "Ấn Độ cân nhắc thuế ~20% một số loại gạo, gạo Việt chờ cơ hội giá",
+    "summary": "VN xuất khẩu 11 tháng ước 7,6 triệu tấn, gần 3,7 tỷ USD; USDA hạ dự báo 2027 từ 8,1 xuống 7,7 triệu tấn. Gạo 5% tấm VN 459-463 USD/tấn ngày 19/12, Ấn Độ 408-412, Thái 546.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B",
+    "sourceUrl": "https://tienphong.vn/an-do-du-tinh-han-che-xuat-khau-gao-viet-co-co-hoi-post1904657.tpo",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7796,
+    "analysis": "Ấn Độ muốn tăng cung nội địa, hạ giá; hiệp hội ethanol đòi cấm/thuế 30% gạo tấm.\nCơ hội đơn hàng/giá cho gạo Việt nếu Ấn Độ siết; rủi ro thị trường lớn đổi cách mua.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "bbf4cd32c74a7cb6f53b70dde14e74761a5425ba9f012375c26bf62035095438"
+  },
+  {
+    "id": "6fc47ce0234d5b4d814a74b6debe08b7f97cdf925d90b1757baccacb87020b22",
+    "title": "Học bạ số chỉ nhận dữ liệu phiên bản 1.2 từ 20/12/2026",
+    "summary": "Chuẩn hóa dữ liệu học bạ số v1.2 hiệu lực 20/12; học bạ cuối cấp hoàn thành trước 31/01/2027 phục vụ tuyển sinh 2027; không thu phí người học.",
+    "category": "Chính trị & Xã hội",
+    "section": "B",
+    "sourceUrl": "https://thbaoha.net/tin-nganh-giao-duc/trien-khai-hoan-thien-du-lieu-hoc-ba-so-theo-cap-hoc",
+    "imageUrl": "https://thbaoha.net/media/cmxs5xh1q001ue7kqbcj27ncv",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7797,
+    "analysis": "Số hóa hồ sơ học sinh toàn cấp, xây CSDL giáo dục quốc gia.\nGiảm thủ tục tuyển sinh; rủi ro chất lượng dữ liệu cũ, đồng bộ địa phương.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "3503a3bc5de84d2d6264d554df44f300840d8f594b07cf00e18da6274beeddc3"
+  },
+  {
+    "id": "68adcd769200f08707708391f8553f5b1d7cb00e68ce441f5fd28082ce7306f3",
+    "title": "Hàng nghìn khán giả concert Sao nhập ngũ tưởng nhớ Hậu Hoàng tối 20/12",
+    "summary": "Concert tại TP.HCM dành phút tưởng niệm YouTuber Hậu Hoàng, qua đời tuổi 31 sau gần một tháng công khai điều trị ung thư máu; tang lễ Hà Nội 19/12.",
+    "category": "Chính trị & Xã hội",
+    "section": "B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://vnexpress.net/khan-gia-concert-sao-nhap-ngu-tuong-nho-hau-hoang-5158195.html",
+    "imageUrl": "https://vcdn1-giaitri.vnecdn.net/2026/12/20/khangiatuongnhohauhoang-179777-6248-3899-1797775199.jpg?w=1200&h=675&q=100&dpr=1&fit=crop&s=rwNldCGPyUEYI803PN3uQg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7798,
+    "analysis": "Cộng đồng sáng tạo nội dung và khán giả trẻ tiếc thương.\nLan tỏa thông điệp sức khỏe/tri ân; không có số tương tác công khai trong bài.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "6fd8b95e69e3cdc13043eb3fcbd3b61f9bbccc743d518570015cad134309b45c"
+  },
+  {
+    "id": "6b40a5ecd2924a05c40b2c8b791e94ff22eafcd340f2a8cdf99196eb968c4c50",
+    "title": "Lê Hà Anh Tuấn vô địch FC Pro All Star 2026, thắng Hàn Quốc 3-1, nhận 40.000 USD",
+    "summary": "Chung kết BO5 tại TP.HCM 20/12, thắng Kwak Jun-hyuk 3-1; giải cá nhân quốc tế đầu tiên của FC Online, 17-20/12.",
+    "category": "Chính trị & Xã hội",
+    "section": "B",
+    "region": "Quốc tế",
+    "sourceUrl": "https://tuoitre.vn/thang-dai-dien-han-quoc-than-dong-bong-da-dien-tu-viet-nam-len-ngoi-vo-dich-100261220185449344.htm",
+    "imageUrl": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/20/le-ha-anh-tuan-17977671867461120520604-32-241-894-1887-crop-17977675284101220289260.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7799,
+    "analysis": "Esports Việt Nam đăng cai và vô địch sân nhà.\nCơ hội tài trợ/nghề nghiệp esports; rủi ro phụ thuộc tựa game/nhà phát hành.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "ada5bc2062a2cb8a001870d7672d2830bc15ce5f264890567e103cbd4089a1aa"
+  },
+  {
+    "id": "67f4ec2cd7e21f57ba49fe399a43cec4046b548e622afe520ae67d8905f4a68d",
+    "title": "Hạn CISA KEV 20/12 cho Barracuda ESG, PingAM, Drupal; Linux TCP CVSS 9,8",
+    "summary": "KEV đến hạn hôm nay: CVE-2026-151754, CVE-2026-133146, CVE-2026-154269. Linux CVE-2026-98432 CVSS 9,8, tắt MPTCP không bảo vệ theo Project Zero; LiteLLM/Tenable CVSS 9,9.",
+    "category": "Công nghệ & AI",
+    "section": "B",
+    "sourceUrl": "https://www.securityinsights.net/en/insights/kev-deadline-linux-tcp-litellm-tenable-github-powershell-malw-2026-12-20/",
+    "imageUrl": "https://www.securityinsights.net/media/og/kev-deadline-linux-tcp-litellm-tenable-github-powershell-malw-2026-12-20-en.png?v=e604144d70",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7800,
+    "analysis": "Áp lực vá trước lễ, lỗ hổng đang bị khai thác.\nƯu tiên vá/hunt persistence; rủi ro backdoor còn sót sau patch.",
+    "tags": [
+      "Công nghệ & AI",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "6870ac54b5946762c48cbf3fa2076551f6f2d3f9851578f852ca59fa1ef1fade"
+  },
+  {
+    "id": "39f35f3b6a518b35fc9f967945f1b300a7b18ef41105207ab1f725b0e8d3e390",
+    "title": "Bản tin an ninh mạng 20/12: thêm CVE nghiêm trọng TOTOLINK, ZITADEL, Agenta, llama.cpp",
+    "summary": "CVE-2026-155295 TOTOLINK thiếu xác thực; CVE-2026-155597 ZITADEL mạo danh IAM_OWNER; CVE-2026-155908 Agenta khóa mặc định; CVE-2026-155920 llama.cpp tràn bộ nhớ.",
+    "category": "Công nghệ & AI",
+    "section": "B",
+    "sourceUrl": "https://csint.ro/en/2026/12/20/cybersecurity-bulletin-december-20-2026/",
+    "imageUrl": "https://csint.ro/wp-content/uploads/2026/12/buletin-de-securitate-cibernetica-20-decembrie-2026-1797741080523.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7801,
+    "analysis": "Bề mặt tấn công IoT/IAM/AI stack mở rộng.\nRà soát thiết bị/agent tự host; rủi ro chiếm quyền quản trị.",
+    "tags": [
+      "Công nghệ & AI",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "9ad649cae88a29eefd0f41422bf1aeab406d5d9fac547a6caf17fab41f05ebf5"
+  },
+  {
+    "id": "f85e57546761681ff3c33dea79a4b7e90b6b84f0df64515a6b3e3e89fe81ef4d",
+    "title": "Google GNM Prediction: dựng đầu 3D tham số từ ảnh/video đơn, Apache 2.0",
+    "summary": "GNM Head kiểm soát identity/expression/pose, gồm mắt/răng/lưỡi; GNM Prediction (17/12) suy luận từ RGB/video; backend NumPy/JAX/PyTorch/TensorFlow, Python 3.12+.",
+    "category": "Công nghệ & AI",
+    "section": "B",
+    "sourceUrl": "https://github.com/google/GNM",
+    "imageUrl": "https://opengraph.githubassets.com/8e04601dd5f3728279cc41f7be6c78205e774b267b8658370de969d542a6fc32/google/GNM",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7802,
+    "analysis": "Avatar/AR-VR cần mô hình người mở, chạy cục bộ.\nCơ hội avatar thương mại không phí license; hạn chế dữ liệu nhân khẩu, chưa có rig hoàn chỉnh.",
+    "tags": [
+      "Công nghệ & AI",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "e4f146356283bc0e814042d69b9f2531ae64b1baa811df6ba96184ed35457cb8"
+  },
+  {
+    "id": "aa501bf7043ccdfb953bee94fb2269c4eae37fd455d8a0231c7d7f8c46c9418e",
+    "title": "Iran cấm bán/phân phối GTA VI vì bạo lực, khỏa thân, ma túy",
+    "summary": "Cơ quan quản lý game Iran tuyên bố cấm website/bán lẻ; nhiều người đã mua ~100 USD từ phát hành tháng 11, bản số trên console vẫn truy cập được. Iraq đã cấm 9/12.",
+    "category": "Công nghệ & AI",
+    "section": "B",
+    "sourceUrl": "https://www.channelnewsasia.com/world/iran-bans-gta-vi-over-violence-nudity-gaming-regulator-6727771",
+    "imageUrl": "https://dam.mediacorp.sg/image/upload/s--I5jQCpZH--/c_crop,h_449,w_799,x_1,y_33/c_fill,g_auto,h_676,w_1200/fl_relative,g_south_east,l_mediacorp:cna:watermark:2024-04:reuters_1,w_0.1/f_auto,q_auto/v1/o",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7803,
+    "analysis": "Siết nội dung game người lớn ở Trung Đông.\nRủi ro thực thi khó, chợ xám; tác động doanh thu bán lẻ địa phương.",
+    "tags": [
+      "Công nghệ & AI",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "7f2034a145308622aff9aba2fcbae3b6b7f9ea392312eccfe5b23a90de898d58"
+  },
+  {
+    "id": "53fbcf700c13e65c10a28ac142588a0f48194a79c5f124244cf938441a441fc5",
+    "title": "Code trông thế nào khi bạn mù - thảo luận tiếp cận lập trình trên HN",
+    "summary": "Hacker News digest 08:00 20/12: 331 points, 40 comments. Like/Reactions: 331 points (HN); Comments: 40; Shares/Reposts: N/A; 1 bài chính; quan sát qua digest 20/12.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "B",
+    "sourceUrl": "https://quin.fyi/posts/what-code-looks-like.html",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7804,
+    "analysis": "Trải nghiệm screen reader, điều hướng code không thị giác.\nĐẩy chuẩn accessibility cho IDE/agent; Điểm HOT: Chưa đủ dữ liệu (thiếu shares/tăng trưởng).",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "4f51144df0f56a7b84570680e1a3e8df0247c7275b8a1176645f83e785ed4c16"
+  },
+  {
+    "id": "f45de19783e601b8102c78e7ad83d191d59c431a0c557b5737737729a4e748f6",
+    "title": "City Wikis có thể làm internet vui lại - hoài niệm web địa phương",
+    "summary": "Bài Weird Gloop lọt danh sách HN ngày 20/12; Like/Comments/Shares: N/A trong nguồn tổng hợp đã đọc; 1 bài chính + thảo luận HN.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "B",
+    "sourceUrl": "https://weirdgloop.org/blog/i-think-city-wikis-could-make-the-internet-kinda-fun-again",
+    "imageUrl": "https://weirdgloop.org/images/Weird%20Gloop%20square%20logo.png",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7805,
+    "analysis": "Phản ứng với nền tảng tập trung, wiki cộng đồng nhỏ.\nCơ hội cộng đồng ngách/địa phương; Điểm HOT: Chưa đủ dữ liệu.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "bea9a93bec9bc651d6de97ada6c4200f6977169eb2c6ae0576773ec3fc401cd7"
+  },
+  {
+    "id": "0b457a0bf02a2106eaa09c2f04ce983f62e7c25feef83f342c9bae506d99175c",
+    "title": "Thời tiết rét đậm: 200N+ lượt tìm kiếm tại Việt Nam, +300%",
+    "summary": "Google Trends VN ghi nhận 'thời tiết rét đậm' 200N+, +300%, bắt đầu ~5 giờ trước thời điểm quan sát tối 20/12; Mẫu Sơn 0°C, Hà Nội 12,8-13,6°C, rét kéo dài đến 22/12. Like/Comment/Share: N/A (tìm kiếm).",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://vnexpress.net/mien-bac-ret-nhat-0-do-c-5158074.html",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7806,
+    "analysis": "Không khí lạnh mạnh nhất đợt, mưa Trung Bộ.\nNhu cầu thông tin sức khỏe/nông nghiệp/giao thông; Điểm HOT: Chưa đủ dữ liệu (không có tương tác MXH).",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "b4fd92c1aa98fccecc6e88a286fd6489da0b2aa40c7288cb1ef7e4f82271f02e"
+  },
+  {
+    "id": "d09225fceaeb04aae8fffce4f846e9339f6d06cc6e6527c65a70d097949f5990",
+    "title": "PictureEnhancer: AI làm nét, khử mờ, tô màu, upscale ảnh tới 4K trên trình duyệt",
+    "summary": "Ra mắt 20/12 theo trang giới thiệu; 3 lượt xem trước watermark miễn phí/ngày không tài khoản, 6 khi đăng nhập; gói trả phí từ 8 USD/tháng, credit pack 6,99 USD (số trang giới thiệu).",
+    "category": "Công nghệ & AI",
+    "section": "D",
+    "sourceUrl": "https://nowfound.app/launch/pictureenhancer",
+    "imageUrl": "https://nowfound.app/launch/pictureenhancer/opengraph-image?ac68676c2aedccfd",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7807,
+    "analysis": "Nhu cầu phục hồi ảnh cũ không cài phần mềm.\nDễ thử cho ảnh gia đình/sản phẩm; hạn chế watermark, chất lượng/riêng tư cần tự kiểm chứng.",
+    "tags": [
+      "Công nghệ & AI",
+      "D"
+    ],
+    "language": "vi",
+    "contentHash": "620b68b40e7343bd1daa755ce79c88eb5e92ef35edd0b4f6b10e3a4fdfb9dfef"
+  },
+  {
+    "id": "a85333889ab3245be1dac1b2a2bf278e27ba400f51c55f9b63f5586978ef66ee",
+    "title": "Hai tàu dầu bị drone đánh trúng tại cảng Basra, Iraq",
+    "summary": "Reuters dẫn nguồn an ninh/cảng: drone chưa rõ nguồn gốc đánh tàu SHT2 cờ Marshall Islands tại khu chuyển tải ship-to-ship ở Basra, làm ống khói rơi xuống biển; mảnh vỡ rơi lên tàu OPHELIA1 cờ Panama neo gần đó. Không có thương vong theo văn phòng tổng tư lệnh Iraq; UKMTO ghi vật thể lạ đánh tàu cách Al Faw 22,5 hải lý về phía nam.",
+    "category": "Top 5",
+    "section": "A",
+    "sourceUrl": "https://www.reuters.com/world/middle-east/two-oil-tankers-struck-by-drone-iraqs-basra-ports-say-sources-2026-12-20/",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7808,
+    "analysis": "Diễn biến mới tối 20/12, sau vụ Houthi đánh Jeddah và khi dòng dầu qua Hormuz vẫn căng.\nRủi ro phí bảo hiểm, chậm bốc xếp dầu Iraq và leo thang tấn công hạ tầng năng lượng; chưa có bên nhận trách nhiệm.",
+    "tags": [
+      "Top 5",
+      "A"
+    ],
+    "language": "vi",
+    "contentHash": "2d8f9b520d8991f5d2ef97d020be04628c2ddbb3d1fee13f6a59534446973c07"
+  },
+  {
+    "id": "66e20cd551702e224b6d5bcf6b020e61acdc7719ec8d845acd5ce0967700fbd4",
+    "title": "Nam Sudan có thể đối mặt nạn đói ngay trong tháng 12",
+    "summary": "Reuters dẫn 4 nguồn quen thuộc đánh giá FRC/IPC: nạn đói có thể xảy ra tại Nyirol, Uror và Akobo West (Jonglei) từ tháng 12 đến cuối 3/2027, sớm hơn mùa giáp hạt 4-7. IPC 10/12 dự báo 8,7 triệu người đói mức khủng hoảng trở lên 4-7/2027, gồm 111.000 người thảm họa.",
+    "category": "Top 5",
+    "section": "A",
+    "sourceUrl": "https://www.reuters.com/business/environment/parts-south-sudan-could-face-famine-early-this-month-sources-say-2026-12-20/",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7809,
+    "analysis": "Chính phủ Nam Sudan được cho là đã tán thành kết quả chuyên gia; FEWSNET cảnh báo giao tranh leo thang cắt tiếp cận viện trợ.\nKhủng hoảng nhân đạo, di dời và áp lực viện trợ quốc tế; kết quả chính thức dự kiến công bố thứ Hai.",
+    "tags": [
+      "Top 5",
+      "A"
+    ],
+    "language": "vi",
+    "contentHash": "26bf4e0608c40b5d13823072e3f753392dc798bcab89f0c6cbdaf1e4650faad6"
+  },
+  {
+    "id": "bbae3b68e3bf5fb8687238ca0c7e2921970e7c42fbf38bf448b092779527cbd6",
+    "title": "Ukraine đánh tiếp cầu Crimea, Kyiv nói giao thông đình chỉ hoàn toàn",
+    "summary": "Reuters: Bộ Tổng tham mưu Ukraine nói chiến dịch nhiều giai đoạn gồm hơn 20 đòn vào phần đường sắt cầu Crimea, hư hại vòm, trụ, khớp nối và ray; Kyiv tuyên bố mọi liên kết giao thông tới Crimea bị đình chỉ. Đây là diễn biến mới sau đợt >200 UAV/tên lửa đã đưa kỳ 22:15.",
+    "category": "Top 5",
+    "section": "A",
+    "sourceUrl": "https://www.reuters.com/world/europe/new-ukrainian-strikes-fully-halt-transport-across-crimean-bridge-kyiv-says-2026-12-20/",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7810,
+    "analysis": "Cầu là tuyến hậu cần chiến lược nối Nga với Crimea; mức hư hại chưa được kiểm chứng độc lập trong nguồn đã đọc.\nGián đoạn hậu cần quân sự/dân sự, nguy cơ Nga đáp trả và ảnh hưởng ngừng bắn lễ.",
+    "tags": [
+      "Top 5",
+      "A"
+    ],
+    "language": "vi",
+    "contentHash": "dcc6be90ec22820e35232c61e00a4a4a4caca163bb67b364652e0b35b0b7ddaa"
+  },
+  {
+    "id": "67e44464d01739d5182f7896711ff4a91b3f51832981e6eb29a6ae5f6bccefc1",
+    "title": "Pháp điều tra hai thiếu niên bị cáo buộc âm mưu tấn công trụ sở đảng cực tả LFI",
+    "summary": "Reuters/Le Monde: hai người 17 và 18 tuổi bị bắt 18/11, điều tra chính thức 21/11; một kế hoạch bị cáo buộc là gửi thư chứa ricin tới trụ sở France Unbowed tại Paris. Cả hai phủ nhận; công tố chống khủng bố xác nhận vụ việc nhưng không nêu mục tiêu.",
+    "category": "Top 5",
+    "section": "A",
+    "sourceUrl": "https://www.reuters.com/business/media-telecom/french-police-detain-teens-over-plot-against-melenchons-far-left-party-le-monde-2026-12-20/",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7811,
+    "analysis": "Bộ trưởng Nội vụ Laurent Nuñez nói động cơ mâu thuẫn, gắn 'chủ nghĩa hư vô bạo lực'; thông tin công khai 20/12.\nRủi ro bạo lực chính trị, cực đoan hóa trực tuyến và an ninh đảng phái trước bầu cử; cần phân biệt cáo buộc với kết luận tòa.",
+    "tags": [
+      "Top 5",
+      "A"
+    ],
+    "language": "vi",
+    "contentHash": "db56fb233c0671f0a90f87f1e69eeb5778feed5f5f1248fec98f055b87c095fc"
+  },
+  {
+    "id": "2f080a25b8660191c608cdebaf382e610c3bf9303699fea5c369d091830a340f",
+    "title": "Nvidia cùng Trung tâm Y tế Sheba lập trung tâm nghiên cứu AI y tế tại Israel",
+    "summary": "Reuters 20/12 18:33 UTC: Sheba và Nvidia lập trung tâm ở miền nam Israel phát triển mô hình AI dự báo rủi ro sức khỏe/thể chất và tâm thần, đánh giá tác động, thúc đẩy y học dự phòng. Cơ quan Đổi mới Israel cấp tài trợ khoảng 69 triệu shekel (21 triệu USD).",
+    "category": "Top 5",
+    "section": "A",
+    "sourceUrl": "https://www.reuters.com/business/healthcare-pharmaceuticals/nvidia-help-develop-research-centre-with-israels-sheba-medical-center-2026-12-20/",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7812,
+    "analysis": "AI y tế chuyển từ chatbot sang mô hình dự báo rủi ro gắn dữ liệu lâm sàng.\nCơ hội sàng lọc sớm; rủi ro riêng tư dữ liệu, sai lệch mô hình và kiểm chứng lâm sàng.",
+    "tags": [
+      "Top 5",
+      "A"
+    ],
+    "language": "vi",
+    "contentHash": "829d9f621b0dcfba54ed5c2f946dd58e6a630a1a261b5d6155b38deb4051a887"
+  },
+  {
+    "id": "0445e40442735d31a0c9afa39dd320f00cfe7903b6dc15d2f9971cd9b99c6feb",
+    "title": "Xuất khẩu Việt Nam ước 623-625 tỷ USD năm 2026, nhập siêu khoảng 7 tỷ USD",
+    "summary": "Tuổi Trẻ (22:43 20/12) dẫn Bộ Công Thương: xuất khẩu +31,3%, vượt mục tiêu 15-16%; máy tính/điện tử 204,4 tỷ USD +89,7%, máy móc 78,8 tỷ +33,5%. Nhập khẩu 630-632 tỷ +38,7% nên nhập siêu ~7 tỷ; IIP +13,07%, bán lẻ/dịch vụ +14,3%.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://news.tuoitre.vn/vietnams-exports-estimated-at-up-to-625bn-in-2026-up-over-31-trade-ministry-1032612202235052.htm",
+    "imageUrl": "https://cdn2.tuoitre.vn/zoom/1200_630/471584752817336320/2026/12/20/catra-17977792196701561827530-336-0-1383-2000-crop-17977792434511695234227.jpeg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7813,
+    "analysis": "Góc mới là cơ cấu: chế biến chế tạo 551 tỷ USD, 88,3% xuất khẩu; nhập linh kiện/máy móc phục vụ mở rộng sản xuất.\nCơ hội chuỗi điện tử; rủi ro phụ thuộc nhập khẩu, giá năng lượng và áp lực cán cân thương mại 2027.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "d664fec6edfcda5aac0888e2fd8f35d8631317a2ada037fac99fc2307ffa8db9"
+  },
+  {
+    "id": "56f95f636e5e18c301e4e0f398fbdb274ffe5b895e8add957523efcadc40d24d",
+    "title": "Lula xác nhận Audo Faleiro làm ngoại trưởng Brazil nhiệm kỳ mới",
+    "summary": "Reuters: Tổng thống Lula xác nhận thêm 4 bổ nhiệm nội các tối 20/12, Audo Faleiro làm ngoại trưởng; chính phủ mới bắt đầu tháng tới (nguồn khác nêu 5/1/2027). Faleiro là phó cố vấn quốc tế Celso Amorim.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://www.reuters.com/world/americas/lula-confirms-audo-faleiro-brazils-next-foreign-minister-2026-12-20/",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7814,
+    "analysis": "Brazil định hình đội ngũ đối ngoại trước nhiệm kỳ mới, trong bối cảnh thương mại toàn cầu phân mảnh.\nTín hiệu chính sách Nam-Nam, khí hậu và thương mại; thị trường chờ các vị trí kinh tế còn lại.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "9851d334d5d21ad46a73883fe2e728f63cb003f10fa43d6613b5de79ca341043"
+  },
+  {
+    "id": "e90fd24fbe8900fb712d4da8f4c68fdb6423ff4d77f6c144865dba2eebee72c9",
+    "title": "Thượng viện Mỹ không bỏ phiếu xác nhận ứng viên EEOC trước kỳ nghỉ",
+    "summary": "Reuters: Thượng viện không tổ chức bỏ phiếu xác nhận Matt Zandi vào Ủy ban Cơ hội Việc làm Bình đẳng (EEOC) trước khi nghỉ cuối năm, làm hỏng nỗ lực của Nhà Trắng tăng ưu thế Cộng hòa tại cơ quan chống phân biệt đối xử lao động.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.reuters.com/legal/government/us-senate-fails-vote-trumps-eeoc-pick-2026-12-20/",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7815,
+    "analysis": "Nhân sự cơ quan lao động ảnh hưởng thực thi quy định việc làm tại Mỹ.\nDoanh nghiệp đối mặt bất định chính sách lao động; lịch xác nhận dời sang kỳ họp sau.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "b8334e652519a1978b36e63455343eca0f0e93335fd0e7e951bfb9e0b5d9929d"
+  },
+  {
+    "id": "d084e774ae67370bac742c252a3210cfa5be13cb3a3b91ab30f70d232c281e58",
+    "title": "Liên đoàn bóng đá Ấn Độ nợ 5,61 triệu USD từ các trận giao hữu quốc tế",
+    "summary": "Reuters: Chủ tịch Praful Patel nói AIFF nợ 518 triệu rupee (5,61 triệu USD) chưa trả từ 3 trận giao hữu với Brazil, Uruguay và Panama năm nay, công bố tại đại hội thường niên Chủ nhật.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.reuters.com/sports/soccer/indian-federation-owes-561-million-unpaid-dues-international-friendlies-2026-12-20/",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7816,
+    "analysis": "Chi phí tổ chức giao hữu quốc tế vượt khả năng tài chính liên đoàn.\nRủi ro uy tín, lịch thi đấu và tài trợ bóng đá Ấn Độ; cần kế hoạch trả nợ minh bạch.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "d454e07664594f0d7c545b4817ce2f7657177973cb0c80487fe1c65a4e26ed36"
+  },
+  {
+    "id": "938ae6f4ab6bc321b8a7a7428bff9fa7baaa58d6d3667b03e6646ec17adb85a0",
+    "title": "Thầy thuốc trẻ khám miễn phí tại Phú Thọ, Quảng Ngãi và An Giang",
+    "summary": "VOV1 19:25 20/12: chương trình 19-20/12 thu hút hơn 2.000 người tại Phú Thọ; tại An Giang 60 y bác sĩ khám, X-quang, xét nghiệm và phát thuốc cho khoảng 400 người vùng sâu; Quảng Ngãi trao quà, thiết bị và suất phẫu thuật cho gia đình khó khăn.",
+    "category": "Chính trị & Xã hội",
+    "section": "B",
+    "sourceUrl": "https://vov1.vov.vn/xa-hoi/tin-doi-song-xa-hoi/thay-thuoc-tre-kham-benh-mien-phi-cho-nguoi-dan-tai-phu-tho-quang-ngai-va-an-giang-142438.vov",
+    "imageUrl": "https://vov1.vov.vn/sites/default/files/styles/og_image/public/2026-12/2aoborknviep8lxjgdvb3xvmk7old2piecsahhcu.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7817,
+    "analysis": "Chuỗi 'Sống khỏe mỗi ngày' khép lại tại Hà Nội 27/12, gắn chuyển đổi số y tế.\nMở rộng tiếp cận y tế cơ sở; thách thức duy trì theo dõi sau khám sàng lọc.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "b2c69fa2069df6a99772eaebe15a5a989fad5366942f314b3b205a18569201da"
+  },
+  {
+    "id": "694aca0abc341fe92632c0c0edd7e6f052b0acfdb065c73ab97c722c2a02c7fa",
+    "title": "Miền Bắc rét đậm, rét hại đến 22/12, vùng núi cao dưới 5 độ C",
+    "summary": "Dân trí dẫn Trung tâm Dự báo KTTV: đêm 20-22/12 Bắc Bộ rét đậm/rét hại, núi cao có nơi dưới 5°C, nguy cơ băng giá/sương muối; Hà Nội 21/12 thấp nhất 10-12°C, cao nhất 16-18°C. Nam Quảng Trị-Đà Nẵng mưa vừa/to 20-40mm, cục bộ trên 80mm đêm 20/12.",
+    "category": "Chính trị & Xã hội",
+    "section": "B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://dantri.com.vn/thoi-tiet/mien-bac-tiep-tuc-ret-dam-co-noi-ret-hai-20261220190502113.htm",
+    "imageUrl": "https://cdnphoto.dantri.com.vn/9oFZ0DUok3hRD-2zIwjev39swFo=/zoom/1200_630/2026/11/20/ret-hai-long-cropped-1795184482368.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7818,
+    "analysis": "Không khí lạnh mạnh cuối năm, cập nhật mới cho ngày 21/12.\nRủi ro sức khỏe người già/trẻ em, nông nghiệp vùng núi và giao thông mưa rét miền Trung.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "dd80ea4dcdef2e0b340a427d9cd03bae8e7ed390e717864fff7f8a3160517255"
+  },
+  {
+    "id": "752b82646e5087afe74888cbdb955078a579e2647491d718eac7ff87213935a5",
+    "title": "Arsenal thắng Man Utd 3-2, giữ ngôi đầu Premier League trước Giáng sinh",
+    "summary": "Reuters: Arsenal khôi phục cách biệt 6 điểm ở ngôi đầu với chiến thắng 3-2 trên sân nhà trước Manchester United tối Chủ nhật; Man Utd xuống cuối bảng dịp Giáng sinh lần đầu sau 90 năm theo Reuters.",
+    "category": "Chính trị & Xã hội",
+    "section": "B",
+    "sourceUrl": "https://www.reuters.com/sports/soccer/leaders-arsenal-hang-win-over-man-utd-leave-visitors-bottom-2026-12-20/",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7819,
+    "analysis": "Trận cầu tâm điểm cuối tuần trước kỳ nghỉ lễ.\nTác động tâm lý, doanh thu và áp lực huấn luyện hai đội; số liệu là kết quả trận, không phải dự báo mùa giải.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "492c63bf27166d57393eb16df0d00c8a0b7075e3c934e47bcdc02d24d289317f"
+  },
+  {
+    "id": "b5369daf8e429a32815133d4f63939db1202feff8467af1d3f8e885bff29632f",
+    "title": "329 CVE mới trong ngày, MIT krb5 CVSS 9,9 và Snipe-IT/Xen Orchestra 9,8",
+    "summary": "CVE News tổng hợp 19-20/12: 329 lỗ hổng mới, 16 critical; CVE-2026-155441 MIT krb5 1.22.4 CVSS 9,9; CVE-2026-156125 Snipe-IT trước 8.8.1 bypass xác thực 9,8; CVE-2026-91974 Xen Orchestra trước 0.53.0 RCE chưa xác thực 9,8.",
+    "category": "Công nghệ & AI",
+    "section": "B",
+    "sourceUrl": "https://cve-news.com/en/cve-news/20261220/",
+    "imageUrl": "https://cve-news.com/opengraph-image.png?opengraph-image.2o99zmqy_gse7.png",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7820,
+    "analysis": "Áp lực vá trước kỳ nghỉ lễ, nhiều hệ thống quản trị phơi ra internet.\nƯu tiên vá hệ thống xác thực/ảo hóa; rủi ro chiếm quyền quản trị nếu chậm cập nhật.",
+    "tags": [
+      "Công nghệ & AI",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "4c2fd1a0e617403e1bd2cac60e0aefcd015302716dead4727907d264cc02a36a"
+  },
+  {
+    "id": "22fd1661e955025bc7eb080fdef3efbd43a84a3fe431aa16a4d59fe30d7f1205",
+    "title": "Mitel MiCollab bị khai thác, hạn vá KEV 21/12",
+    "summary": "North InfoSec: CVE-2026-146868 Mitel MiCollab/MiVB SVI cho phép người dùng đã xác thực tải file dẫn tới RCE; Mitel xác nhận bị khai thác, CISA đưa vào KEV 18/12, hạn liên bang 21/12. Khuyến nghị MiCollab 10.3 HF1 (10.3.0.105) trở lên.",
+    "category": "Công nghệ & AI",
+    "section": "B",
+    "sourceUrl": "https://northinfosec.com/articles/vulnerability-digest-2026-12-20/",
+    "imageUrl": "https://northinfosec.com/images/vulnerability-digest-2026-12-20-og.png",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7821,
+    "analysis": "Hệ thống truyền thông doanh nghiệp là mục tiêu dịp lễ khi đội IT mỏng.\nVá ngay và rà soát file tải lên; rủi ro xâm nhập mạng nội bộ qua máy chủ thoại.",
+    "tags": [
+      "Công nghệ & AI",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "a89d5bbb4027d1a06dc21a873fa716622b9e0e927cac3aeea2f874bc7bc9824d"
+  },
+  {
+    "id": "9df470f859f3c30bed83c0041df624a57496f20940d09247c654883e94a6654e",
+    "title": "TypeScript 7.1 Content Mappers: plugin compiler cho SQL, Vue, GraphQL",
+    "summary": "Content Mappers cho tsc/editor kiểm tra type file .sql/.toml/.vue qua tiến trình ngoài JSON-RPC, báo lỗi đúng dòng/cột, không cần sinh .d.ts. Chỉ kiểm tra type, không emit JS nên vẫn cần bundler/loader; chạy code ngoài cần --runExternalCode/workspace trust.",
+    "category": "Công nghệ & AI",
+    "section": "B",
+    "sourceUrl": "https://productwatch.io/stories/typescript-s-new-content-mapper-api-is-a-big-deal",
+    "imageUrl": "https://img.productwatch.io/typescript-content-mappers-cover-897.png",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7822,
+    "analysis": "TypeScript 7 dùng compiler Go khiến framework cần cơ chế plugin hạng nhất thay wrapper riêng.\nGiảm wrapper Vue/Svelte/Astro; rủi ro bảo mật khi mapper là executable bên thứ ba trong CI.",
+    "tags": [
+      "Công nghệ & AI",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "2ba069391154ec9894987e132eb58af13414ca989302c6e936e817b172a32eb4"
+  },
+  {
+    "id": "4a500306ceaddc9facdc788733c597c633cc98653ec6928a2973c5ce0e48bb23",
+    "title": "HyperFrames và làn sóng agent harness mã nguồn mở tháng 12/2026",
+    "summary": "Tổng hợp GitHub: heygen-com/hyperframes cộng 2.118 sao ngày 17/12, vượt 105.097 sao, hơn 10.000 sao/tuần (số tổng hợp, chưa kiểm chứng độc lập tại thời điểm chạy); affaan-m/ECC 323.980 sao, firecrawl 221.125, ollama 190.403 theo snapshot bài viết.",
+    "category": "Công nghệ & AI",
+    "section": "B",
+    "sourceUrl": "https://news.minds.io.vn/en/tech/github-ai-12-2026-hyperframes-agent-reach-ecc",
+    "imageUrl": "https://autoseo.minds.io.vn/api/v1/media/web-news-mstudio-github-ai-12-2026-hyperframes-agent-reach-ecc-a47b352b.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7823,
+    "analysis": "Nhà phát triển chuyển từ wrapper đóng sang harness local-first, video bằng code và truy cập web cho agent.\nCơ hội tự động hóa media/agent; rủi ro bảo mật skills, chi phí vận hành và số sao không đồng nghĩa chất lượng.",
+    "tags": [
+      "Công nghệ & AI",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "6744ed096f247d10ec3a0e529e35059de2ddb13f81ff3f969487a0db2c97c015"
+  },
+  {
+    "id": "bb99915b53215d0d4edcd3d8bed9b3d96f8982ccbc45b90d033600bd39c7c25e",
+    "title": "Tranh luận chi phí API Claude: 'Đừng trả giá API Claude'",
+    "summary": "Nền tảng Hacker News; points 820; Comments 384; Shares N/A; 1 bài HN chính dẫn blog lukasschwab.me; ghi nhận 01:29 21/12 GMT+7. Điểm HOT: Chưa đủ dữ liệu. Tác giả cho rằng Fable 5.2 chỉ hơn GPT-6.3 Astra 0,74 điểm Intelligence Index nhưng chi phí/tác vụ gấp 4,3 lần (số của tác giả, benchmark bên thứ ba).",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "B",
+    "sourceUrl": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7824,
+    "analysis": "Quan điểm trái chiều: đo chi phí/tác vụ thật, thời gian chờ và giá hợp đồng doanh nghiệp thay vì giá token.\nTác động: đội AI rà soát routing model theo chi phí/kết quả chấp nhận được.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "48665b50dc3b5d35a1e790067c1f987235fd3d5c2247800e787bc3cb998fd93b"
+  },
+  {
+    "id": "7e663d3a43eb0b9bc44ed625b2571f3da2d23398c0077785dc9db32e16cf145a",
+    "title": "TypeScript Content Mapper lên trang nhất HN",
+    "summary": "Nền tảng Hacker News; points 232; Comments 60; Shares N/A; 1 bài HN chính; ghi nhận 01:29 21/12 GMT+7. Điểm HOT: Chưa đủ dữ liệu. Thảo luận plugin compiler hạng nhất cho SQL/Vue/GraphQL và rủi ro chạy code ngoài.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "B",
+    "sourceUrl": "https://news.ashikjs.com/article/typescript-s-new-content-mapper-api-is-a-big-deal-4fd976b7",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7825,
+    "analysis": "Quan điểm: giảm wrapper framework nhưng CI phải coi mapper như build script.\nTác động: hệ sinh thái TypeScript 7.1 và công cụ frontend.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "2e015e75357da2ecb7fd9ff0f1a80de7c77e8005f8a9cbe320859a79fd08bea9"
+  },
+  {
+    "id": "f8ca6d7a93a5c66459924b4ad4c157861045f712458c68bc43303b4697f41172",
+    "title": "Supergif: encoder GIF Rust nhỏ hơn 26-32% theo benchmark tác giả",
+    "summary": "Supergif mã nguồn mở viết bằng Rust, giữ định dạng GIF89a, chọn màu theo chi phí nén từng pixel và tái dùng vùng khung hình không đổi. Benchmark tác giả trên 11 clip 5 giây: nhỏ hơn gifski 25,8%, FFmpeg 30,7%, FFmpeg+gifsicle 32,2% ở chất lượng tương đương; chưa kiểm chứng độc lập.",
+    "category": "Công nghệ & AI",
+    "section": "D",
+    "sourceUrl": "https://devplace.net/news/94b78fdf57c7-show-hn-supergif-rethinking-gif-compression-38-years-later",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7826,
+    "analysis": "Cần Rust, Python 3.11+, FFmpeg; không GUI/installer, nạp toàn bộ video vào bộ nhớ nên hợp clip ngắn. Giá: miễn phí mã nguồn mở theo trang giới thiệu.\nỨng dụng giảm dung lượng GIF cho docs/mạng xã hội; hạn chế bộ nhớ và benchmark mẫu nhỏ.",
+    "tags": [
+      "Công nghệ & AI",
+      "D"
+    ],
+    "language": "vi",
+    "contentHash": "a7a4888ef08d70126d682173a638e2e33c6a51920c5b88da95d083925fb09098"
+  },
+  {
+    "id": "65488b0fb7b54ab82e6e5384f4dcf6ed9a58fee8a4c80f692d45c7815ba6cae9",
+    "title": "Cloudflare chặn người tránh fingerprint gây tranh luận quyền riêng tư",
+    "summary": "Nền tảng Hacker News; points 76; Comments 34; Shares/Reposts N/A; 1 bài HN chính dẫn Lemmy; ghi nhận 01:29 21/12 GMT+7. Điểm HOT: Chưa đủ dữ liệu. Người dùng trình duyệt tăng cường riêng tư báo bị vòng lặp Turnstile/chặn khi tắt WebGL hoặc dùng tiện ích chống fingerprint (tài khoản người dùng, chưa kiểm chứng chính sách Cloudflare).",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "B",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50975635",
+    "collectedAt": "2026-12-20T20:33:49.452Z",
+    "sourceRow": 7827,
+    "analysis": "Quan điểm: chống bot cần fingerprint nhưng tạo dương tính giả cho Firefox/LibreWolf/VPN; chủ site nói lưu lượng crawler AI buộc dùng lớp bảo vệ.\nTác động: cân bằng chống scraping AI với quyền riêng tư và khả năng truy cập web mở.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "bf97cb66c5b1171ac2701d6703a29753c939abe118373aa3da14ab0f4914aa15"
   }
 ]
