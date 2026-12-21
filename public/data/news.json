@@ -143035,5 +143035,368 @@
     ],
     "language": "vi",
     "contentHash": "bf97cb66c5b1171ac2701d6703a29753c939abe118373aa3da14ab0f4914aa15"
+  },
+  {
+    "id": "efd8e597c196660a110f191f1df4f517363c071f295268e5d9220d43132e8eb7",
+    "title": "Houthi tấn công cầu cảng Jazan, Saudi Arabia (tuyên bố liên quân)",
+    "summary": "Reuters 23:01 UTC 20/12 (06:01 giờ VN 21/12): liên quân do Saudi Arabia dẫn đầu nói Houthi ở Yemen, đồng minh của Iran, đã tấn công một cầu cảng tại cảng thành phố công nghiệp Jazan ở miền nam Saudi Arabia. Reuters chưa nêu thương vong hay mức thiệt hại trong bản tin đầu; đây là tuyên bố một phía, chưa có xác nhận độc lập.",
+    "category": "Top 5",
+    "section": "A",
+    "sourceUrl": "https://www.reuters.com/world/middle-east/saudi-led-coalition-says-houthis-attack-pier-jazan-city-industrial-port-2026-12-20/",
+    "collectedAt": "2026-12-21T00:21:57.217Z",
+    "sourceRow": 7828,
+    "analysis": "Vụ việc nối tiếp vụ drone đánh cơ sở khí ở Jeddah hôm 20/12 và lời đe dọa của Houthi nhằm vào các cảng Saudi Arabia ven Biển Đỏ, trong bối cảnh dòng dầu qua Hormuz vẫn căng và Brent đã vượt 90 USD/thùng.\nRủi ro lan rộng tấn công hạ tầng năng lượng/cảng Biển Đỏ, tăng phí bảo hiểm và chi phí vận tải; cần chờ xác nhận thiệt hại và phản ứng của Saudi Arabia/Houthi.",
+    "tags": [
+      "Top 5",
+      "A"
+    ],
+    "language": "vi",
+    "contentHash": "2a20d343605f6f0c04c18ee019faa24b96f00a206c67b07062c9335ebf04bb47"
+  },
+  {
+    "id": "e9348e4dc721e32f424cc9f0a54e52a901e26e74466ce910a6986635746d4b12",
+    "title": "Thượng viện Mỹ thông qua luật siết xuất khẩu chip AI, Hạ viện xét hôm nay",
+    "summary": "Reuters: Thượng viện Mỹ rạng sáng Chủ nhật thông qua gói luật kiểm soát xuất khẩu, dự kiến Hạ viện xét thứ Hai 21/12. Gói luật gồm các bản của AI Overwatch Act, Chip Security Act và Match Act: trao Quốc hội quyền với xuất khẩu chip tiên tiến, buộc doanh nghiệp theo dõi chip chống buôn lậu, yêu cầu đồng minh hạn chế thêm bán thiết bị chế tạo chip cho Trung Quốc, gồm máy DUV immersion của ASML. Thượng nghị sĩ Banks nói luật qua nhất trí.",
+    "category": "Top 5",
+    "section": "A",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.reuters.com/legal/government/us-senate-passes-export-control-legislation-amid-nvidia-concerns-2026-12-20/",
+    "collectedAt": "2026-12-21T00:21:57.217Z",
+    "sourceRow": 7829,
+    "analysis": "Bối cảnh bê bối quanh Nvidia/CEO Jensen Huang và cáo buộc thực thể Trung Quốc tiếp cận chip Nvidia qua bên thứ ba; các phiên điều trần với Bộ trưởng Thương mại Lutnick tuần trước làm tăng áp lực lập pháp.\nNếu Hạ viện thông qua, chuỗi cung ứng chip AI và thiết bị bán dẫn sang Trung Quốc bị siết thêm; doanh nghiệp phải đầu tư truy vết chip, rủi ro trả đũa thương mại và biến động cổ phiếu bán dẫn.",
+    "tags": [
+      "Top 5",
+      "A"
+    ],
+    "language": "vi",
+    "contentHash": "a55ccde4800ff2a2ac89836a541304e659788da34744205ca25fde7453ab5fc6"
+  },
+  {
+    "id": "b8bf8e73ea9c80d56cfef48597435f4810497b4ac1bce539efc0b3444824bee3",
+    "title": "Ukraine bảo đảm khoảng 3,15 tỷ USD hỗ trợ ngân sách 2027 từ Canada",
+    "summary": "Reuters 19:14 UTC 20/12: Tổng thống Volodymyr Zelenskiy cảm ơn Canada về quyết định mà ông nói sẽ giúp Ukraine bảo đảm khoảng 3,15 tỷ USD hỗ trợ cho ngân sách 2027. Bản tin Reuters ngắn chưa nêu cơ chế giải ngân hay điều kiện kèm theo.",
+    "category": "Top 5",
+    "section": "A",
+    "sourceUrl": "https://www.reuters.com/world/americas/ukraine-secures-315-billion-from-canada-2027-budget-zelenskiy-says-2026-12-20/",
+    "collectedAt": "2026-12-21T00:21:57.217Z",
+    "sourceRow": 7830,
+    "analysis": "Ukraine vừa đánh cầu Crimea khiến giao thông đình chỉ và vẫn cần nguồn tài chính ngoài nước cho ngân sách năm tới khi nỗ lực hòa đàm do Mỹ dẫn đầu chưa có kết quả cụ thể.\nGiảm áp lực tài khóa ngắn hạn cho Kyiv và tín hiệu đồng minh tiếp tục chi trả; chi tiết giải ngân quyết định mức độ hỗ trợ thực tế.",
+    "tags": [
+      "Top 5",
+      "A"
+    ],
+    "language": "vi",
+    "contentHash": "48a06ba94cc067811a17b5c230968669f5a51234c9ec5d154926bfc9a0377d91"
+  },
+  {
+    "id": "15ce344e8089e1c40c32bc9e2567aee1686a0a769c6f597882123174fb50bf16",
+    "title": "Bangladesh triển khai hàng nghìn nhân viên an ninh sau đụng độ làm 8 người chết",
+    "summary": "Bangkok Post/AFP 20/12: Bangladesh triển khai hàng nghìn nhân viên an ninh hôm Chủ nhật sau khi 8 người chết, hơn 50 người bị thương trong đụng độ thứ Bảy giữa người ủng hộ đảng Awami League bị cấm của cựu Thủ tướng Sheikh Hasina và lực lượng an ninh ở Gopalganj, Madaripur. Awami League tuyên bố gần một tuần biểu tình phản đối số người chết; BGB triển khai ở các khu vực dễ tổn thương.",
+    "category": "Top 5",
+    "section": "A",
+    "sourceUrl": "https://www.bangkokpost.com/world/3375705/bangladesh-deploys-security-forces-after-protest-deaths",
+    "imageUrl": "https://static.bangkokpost.com/media/content/20261220/c1_6350155.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-21T00:21:57.217Z",
+    "sourceRow": 7831,
+    "analysis": "Hasina, 79 tuổi, bị tuyên án tử hình vắng mặt, nói sẽ trở về từ Ấn Độ trong tháng 12 bất chấp lệnh cấm đảng tranh cử năm nay. Tháng trước ít nhất 17 người chết trong đụng độ phe phái theo Ain o Salish Kendra.\nNguy cơ bạo lực chính trị lan rộng trước khả năng Hasina trở về; số liệu thương vong còn có thể thay đổi và cần đối chiếu nguồn độc lập.",
+    "tags": [
+      "Top 5",
+      "A"
+    ],
+    "language": "vi",
+    "contentHash": "a6afac9b5bef68319bca2ea02583a227a9c2ea497732174c959d0f8808f2e68f"
+  },
+  {
+    "id": "dd05d8c4c0c0d5aedb19aff7972ef2b434e6c78e62655107f254c9ebd983b614",
+    "title": "Cuba: sẵn sàng đối thoại với Mỹ nhưng cảnh báo xâm lược sẽ thành 'địa ngục trần gian'",
+    "summary": "VOV 17:13 20/12: Chủ tịch Cuba Miguel Díaz-Canel phát biểu tại phiên họp cuối năm của Quốc hội Cuba ngày 19/12, khẳng định không muốn đối đầu với Mỹ, sẵn sàng đối thoại nghiêm túc nhưng không từ bỏ quyền chủ quyền; Cuba đã tăng cường chuẩn bị quốc phòng để biến chiến trường thành 'địa ngục trần gian' với bất kỳ kẻ xâm lược nào. Quốc hội Cuba cũng thông qua Luật Đầu tư nước ngoài mới, mở ưu đãi thuế và công nhận người Cuba ở nước ngoài là nhà đầu tư tiềm năng.",
+    "category": "Top 5",
+    "section": "A",
+    "region": "Quốc tế",
+    "sourceUrl": "https://vov.vn/the-gioi/cuba-chu-dong-ung-pho-truoc-suc-ep-gia-tang-tu-ben-ngoai-post1360062.vov",
+    "imageUrl": "https://media.vov.vn/sites/default/files/styles/large/public/2026-12/chu-tich-cuba-miguel-diaz-canel.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-21T00:21:57.217Z",
+    "sourceRow": 7832,
+    "analysis": "Quan hệ Mỹ-Cuba căng thẳng sau các biện pháp hạn chế năng lượng/tài chính của chính quyền Trump đầu năm; kinh tế Cuba còn nhiều khó khăn.\nCửa đối thoại vẫn mở nhưng rủi ro leo thang ngôn từ/chính sách cao; luật đầu tư mới là cơ hội thu hút vốn nếu bảo đảm pháp lý được thực thi.",
+    "tags": [
+      "Top 5",
+      "A"
+    ],
+    "language": "vi",
+    "contentHash": "39958b95540f99d1ed33adf1ff39661bb0341052a6d9f27aebc7578965733e9a"
+  },
+  {
+    "id": "66e1b7d4f722b6d8cd215d1bafb0f5000f54274dbeea92fbcfc61d229a557404",
+    "title": "Vàng SJC sáng 21/12 giữ 131,5-135,5 triệu đồng/lượng, thế giới 3.657 USD/ounce",
+    "summary": "Tài chính Công nghệ cập nhật sáng 21/12: vàng miếng SJC niêm yết 131,5-135,5 triệu đồng/lượng mua-bán, không đổi so với sáng hôm qua, chênh lệch 4 triệu đồng/lượng; nhẫn SJC 9999 131,3-135,3 triệu đồng/lượng. Vàng thế giới lúc 4h30 giờ VN giao ngay 3.657 USD/ounce theo Kitco, quy đổi khoảng 115 triệu đồng/lượng, SJC cao hơn khoảng 21 triệu đồng/lượng.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B",
+    "region": "Quốc tế",
+    "sourceUrl": "https://taichinhcongnghe.vn/bai-viet/gia-vang-hom-nay-21-12-vang-truoc-phep-thu-lon-cuoi-nam-1a144d",
+    "imageUrl": "https://taichinhconghe.vn/api/img/01MAANZCQ9ZMV86TJK6VMPFCQV-w1024.webp",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-21T00:21:57.217Z",
+    "sourceRow": 7833,
+    "analysis": "Tuần Giáng sinh thanh khoản thấp, USD mạnh và kỳ vọng Fed tăng lãi suất tháng 1/2027 gây áp lực; dữ liệu PCE Mỹ công bố 23/12 là phép thử chính.\nChênh lệch trong-ngoài nước lớn khiến rủi ro mua đuổi cao; PCE nóng hơn dự báo có thể đẩy vàng giảm thêm, PCE mềm mở cơ hội hồi phục.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "dcd30e38ab9abd0b240a2bc63acc950bc74abfb04201b45ebc13bbe0acaa588f"
+  },
+  {
+    "id": "c7aa24c6d15a20d9fa38d8960aaed64b523e5c327bd368817cb1999877996051",
+    "title": "Tuần Giáng sinh: PCE Mỹ và an ninh tàu dầu quyết định hàng hóa",
+    "summary": "Moneycontrol 20/12: DXY lên đỉnh 21 tháng 106,65, thị trường định giá khoảng 85% khả năng Fed tăng lãi suất tháng 1, lợi suất 10 năm Mỹ gần 5%. Brent vượt 90 USD/thùng, WTI hướng 82 USD sau tấn công tàu dầu ở Tây Á; vàng/bạc giảm tuần thứ hai liên tiếp khoảng 2%. Tuần này tập trung PCE lõi tháng 11 của Mỹ thứ Tư, GDP quý III và đơn hàng bền.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.moneycontrol.com/news/business/commodities/us-inflation-test-and-west-asia-tensions-to-drive-commodities-in-christmas-shortened-week-14107698.html",
+    "collectedAt": "2026-12-21T00:21:57.217Z",
+    "sourceRow": 7834,
+    "analysis": "Đà tăng dầu chủ yếu do phí rủi ro địa chính trị chứ chưa phải thắt chặt cung-cầu cơ bản; kỳ vọng dư thừa dầu toàn cầu 2027 vẫn kìm triển vọng trung hạn.\nNếu gián đoạn vận tải kéo dài, Brent có thể hướng 94-96 USD theo phân tích; ngược lại phí rủi ro xẹp nhanh khi thanh khoản mỏng. Đây là nhận định, không phải dữ kiện.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "2b5bdecc9e084643a4d0abcb5da5e8389c8909924bdeb253476bac2560d258ed"
+  },
+  {
+    "id": "69a5f8dac9ab2a9878741c39b0cd04c919e194ee5619c17ccbdc6236dbaac5d3",
+    "title": "Bộ Công Thương mời mọi doanh nghiệp góp ý chính sách, phiên hai họp chiều 21/12",
+    "summary": "Dân Việt 19:22 20/12: Bộ trưởng Lê Mạnh Hùng đề nghị mở rộng hội nghị tổng kết ngành Công Thương 20-21/12 tới mọi thành phần doanh nghiệp, gồm tư nhân và FDI; phiên hai chiều 21/12 có lãnh đạo Chính phủ dự. Dự thảo báo cáo: IIP ước tăng 13,07%, bán lẻ tăng 14,3%, xuất nhập khẩu lần đầu vượt 1.000 tỷ USD ước 1.255 tỷ USD tăng 34,9%; mục tiêu 2027 xuất khẩu tăng 15%, IIP tăng 11,5-12,5%, bán lẻ tăng 14%.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://danviet.vn/bo-cong-thuong-moi-moi-doanh-nghiep-dong-gop-chinh-sach-tai-hoi-nghi-tong-ket-nganh-d1484201.html",
+    "imageUrl": "https://i.ex-cdn.com/danviet.vn/files/news/2026/12/20/bt_72547-191531.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-21T00:21:57.217Z",
+    "sourceRow": 7835,
+    "analysis": "Ngành vừa sắp xếp bộ máy vừa vận hành giữa khủng hoảng năng lượng và biến động thuế quan; Bộ đặt phương châm 2027 'Vững chắc nội lực - Nâng tầm hội nhập - Giữ đà tăng trưởng'.\nCơ hội để doanh nghiệp phản ánh vướng mắc trực tiếp; thách thức là biến góp ý thành chính sách khả thi và nâng giá trị nội địa thay vì chỉ tăng sản lượng.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "06e5265aedc8cd7fabf8ebc5aead34dafaef9a8629ba950956e025e89022d8f0"
+  },
+  {
+    "id": "d4739dfd0b6377be6e45a3543d21a9f210967faac3ee4e43b47940fb1554c6e6",
+    "title": "Iraq và chính quyền Kurdistan thỏa thuận phối hợp an ninh biên giới, dầu mỏ",
+    "summary": "Reuters 20/12: chính quyền Iraq và Kurdistan thỏa thuận phối hợp hoạt động an ninh dọc biên giới quốc tế, gồm vùng tự trị Kurdistan; lập trung tâm chỉ huy/điều phối chung với quân đội dẫn đầu tác chiến thực địa. Thỏa thuận đến chưa đầy ba tuần sau khi đại diện Kurdistan bác yêu cầu triển khai lực lượng liên bang dọc biên giới vùng.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.reuters.com/world/middle-east/iraqi-kurdish-authorities-agree-coordinate-international-border-security-2026-12-20/",
+    "collectedAt": "2026-12-21T00:21:57.217Z",
+    "sourceRow": 7836,
+    "analysis": "Thủ tướng Ali al-Zaidi thúc đẩy kiểm soát nhà nước với nhóm vũ trang, cửa khẩu và mỏ dầu; tòa án cao nhất Iraq tháng trước phán Baghdad có thể triển khai lực lượng liên bang dọc mọi biên giới quốc tế.\nGiảm rủi ro tranh chấp cửa khẩu/dầu ở vùng tranh chấp nếu thực thi được; đối đầu với dân quân Kataib Hezbollah được Iran hậu thuẫn vẫn là rủi ro chính trị-an ninh.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "399ded99552db5c1396ccf972a99d5e5978d9b256b99e25aaec9930579cd68ad"
+  },
+  {
+    "id": "56bbd0e8dd338970ba17eb48f0bcbf3527b9834c1e3e7b89a52d660f3cab4755",
+    "title": "51% người mắc lao không triệu chứng, đề xuất lồng ghép sàng lọc vào khám định kỳ 2027",
+    "summary": "Báo Đầu tư 20/12: WHO ước tính Việt Nam năm 2025 khoảng 150.000 ca lao mới, giảm từ 184.000 ca năm trước; lao kháng thuốc giảm 9.400 xuống khoảng 7.100, tử vong giảm 12.000 xuống khoảng 8.200. Tỷ lệ không triệu chứng tăng từ 40% năm 2024 lên khoảng 51% năm 2025. Nhu cầu kinh phí 2027-2029 khoảng 824 triệu USD, nguồn huy động mới đáp ứng khoảng 30%, thiếu gần 576 triệu USD.",
+    "category": "Chính trị & Xã hội",
+    "section": "B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://baodautu.vn/tin-moi-y-te-ngay-2012-chu-dong-sang-loc-thu-hep-khoang-trong-phat-hien-benh-lao-d761378.html",
+    "collectedAt": "2026-12-21T00:21:57.217Z",
+    "sourceRow": 7837,
+    "analysis": "Phát hiện thụ động dựa vào triệu chứng bỏ sót nhiều ca; Bệnh viện Phổi Trung ương đề xuất lồng ghép sàng lọc lao vào khám sức khỏe định kỳ toàn dân năm 2027, tăng X-quang kỹ thuật số và AI phân tích ảnh.\nPhát hiện sớm giảm lây nhiễm và chi phí điều trị; khoảng trống tài chính và viện trợ Quỹ Toàn cầu dự kiến giảm hơn 60% là rủi ro lớn.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "53db1ba45484716da355a36a3e02dc012e288c9c6703dd8b0faf37f8e7f0ec85"
+  },
+  {
+    "id": "1267ceb11c9b072226d72acf535ad86496a84403c0cfb57647396028a7600353",
+    "title": "Trao 200 phần quà an sinh tại xã đảo Thạnh An, TP.HCM",
+    "summary": "Tuổi Trẻ 17:43 20/12: Đồn biên phòng Thạnh An cùng Bệnh viện Nhân dân 115, Bệnh viện Nhân Ái và MTTQ xã trao 200 phần quà trị giá 100 triệu đồng cho gia đình, học sinh khó khăn và hộ tham gia bảo vệ chủ quyền; tặng đồn 2 máy tính, 1 máy lọc nước; tổng hoạt động 130 triệu đồng trong hai ngày 19-20/12.",
+    "category": "Chính trị & Xã hội",
+    "section": "B",
+    "sourceUrl": "https://tuoitre.vn/trao-tang-200-phan-qua-cham-lo-doi-song-ba-con-va-chien-si-xa-dao-thanh-an-100261220173008794.htm",
+    "imageUrl": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/12/20/anh-3-1797761721872798436864.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-21T00:21:57.217Z",
+    "sourceRow": 7838,
+    "analysis": "Chương trình an sinh xã hội tại xã đảo, gắn chăm lo đời sống với phong trào bảo vệ chủ quyền lãnh thổ, an ninh biên giới.\nHỗ trợ thiết thực nhưng quy mô nhỏ; giá trị chính là duy trì hiện diện an sinh ở địa bàn đảo.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "9982ad32535f5298391c12ffb821e5a08d373bbd91dd94d4bd915f3bec964de1"
+  },
+  {
+    "id": "eecc2e3a34b3e964cc93a60adcfb283c56718450140f754d59303fab4095fdb2",
+    "title": "'Dunesday' lập kỷ lục phòng vé Bắc Mỹ khoảng 465 triệu USD cuối tuần",
+    "summary": "Inquirer/AP 20/12: Avengers: Doomsday mở màn kỷ lục 365 triệu USD tại Mỹ-Canada, cộng 610 triệu USD quốc tế, toàn cầu 975 triệu USD; Dune: Part Three mở màn 78 triệu USD trong nước, 181 triệu USD toàn cầu. Tổng doanh thu cuối tuần khoảng 465 triệu USD theo Rentrak, vượt kỷ lục cũ 437 triệu USD; phòng vé nội địa sẽ vượt 10 tỷ USD lần đầu từ 2019.",
+    "category": "Chính trị & Xã hội",
+    "section": "B",
+    "region": "Quốc tế",
+    "sourceUrl": "https://usa.inquirer.net/218791/avengers-doomsday-dune-fuel-record-breaking-box-office-weekend",
+    "imageUrl": "https://usa.inquirer.net/files/2026/12/Avengers-Doomsday-1200x740.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-21T00:21:57.217Z",
+    "sourceRow": 7839,
+    "analysis": "Hai bom tấn ra cùng ngày được gọi 'Dunesday' như Barbenheimer 2023; giá vé cao và định dạng premium đẩy doanh thu, dù Doomsday chỉ 40% Rotten Tomatoes và điểm B CinemaScore.\nRạp phim hồi phục mạnh dịp lễ; rủi ro là đánh giá kém làm giảm sức bền doanh thu và Dune 3 còn bất định lịch chiếu Trung Quốc 31/12.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "668c906539d23d42171614939f2248d0ee80fd0642c1b48f235e07bcc2382689"
+  },
+  {
+    "id": "cdd89e6a3052d7c8ec57f2ab7ecf0c59c3d28bead2c7a1c032de0f3800d4935b",
+    "title": "Tấn công mạng làm gián đoạn một phần website chính phủ Libya",
+    "summary": "Reuters 20/12: tấn công mạng nhằm vào máy chủ của Công ty Viễn thông và Công nghệ Libya (LTT) thuộc nhà nước làm gián đoạn một phần truy cập nhiều website chính phủ; cơ quan an ninh thông tin NISSA kích hoạt kế hoạch ứng phó khẩn cấp. Chưa rõ thủ phạm hay mức độ gián đoạn, đang khôi phục dịch vụ.",
+    "category": "Công nghệ & AI",
+    "section": "B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://www.reuters.com/world/africa/cyberattack-disrupts-libyan-state-websites-2026-12-20/",
+    "collectedAt": "2026-12-21T00:21:57.217Z",
+    "sourceRow": 7840,
+    "analysis": "Vụ tấn công xảy ra thứ Bảy, nhằm hạ tầng viễn thông nhà nước - điểm tập trung dịch vụ số công.\nRủi ro dịch vụ công trực tuyến và niềm tin số; cần công bố phạm vi ảnh hưởng, dữ liệu có bị truy cập hay không.",
+    "tags": [
+      "Công nghệ & AI",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "6728d72c86cee6ce0b4e6f1c7baa4e062141cd7a419715c5586af8bbc86fe9f9"
+  },
+  {
+    "id": "e444c2571d2f6310a265d131b292345b0da2c1831040179ffca63527be3e7489",
+    "title": "ConnectWise R1Soft CVE-2026-155756: thực thi lệnh từ xa không xác thực",
+    "summary": "CyberEyes bản tin lỗ hổng 20/12: CVE-2026-155756 cho phép thực thi lệnh từ xa không xác thực trong ConnectWise R1Soft Server Backup Manager; bản ghi chính chưa xác lập khai thác thực tế. Cùng kỳ, CISA đưa 8 lỗ hổng Mitel, Barracuda ESG CVE-2026-151754 và 2 lỗ hổng plugin Acronis cPanel vào KEV với hạn khắc phục.",
+    "category": "Công nghệ & AI",
+    "section": "B",
+    "sourceUrl": "https://cybereyes.cc/advisories/vulnerabilities-2026-12-20",
+    "collectedAt": "2026-12-21T00:21:57.217Z",
+    "sourceRow": 7841,
+    "analysis": "Hệ thống quản lý sao lưu thường giữ thông tin xác thực rộng và quyền truy cập dữ liệu khôi phục, nên bị chiếm có thể mất cả hệ thống sản xuất lẫn khả năng khôi phục.\nƯu tiên kiểm kê instance R1Soft phơi internet, vá bản sửa, giới hạn mạng quản trị và kiểm tra khôi phục từ điểm sạch.",
+    "tags": [
+      "Công nghệ & AI",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "32f383092dd0741d3f7fdbfca048b503f12506215654936c4c9370a628c1cc06"
+  },
+  {
+    "id": "e55066c8110423aee731e8fbe12d3c39ca204d60fe9667783c7a338303c8ae76",
+    "title": "1Password loại bỏ máy Linux công ty sau vụ phỏng vấn giả dẫn tới xâm nhập",
+    "summary": "The Register qua St. Paul Daily News 18/12: nhà phát triển chạy bài kiểm tra mã độc của nhà tuyển dụng giả trên máy cá nhân ngày 14/11, kẻ tấn công qua SSH sẵn có sang máy Linux công ty thiếu đủ công cụ bảo mật bắt buộc, lấy token GitHub, tải mã nguồn riêng từ 17/11 và đưa mã độc lên production 24 phút. Dữ liệu khách hàng môi trường Mỹ bị sao chép; hãng nói không có bằng chứng kho mật khẩu mã hóa bị truy cập. Mã khôi phục tăng từ 6 chữ số lên 10 ký tự chữ-số.",
+    "category": "Công nghệ & AI",
+    "section": "B",
+    "region": "Quốc tế",
+    "sourceUrl": "https://stpauldailynews.com/stories/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach,2358486",
+    "collectedAt": "2026-12-21T00:21:57.217Z",
+    "sourceRow": 7842,
+    "analysis": "Chiến thuật phỏng vấn giả gắn với chiến dịch Contagious Interview của hacker Triều Tiên, nhưng 1Password chưa quy kết; CrowdStrike đang kiểm chứng độc lập.\nBài học chuỗi cung ứng phần mềm: chính sách cấm chưa đủ, cần chặn kỹ thuật kết nối inbound, kiểm soát tag phát hành và bí mật CI.",
+    "tags": [
+      "Công nghệ & AI",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "3009e570cfe2069008fc2d6572883c19d515d996aa37b565b51e18fcb1e906c8"
+  },
+  {
+    "id": "1e5cbbccf9c1466cd73df0baaec3a46e738501073fa7db318e7061d1cc033991",
+    "title": "DeepSeek mở 3FS vnext: hơn 100 nghìn tỷ token/ngày, KV cache khoảng 100 PiB",
+    "summary": "AI Frontier Post 19-20/12: DeepSeek công bố nhánh vnext của hệ file 3FS theo giấy phép MIT kèm bài báo hệ thống 15 trang; hãng nói cụm huấn luyện/suy luận phục vụ hơn 100 nghìn tỷ token/ngày, lưu khoảng 1 exbibyte. Bản mới thêm erasure coding 10+2 cho chunk cache và client KVCache chuyên dụng qua chunk API; cụm cache 300 nút, khoảng 100 PiB SSD, đọc trung bình 6,3 TiB/s, đỉnh 10,8 TiB/s, hit rate khoảng 95,0% V4-Flash và 97,6% V4-Pro theo số DeepSeek.",
+    "category": "Công nghệ & AI",
+    "section": "B",
+    "sourceUrl": "https://aifrontierpost.com/articles/deepseek-3fs-vnext-exbibyte-kvcache-dec19/",
+    "collectedAt": "2026-12-21T00:21:57.217Z",
+    "sourceRow": 7843,
+    "analysis": "Số liệu là đo nội bộ của DeepSeek, chưa được bên ngoài tái lập; hệ thống đòi SSD hiện đại, mạng RDMA và FoundationDB.\nTham chiếu kiến trúc mở cho hạ tầng suy luận chi phí thấp; không phải sản phẩm cắm-là-chạy cho cụm nhỏ.",
+    "tags": [
+      "Công nghệ & AI",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "14a20c33d8b7bd1f3f856c1dd1fef56aa683f6005b4bb57551c1f31a57fed6cd"
+  },
+  {
+    "id": "4b5f48190a0b38723339604d4a0e9b4d0ea7c8fafae361e564dcb101bae9d719",
+    "title": "Chặn lưu lượng Anthropic khỏi website dẫn đầu Hacker News 1.268 điểm",
+    "summary": "Nền tảng: Hacker News. Nội dung: repo chặn mạng nguồn Anthropic bằng nftables/Cloudflare WAF, dẫn thông báo safeguards 18/12; tác giả đã gỡ README sau khi lên trang nhất, fork vẫn còn. Like/Reactions: 1.268 điểm HN; Comments/Replies: 537; Shares/Reposts: N/A; bài/cộng đồng độc lập: 1 bài HN trong snapshot; thời điểm ghi nhận: 13:00 PST 20/12 (04:00 giờ VN 21/12) qua bản tổng hợp Duk Lee. Điểm HOT: Chưa đủ dữ liệu.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "B",
+    "sourceUrl": "https://duklee.net/blog/2026-12-20-hn-frontpage-roundup/",
+    "collectedAt": "2026-12-21T00:21:57.217Z",
+    "sourceRow": 7844,
+    "analysis": "Tranh luận chia hai phía: chặn crawler để bảo vệ nội dung hay tự làm mình vô hình với người dùng tìm kiếm bằng LLM; Claude được nêu là tự nhận diện agent và tôn trọng robots.txt.\nTín hiệu phản kháng hạ tầng sau giới hạn nghiên cứu của Anthropic; quan điểm nổi bật gồm ủng hộ chặn ASN và cảnh báo mất khả năng được tìm thấy.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "6ceb99022945006655ff17dcec0cfeae3dc877aba0a6c178af71107d48b6a2f2"
+  },
+  {
+    "id": "ed2c41502df9d49892890ec6d08034752deea1024e37134197cf51e632adc426",
+    "title": "Bài luận 'It's already too late' của George Hotz gây tranh luận AI trên Hacker News",
+    "summary": "Nền tảng: Hacker News. Nội dung: George Hotz cho rằng công bố giới hạn AI ồn ào là để tạo phẫn nộ/marketing, và khi AI rẻ-tốt hơn con người, chi phí công việc số tiến về 0, doanh nghiệp ít tài sản nặng IP dễ tổn thương nhất. Like/Reactions: 624 điểm HN; Comments/Replies: 580; Shares/Reposts: N/A; bài/cộng đồng độc lập: 1 bài HN; thời điểm ghi nhận: 13:00 PST 20/12 (04:00 giờ VN 21/12). Điểm HOT: Chưa đủ dữ liệu.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "B",
+    "sourceUrl": "https://news.ycombinator.com/item?id=50978627",
+    "collectedAt": "2026-12-21T00:21:57.217Z",
+    "sourceRow": 7845,
+    "analysis": "Bình luận tranh luận độ tin cậy của mô hình, trách nhiệm khi giao tiền/quyền tự chủ cho AI và việc giá phần mềm về 0 không đồng nghĩa giá trị biến mất.\nPhản ánh lo âu nghề nghiệp/mô hình kinh doanh IP trong giới kỹ thuật; là quan điểm cá nhân, không phải dự báo đã kiểm chứng.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "6f2f921d637f28fa898be53829d1717e714fc0ff84a9c26f1f210cccdba61599"
+  },
+  {
+    "id": "2e4f00dc475eb213c69feb403ac710eb966f87e997e35cc0f8d70331d7f344b1",
+    "title": "'Xe chạy điện' vào xu hướng tìm kiếm Việt Nam 20N+ lượt",
+    "summary": "Nền tảng: Google Trends Việt Nam. Nội dung: truy vấn 'xe chạy điện' đạt 20N+ lượt tìm kiếm, tăng 1.000%, đang hoạt động, bắt đầu khoảng 10 giờ trước thời điểm crawl; cùng bảng có 'chuyển khoản' 100N+ và 'thời tiết rét đậm' 200N+. Like/Reactions: N/A; Comments/Replies: N/A; Shares/Reposts: N/A; bài/cộng đồng độc lập: 1 truy vấn Trends; thời điểm ghi nhận: crawl khoảng 22:15 20/12 giờ VN. Điểm HOT: Chưa đủ dữ liệu.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://vietnamnet.vn/en/vietnam-s-auto-sales-head-for-700-000-as-evs-reshape-market-2586783.html",
+    "collectedAt": "2026-12-21T00:21:57.217Z",
+    "sourceRow": 7846,
+    "analysis": "Bối cảnh thị trường ô tô Việt Nam 2026 hướng 650.000-700.000 xe, xe năng lượng mới chiếm 51% thị phần 10 tháng theo BYD Việt Nam được VietNamNet dẫn; nhiều mẫu BEV/EREV/PHEV ra mắt cuối năm.\nQuan tâm tìm kiếm tăng có thể gắn mua xe cuối năm và chính sách chuyển đổi xanh; Trends không cho biết ý định mua thực tế.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "B"
+    ],
+    "language": "vi",
+    "contentHash": "2881f46625e58553f2dcc046fc50957772c169f889b87e9f20caf943dea0db2e"
+  },
+  {
+    "id": "5e2799b5ddf75f93be11afcfdd186e09f50525b6939437f8e88ae9995a7aea2e",
+    "title": "ImgBloom: sửa ảnh bằng preset AI hoặc một câu lệnh, 2 ảnh miễn phí không đăng ký",
+    "summary": "ImgBloom ra mắt/lên danh sách 20/12/2026 theo NowFound: tải ảnh lên, chọn phong cách neon/clay/anime hoặc mô tả chỉnh sửa bằng lời, tạo ảnh khoảng một phút, không watermark, có image-to-video và biến thể Giáng sinh. Giá: 2 ảnh đầu miễn phí không đăng ký; nguồn NowFound ghi gói trả phí từ 15 USD/tháng, một số danh bạ ghi credit pack từ 1 USD/10 ảnh - cần kiểm tra trang chính thức trước khi trả tiền. Link chính thức: https://imgbloom.com/",
+    "category": "Công nghệ & AI",
+    "section": "D",
+    "sourceUrl": "https://nowfound.app/launch/imgbloom",
+    "collectedAt": "2026-12-21T00:21:57.217Z",
+    "sourceRow": 7847,
+    "analysis": "Ứng dụng thực tế: đổi phong cách ảnh cá nhân/sản phẩm nhanh, xóa người lạ khỏi ảnh du lịch, tạo thiệp lễ. Hạn chế: thị trường đông, chất lượng/giữ khuôn mặt chưa kiểm chứng độc lập, quyền riêng tư khi tải ảnh cần đọc điều khoản.\nPhù hợp thử nhanh cho nội dung mạng xã hội; không nên tải ảnh nhạy cảm khi chưa rõ chính sách lưu trữ.",
+    "tags": [
+      "Công nghệ & AI",
+      "D"
+    ],
+    "language": "vi",
+    "contentHash": "1b8f4624d676be46a172e3c9233a415905b1f86b9a25e28618620a930a65f90f"
   }
 ]
