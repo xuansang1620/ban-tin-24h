@@ -150298,5 +150298,371 @@
     ],
     "language": "vi",
     "contentHash": "b7e99374185b47dcb4c314fde1bfd94ede7ab61944fc2bae451cdffb3d74bd28"
+  },
+  {
+    "id": "2c404ab696a1bb393de8e96d28707e0cbd28b2e12f0bc816e7e22641582fb6ba",
+    "title": "Mỹ-Trung Quốc gia hạn thỏa thuận đình chiến thương mại thêm 6 tháng đến 10/7/2027",
+    "summary": "Chính quyền Trump thông báo 23/12 hai nước gia hạn đình chiến Busan thêm 6 tháng đến 10/7/2027, giữ thuế quan thấp và nới hạn chế xuất khẩu như đất hiếm của Trung Quốc (AP, 23/12). Bessent và Greer nói gia hạn tránh gián đoạn không cần thiết cho kinh tế.",
+    "category": "Quốc tế",
+    "section": "A - Top 5",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.wptf.com/2026/12/23/trump-administration-says-the-us-and-china-have-agreed-to-extend-their-trade-truce-for-6-months/",
+    "collectedAt": "2026-12-24T01:23:28.759Z",
+    "sourceRow": 8230,
+    "analysis": "Thỏa thuận Busan cuối 2025 từng được gia hạn một lần đến 10/1/2027; Quốc hội Mỹ vừa thông qua dự luật siết chip với Trung Quốc, Bắc Kinh cảnh báo đáp trả, Trump chưa ký.\nGiảm rủi ro leo thang thuế quan/khoáng sản ngắn hạn, hỗ trợ chuỗi cung ứng và tâm lý thị trường; rủi ro vẫn nằm ở quyết định ký dự luật chip trước 1/1/2027.",
+    "tags": [
+      "Quốc tế",
+      "A - Top 5"
+    ],
+    "language": "vi",
+    "contentHash": "574d1c2cbb1107ace5b95e1c09cd06ae7113e600e39ace3aa2fb73b33cebf5a3"
+  },
+  {
+    "id": "5f916fe3a258b080d3bab4d7de41d56b17415ef099c35179079f59927fac2ba5",
+    "title": "Đề xuất thu lại VAT 10% với xăng dầu từ 1/1/2027, xăng có thể tăng khoảng 1.900 đồng/lít",
+    "summary": "Bộ Tài chính đề xuất khôi phục VAT 10% xăng dầu, nhiên liệu bay từ đầu 2027 sau 9 tháng 0%, giữ thuế nhập khẩu ưu đãi 0% và thuế môi trường 0 đồng đến hết quý I/2027 (VnExpress, 14:10 23/12). Tính toán: xăng +khoảng 1.900 đồng/lít, diesel +2.400 đồng/lít.",
+    "category": "Kinh tế & Tài chính",
+    "section": "A - Top 5",
+    "sourceUrl": "https://vnexpress.net/de-xuat-thu-lai-thue-vat-10-voi-xang-dau-tu-dau-2027-5159291.html",
+    "collectedAt": "2026-12-24T01:23:28.759Z",
+    "sourceRow": 8231,
+    "analysis": "Chính sách 0% từ 27/3-31/12/2026 nhằm hạ nhiệt giá do xung đột Trung Đông; thu lại VAT giúp doanh nghiệp lọc dầu khấu trừ thuế đầu vào tồn đọng và bổ sung ngân sách.\nChi phí đi lại, logistics và CPI quý I/2027 chịu áp lực trước Tết; phương án chọn giảm thu ngân sách khoảng 12.000 tỷ đồng quý I để tránh sốc giá kép. Đây là dự thảo, chưa phải quyết định cuối.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "A - Top 5"
+    ],
+    "language": "vi",
+    "contentHash": "2dc19519a75b0d185deb850624633c3c6074ce3797c355ffca66bdfce9affdb7"
+  },
+  {
+    "id": "3251848b7c4b3ebff259d5f1d1340f35cd755c5a4c51120f0f2de6b4bd9c0d93",
+    "title": "Phố Wall đóng cửa tăng, Dow vượt 50.000 điểm, Nasdaq +1,14% phiên 23/12",
+    "summary": "S&P 500 +0,82% lên 7.378,44; Dow +0,65% lên 50.106,46; Nasdaq +1,14% lên 25.028,96 trong phiên đầy đủ cuối cùng trước lễ (AP/Reuters, 23/12). Nvidia tăng khoảng 4,4%, dầu giảm, USD giữ gần đỉnh, lợi suất 10 năm khoảng 5,02%.",
+    "category": "Kinh tế & Tài chính",
+    "section": "A - Top 5",
+    "sourceUrl": "https://www.lse.co.uk/news/global-markets-wall-street-gains-oil-dips-after-us-inflation-report-7zmdf5liygq0p5e.html",
+    "collectedAt": "2026-12-24T01:23:28.759Z",
+    "sourceRow": 8232,
+    "analysis": "Thị trường hấp thụ PCE tháng 11 và kỳ vọng Fed tăng lãi suất tháng 1/2027; gia hạn đình chiến Mỹ-Trung hỗ trợ nhóm chip sau phiên giảm trước đó.\nTâm lý rủi ro cải thiện ngắn hạn nhưng định giá AI vẫn nhạy với lãi suất cao và quyết định về luật chip; thanh khoản lễ mỏng dễ khuếch đại biến động.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "A - Top 5"
+    ],
+    "language": "vi",
+    "contentHash": "83adb1672b41dc1490b4802395e3f6f7a075c23228af1490ff84de918fce92c1"
+  },
+  {
+    "id": "2f3565cbb0e103f806b701d3525c74553267e71142dab55382ac7f952265a402",
+    "title": "Ivanti tắt toàn bộ cloud ITSM sau tấn công tự động bằng công cụ AI, khách hàng phải thay khóa",
+    "summary": "Ivanti đình chỉ mọi môi trường cloud thương mại ITSM và ITAM liên quan, chưa có ngày khôi phục; kẻ tấn công truy cập cơ sở dữ liệu credential khách hàng chia sẻ với nền tảng (Help Net Security, 23/12). Microsoft theo dõi nhóm Storm-3429, dùng framework agent ARTEX lạm dụng tính năng hợp lệ, chưa thấy zero-day.",
+    "category": "Công nghệ & AI",
+    "section": "A - Top 5",
+    "sourceUrl": "https://www.helpnetsecurity.com/2026/12/23/ivanti-cloud-itsm-ai-attack-stolen-credentials/",
+    "collectedAt": "2026-12-24T01:23:28.759Z",
+    "sourceRow": 8233,
+    "analysis": "Hoạt động đáng ngờ từ 17/12 ở một môi trường, lan rộng 20/12, đình chỉ 21/12; 22/12 Ivanti yêu cầu mọi khách hàng thương mại coi credential đã lộ.\nDoanh nghiệp dùng Ivanti cần xoay vòng khóa SMTP/LDAP/SAP/Salesforce/GitHub, kiểm tra Entra ID/Graph từ 20/12 và chặn lưu lượng giả danh ITSM; rủi ro dây chuyền qua tích hợp ứng dụng không cần MFA người dùng.",
+    "tags": [
+      "Công nghệ & AI",
+      "A - Top 5"
+    ],
+    "language": "vi",
+    "contentHash": "52fd61eca1f8b279a1a0f1e7f48d3555b72f23bde04b2eb104791c71cd859188"
+  },
+  {
+    "id": "9d8e9b2c801658427616227489022d4aa7ffd1443860e399e4a42e72a6586f51",
+    "title": "Trump dự kiến ký luật nông nghiệp 5 năm gần 1,4 nghìn tỷ USD, đầu tiên từ 2018",
+    "summary": "Reuters 23/12: Trump dự kiến ký tại Mar-a-Lago 16:00 ET 23/12 gói gần 1,4 nghìn tỷ USD, cập nhật trợ cấp, nâng hạn mức vay nông nghiệp, cho bán xăng E15 quanh năm và hoãn chuyển chi phí tem thực phẩm sang bang đến 10/2029. Hạ viện thông qua 376-43, Thượng viện 88-9.",
+    "category": "Quốc tế",
+    "section": "A - Top 5",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.reuters.com/legal/government/trump-sign-first-farm-bill-since-2018-mar-a-lago-2026-12-23/",
+    "collectedAt": "2026-12-24T01:23:28.759Z",
+    "sourceRow": 8234,
+    "analysis": "Luật chính sách nông nghiệp-dinh dưỡng đến năm tài khóa 2031 sau 3 năm gia hạn tạm; SNAP là phần chi lớn nhất.\nTạo chắc chắn chính sách 5 năm cho nông dân và chương trình thực phẩm, tác động nhu cầu ethanol/ngô và ngân sách bang; nguồn tại thời điểm biên soạn chưa xác nhận lễ ký đã hoàn tất.",
+    "tags": [
+      "Quốc tế",
+      "A - Top 5"
+    ],
+    "language": "vi",
+    "contentHash": "f6beb775f4f64606cf473a9b445fb8be05e1525ccec8dea9d933de55ac7256b1"
+  },
+  {
+    "id": "78d393fefbb496d66acea5b211654179a6c55b5dab68a59197d1a9902f1b7162",
+    "title": "Thu dầu khí Nga dự kiến thấp nhất 6 năm dù giá dầu tăng vì chiến tranh Iran",
+    "summary": "Reuters tính thu dầu khí Nga 2026 giảm 6% xuống 7,94 nghìn tỷ rúp (khoảng 96 tỷ USD), thấp nhất từ 2020 và thấp hơn 11% dự toán ban đầu 8,918 nghìn tỷ rúp; sản lượng dầu giảm 3% xuống 494 triệu tấn, thấp nhất 17 năm.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B - Theo lĩnh vực",
+    "sourceUrl": "https://www.reuters.com/business/energy/russias-oil-gas-revenue-seen-six-year-low-despite-price-surge-2026-12-23/",
+    "collectedAt": "2026-12-24T01:23:28.759Z",
+    "sourceRow": 8235,
+    "analysis": "Hoàn thuế nhiên liệu lớn và sản lượng giảm sau tấn công nhà máy lọc dầu khiến Moscow khó tận dụng giá cao; dầu khí chiếm khoảng 1/5 thu ngân sách, chi quân sự khoảng 8% GDP.\nÁp lực tài khóa Nga tăng dù thu tháng 12 dự kiến tăng 63% so cùng kỳ lên 730 tỷ rúp; số liệu chính thức tháng 12 dự kiến công bố 13/1/2027.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "440f207d7ce147d83d4d423547d5e77b998c5fa3a7bb4eb9c55629875fe57097"
+  },
+  {
+    "id": "f4373d693fd1c1db3f2bbc11d07b37fabd6110d48e30d87e1bc18b4a1f693a1e",
+    "title": "Người lái xe Mỹ trả giá nhiên liệu trước Giáng sinh cao nhất từ thời Y2K",
+    "summary": "Reuters phân tích AAA: xăng thường bình quân 3,43 USD/gallon và diesel 5,33 USD/gallon giai đoạn 1-21/12, cao nhất cùng kỳ từ 2000 chưa điều chỉnh lạm phát; diesel từng kỷ lục 6,53 USD tháng 9.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B - Theo lĩnh vực",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.reuters.com/business/energy/us-drivers-face-highest-pre-christmas-fuel-prices-since-y2k-data-shows-2026-12-23/",
+    "collectedAt": "2026-12-24T01:23:28.759Z",
+    "sourceRow": 8236,
+    "analysis": "Chiến tranh Mỹ-Israel với Iran từ 28/2/2026 làm gián đoạn vận tải dầu, tấn công nhà máy lọc dầu Nga siết nguồn cung diesel; tồn kho distillate thấp hơn trung bình 5 năm khoảng 5%.\nChi phí vận tải, sản xuất và nông nghiệp Mỹ vẫn cao dù dầu Brent/WTI giảm phiên 23/12; dự báo dư cung 2027 có thể bị đảo ngược nếu Hormuz và lọc dầu Nga tiếp tục gián đoạn.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "6ad10c51e6d58cc59af33fe3fb99fbb4057b9d118359e390d4abfa9bc8fa2e80"
+  },
+  {
+    "id": "854072800b35d963962eec7e903a1aecf09e9098a95784e7a52d343b6ba7bfba",
+    "title": "Vàng SJC sáng 24/12 giữ 130,5-134,5 triệu đồng/lượng, Mi Hồng tăng giá mua",
+    "summary": "Bảng giá cập nhật 04:00 24/12: SJC mua 130,5, bán 134,5 triệu đồng/lượng, không đổi sau phiên giảm 1 triệu; nhẫn SJC 130,3-134,3 triệu; Mi Hồng tăng 300.000 đồng cả hai chiều, mua 133,0, bán 134,5 triệu (Vietnam.vn, 24/12).",
+    "category": "Kinh tế & Tài chính",
+    "section": "B - Theo lĩnh vực",
+    "sourceUrl": "https://www.vietnam.vn/gia-vang-hom-nay-24-12-2026-vang-mieng-sjc-nhan-tron-9999-btmc-va-vang-the-gioi",
+    "collectedAt": "2026-12-24T01:23:28.759Z",
+    "sourceRow": 8237,
+    "analysis": "Vàng thế giới dưới 3.600 USD/ounce trong khi chênh lệch mua-bán SJC vẫn 4 triệu đồng/lượng.\nNgười mua ngắn hạn chịu rủi ro chênh lệch lớn; giá trong nước chưa phản ứng mạnh với phiên tăng vàng thế giới 23/12, cần chờ mở cửa và tỷ giá.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "5ca714c82a511f99b58c57e80d45ba4ad0887eea75d44bd3850eb5f881096cb1"
+  },
+  {
+    "id": "57e8910651ea6624ea2540a086c4f7f089c849066a437e60ed78f5ecd50d41f5",
+    "title": "Bảng Anh quanh đáy nhiều tháng khi USD mạnh trước kỳ vọng Fed tăng lãi suất",
+    "summary": "Sterling giảm 0,2% xuống 1,276 USD, hướng tới hiệu suất năm tệ nhất từ 2022 và giảm gần 4% so euro trong năm; thị trường kỳ vọng BoE tăng lãi suất tháng 2 sau khi bất ngờ giữ nguyên tuần trước (Reuters, 23/12).",
+    "category": "Kinh tế & Tài chính",
+    "section": "B - Theo lĩnh vực",
+    "sourceUrl": "https://www.reuters.com/world/uk/sterling-holds-multi-month-lows-against-dollar-ahead-us-inflation-data-2026-12-23/",
+    "collectedAt": "2026-12-24T01:23:28.759Z",
+    "sourceRow": 8238,
+    "analysis": "USD mạnh nhờ kỳ vọng lãi suất Mỹ cao hơn và dòng vốn vào giao dịch AI; giao dịch mỏng dịp lễ.\nDoanh nghiệp Anh nhập khẩu chịu chi phí cao hơn, ngân hàng trung ương châu Âu đối mặt phân hóa chính sách; biến động có thể lớn do thanh khoản thấp.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "df209c473d33b0eedc2d35f693b4bcde7dbe883915ce42acb2bfb69cd0ca5d61"
+  },
+  {
+    "id": "e88f7d4da77add75314c7016d3963d9e806d4f0978a3b196a2cb615b793e33f9",
+    "title": "Cao tốc Cao Bồ-Mai Sơn phê duyệt tốc độ tối đa 100 km/h sau mở rộng 6 làn, chưa áp dụng ngay",
+    "summary": "Cục Đường bộ phê duyệt phương án Km259+366,8-Km274+345 Ninh Bình: 3 làn/chiều tối đa 100 km/h, tối thiểu 80/70/60 km/h theo làn; ba cầu Nam Bình, Đông Thịnh, Mai Sơn tối đa 90 km/h (Báo Chính phủ, 23/12). Tổng đầu tư mở rộng hơn 1.875 tỷ đồng.",
+    "category": "Chính trị & Xã hội",
+    "section": "B - Theo lĩnh vực",
+    "region": "Việt Nam",
+    "sourceUrl": "https://baochinhphu.vn/phuong-an-to-chuc-giao-thong-moi-tren-cao-toc-cao-bo-mai-son-sau-mo-rong-102261223183616464.htm",
+    "imageUrl": "https://bcp.cdnchinhphu.vn/334894974524682240/2026/12/23/179802563580915020175842507653638737505633315533994d6eebaa375032725564244ded272e534-17980256533581551311952.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-24T01:23:28.759Z",
+    "sourceRow": 8239,
+    "analysis": "Tuyến gần 15 km nối Cầu Giẽ-Ninh Bình với Mai Sơn-Quốc lộ 45, mở rộng 4 lên 6 làn; cần hoàn thiện biển báo và thẩm định an toàn.\nKhi đủ điều kiện khai thác sẽ tăng năng lực trục Bắc-Nam, nhưng trước thông báo chính thức tài xế vẫn theo phương án hiện hành, tránh chạy theo tốc độ mới sớm.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "ae59b38bb559c926180a8705b2e6c5d6b0689602792deb2051921b4da66d4781"
+  },
+  {
+    "id": "7fa3bbced36acc3d06b922cfa385ddceaac7fb9791378d95c367f1c74a6a4e4e",
+    "title": "Sạt lở Peru giết ít nhất 23 người, khoảng 100 người bị thương, vụ thứ hai trong ít ngày",
+    "summary": "Sạt lở đêm 21/12 tại San Gabán, Puno, cuốn xe trên đoạn 200 m cao tốc Liên đại dương; ít nhất 23 người chết gồm 5 trẻ em, khoảng 100-120 người bị thương theo các nguồn chính phủ (Al Jazeera/AFP, 22/12).",
+    "category": "Chính trị & Xã hội",
+    "section": "B - Theo lĩnh vực",
+    "region": "Việt Nam",
+    "sourceUrl": "https://www.aljazeera.com/amp/news/2026/12/22/at-least-23-killed-after-a-landslide-in-peru-sweeps-vehicles-into-a-river",
+    "collectedAt": "2026-12-24T01:23:28.759Z",
+    "sourceRow": 8240,
+    "analysis": "Mưa lớn liên quan El Niño; đây là vụ sạt lở lớn thứ hai trong khoảng một tuần, chính quyền ban bố tình trạng khẩn cấp.\nCứu hộ còn tìm người mắc kẹt, giao thông Peru-Brazil gián đoạn; rủi ro mưa và sạt lở tiếp diễn trong mùa El Niño cực đoan.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "2503d72f08859dcf592cfd9ebe33ade32a6be93577666ae9981db7bf1189cdc9"
+  },
+  {
+    "id": "e361b9685e2483dae89c65958aecda75ca91e0cf003aa648581ed201e07f60e5",
+    "title": "Liên Hợp Quốc nâng kêu gọi viện trợ Gaza-Bờ Tây 2027 lên 4,6 tỷ USD",
+    "summary": "UN kêu gọi 4,6 tỷ USD cho 2027, tăng hơn 10% so 4,06 tỷ USD năm 2026, hỗ trợ 3 triệu người dễ tổn thương nhất; 3,8 triệu người dự kiến cần trợ giúp khẩn cấp, hơn 88% kinh phí cho Gaza (UN News, 22/12). Kêu gọi 2026 mới đạt 37% tài trợ.",
+    "category": "Chính trị & Xã hội",
+    "section": "B - Theo lĩnh vực",
+    "sourceUrl": "https://news.un.org/en/story/2026/12/1169046",
+    "collectedAt": "2026-12-24T01:23:28.759Z",
+    "sourceRow": 8241,
+    "analysis": "Hạn chế tiếp cận nhân đạo làm tăng chi phí cứu trợ; 2,12 triệu người ở Gaza trong điều kiện thảm khốc, 1,68 triệu ở Bờ Tây cần hỗ trợ.\nThiếu tài trợ và rào cản tiếp cận khiến kế hoạch nhà ở, nước sạch, học tập khó đạt; cần đảo ngược xu hướng tài trợ giảm trong 2027.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "da6f3336980ab4fae58d1a5c2fca2ed8aaa5868f091d036bd5f438caf16ce8d3"
+  },
+  {
+    "id": "f6756553e861e12e6675f61caf0d3ab0babb625b188026505a189f6de6bd0304",
+    "title": "Dân chủ Mỹ yêu cầu dừng tái cấu trúc cơ quan đất công ảnh hưởng khoảng 8.800 nhân viên",
+    "summary": "Hai nghị sĩ Dân chủ cấp cao ngày 23/12 yêu cầu Bộ Nội vụ dừng tái tổ chức 4 cơ quan quản lý đất công, động vật hoang dã và công viên quốc gia, cho rằng cần Quốc hội rà soát, tham vấn công chúng và bộ lạc (Reuters, 23/12).",
+    "category": "Chính trị & Xã hội",
+    "section": "B - Theo lĩnh vực",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.reuters.com/legal/litigation/democrats-demand-answers-trump-overhaul-us-public-lands-agencies-2026-12-23/",
+    "collectedAt": "2026-12-24T01:23:28.759Z",
+    "sourceRow": 8242,
+    "analysis": "Bộ trưởng Doug Burgum ban hành 2 lệnh thứ Hai: bỏ cấu trúc văn phòng quận BLM, hợp nhất các bộ phận trụ sở NPS từ 8 xuống 6 và FWS từ 8 khu vực xuống 6.\nTranh chấp pháp lý/chính trị có thể làm chậm cải tổ; nhân viên và cộng đồng phụ thuộc đất công đối mặt bất định tổ chức đầu 2027.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "b9d4995c49e6c17ec2b0ca40484a5482e78b2a73eb8349bde218f8c6889b1784"
+  },
+  {
+    "id": "e037f654b654502b604d52c35cf5d84095cc2efa8aec611d54911dc6c02b878b",
+    "title": "Các hãng AI lớn đề xuất khung luật Mỹ trước khi Dân chủ nắm Quốc hội 2027",
+    "summary": "Microsoft, Anthropic, OpenAI, Meta, Google đề xuất kiểm thử an toàn bắt buộc, cơ quan chính phủ mới và hạn chế phát hành hệ thống nguy hiểm (Economic Times/Reuters, 23/12). Chủ tịch Hạ viện tương lai Hakeem Jeffries ủng hộ kiểm thử độc lập bắt buộc.",
+    "category": "Công nghệ & AI",
+    "section": "B - Theo lĩnh vực",
+    "region": "Việt Nam",
+    "sourceUrl": "https://economictimes.indiatimes.com/news/international/world-news/ai-firms-seek-to-shape-us-rules-before-democrats-take-control-of-congress/articleshow/136967345.cms",
+    "collectedAt": "2026-12-24T01:23:28.759Z",
+    "sourceRow": 8243,
+    "analysis": "Lo ngại AI hỗ trợ tấn công mạng, vũ khí sinh học và sự cố agent tự hành; nhiều dự luật lưỡng đảng chưa thành luật.\nDoanh nghiệp AI chủ động định hình chuẩn tuân thủ có thể giảm rủi ro luật cứng, nhưng kiểm thử/báo cáo sự cố sẽ tăng chi phí và trách nhiệm pháp lý.",
+    "tags": [
+      "Công nghệ & AI",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "4378956f182a6a472b1ee725b6caf7f3921450bbc9410f65133ba322cf9d908a"
+  },
+  {
+    "id": "f61c88f5f584bcc4dca0f0aa8fe3043fa571b1effd9603bd25bb69ddb224a7bd",
+    "title": "Italy điều tra Google và Microsoft về thay đổi gói đăng ký Gemini, Xbox Game Pass",
+    "summary": "Cơ quan cạnh tranh AGCM mở hai cuộc điều tra: Google bị xem xét minh bạch giới hạn sử dụng Gemini và cách tính theo tài nguyên tính toán; Microsoft về giới hạn giờ Xbox Cloud Gaming 5/10/15 giờ theo gói (Channel News Asia/Reuters, 21-23/12).",
+    "category": "Công nghệ & AI",
+    "section": "B - Theo lĩnh vực",
+    "sourceUrl": "https://www.channelnewsasia.com/business/italy-regulator-probes-google-and-microsoft-over-ai-and-xbox-gaming-6730406",
+    "collectedAt": "2026-12-24T01:23:28.759Z",
+    "sourceRow": 8244,
+    "analysis": "Đây là vụ đầu tiên áp dụng điều khoản luật tiêu dùng Italy về thay đổi dịch vụ số; chưa có kết luận vi phạm.\nTiền lệ có thể buộc hãng AI/game minh bạch hạn mức, báo trước và cho hủy/hoàn tiền khi đổi điều kiện; người dùng nên kiểm tra hạn mức trước gia hạn.",
+    "tags": [
+      "Công nghệ & AI",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "f8bef031da4c482af82aef3359caad811392ed22404db7d2376f689b2b468016"
+  },
+  {
+    "id": "5938d886421d32e5595fc9389eac146b2d5ea298aff46d600ea7cbbaaf0fe7b1",
+    "title": "Nadella chỉ trích phòng thí nghiệm AI kiếm lời từ rủi ro an ninh mạng do chính AI khuếch đại",
+    "summary": "CEO Microsoft Satya Nadella đề xuất cho đội phòng thủ tiếp cận sớm model mạnh nhất, định giá AI phòng thủ gần chi phí vận hành và tăng phòng thủ cứng/nhanh; một ngày sau OpenAI ra GPT-6.2 Cyber cho đội Daybreak Red được thẩm định (tổng hợp CNBC/TechCrunch, 23/12).",
+    "category": "Công nghệ & AI",
+    "section": "B - Theo lĩnh vực",
+    "sourceUrl": "https://it4room.com/en/news/ceo-microsoft-chi-trich-cong-ty-ai-kiem-loi-tu-an-ninh-mang-goi-la-thue-vinh-vie",
+    "collectedAt": "2026-12-24T01:23:28.759Z",
+    "sourceRow": 8245,
+    "analysis": "Model frontier làm tấn công rẻ và nhanh hơn, doanh nghiệp phải tăng ngân sách tự vệ; Microsoft cũng hưởng lợi lớn từ OpenAI nên tranh luận có xung đột lợi ích.\nÁp lực giảm giá công cụ phòng thủ và mở quyền truy cập kiểm soát có thể thay đổi thị trường bảo mật AI; model tấn công mạnh vẫn cần thẩm định nghiêm ngặt.",
+    "tags": [
+      "Công nghệ & AI",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "6cf7850f993611ba5773b71b77dfa6a694ad9f3db00f12dbc8c3297c3e354e6f"
+  },
+  {
+    "id": "9642ac4ce695cb783090040143d4369a7414e20a1ea8e962abd47d36552618c5",
+    "title": "Boris Cherny: phần mềm đang được xây nhanh hơn khả năng lập kế hoạch",
+    "summary": "Người tạo Claude Code nói AI viết gần 100% code merge tại Anthropic, một kỹ sư sản phẩm làm bằng 10-100 kỹ sư vài năm trước và đội đã bỏ roadmap dài hạn; kiểm chứng độc lập ghi Anthropic báo agent viết 96,4% thay đổi merge ngày 30/11 (Arageek, 21-23/12).",
+    "category": "Công nghệ & AI",
+    "section": "B - Theo lĩnh vực",
+    "sourceUrl": "https://www.arageek.com/en/claude-code-creator-boris-cherny-says-the-software-singularity-has-arrived",
+    "collectedAt": "2026-12-24T01:23:28.759Z",
+    "sourceRow": 8246,
+    "analysis": "Model tự chủ từ nhiệm vụ khoảng 50 phút tháng 3/2025 lên 30-40 giờ hiện nay theo Cherny/METR; Google nói 75% code mới do AI tạo.\nNút thắt chuyển sang quyết định sản phẩm, kiểm chứng và bảo mật; số liệu năng suất là tuyên bố của bên liên quan, chưa phải kiểm toán độc lập toàn ngành.",
+    "tags": [
+      "Công nghệ & AI",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "ae3a0f9b38f7ece0df6cdf4321cde86476704398bbfe3a99c21d52d3d164d4fd"
+  },
+  {
+    "id": "4480b97131f433886f09841ca0dce8b5e171baeb5856c6a1accfa3829ac4d8cb",
+    "title": "Shellvetica: hệ điều hành shell chạy trong file font lên số 1 Hacker News",
+    "summary": "Nền tảng: Hacker News. Nội dung: font TrueType dùng shaping/ligature như máy trạng thái hữu hạn để giả lập shell Unix, không JavaScript. Like/Reactions: 824 points; Comments/Replies: 121; Shares/Reposts: N/A; bài/cộng đồng độc lập: 1 bài HN nổi bật, có thảo luận Lobsters theo nguồn theo dõi; ghi nhận khoảng 06:10 24/12/2026 GMT+7. Điểm HOT: Chưa đủ dữ liệu.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "B - Theo lĩnh vực",
+    "sourceUrl": "https://www.theorange.site/item?id=51025885",
+    "collectedAt": "2026-12-24T01:23:28.759Z",
+    "sourceRow": 8247,
+    "analysis": "Tác giả nói dùng khoảng 45.000 glyph vô hình lưu trạng thái qua tối đa 20 lượt shaping; cộng đồng tranh luận giới hạn font, bảo mật tải font và tính Turing.\nVì sao HOT: ý tưởng lạ, demo tương tác và tranh luận kỹ thuật sâu. Tác động: nhắc lại rủi ro parser font và giới hạn sandbox trình duyệt, chủ yếu giá trị trình diễn/nghiên cứu.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "7b67fec2417ccfaa7a9168704c51b39c68257be0f476b04c23f21151ce390178"
+  },
+  {
+    "id": "26d8b51c6acd6ce42130d2e6937da1a26c1a94c89b598133ec53dcbe72f2139b",
+    "title": "Inferrax chạy model MoE 95B trong khoảng 23 GiB RAM trên Mac gây chú ý Show HN",
+    "summary": "Nền tảng: Hacker News/GitHub. Nội dung: engine Rust+Metal 4.1, cache expert chọn lọc, 91,1 tok/s ở footprint 23,19 GiB theo benchmark tác giả trên M5 Max 64 GiB. Like/Reactions: 290 points; Comments/Replies: 81; Shares/Reposts: N/A; bài/cộng đồng độc lập: Show HN + bài dev.to của tác giả; ghi nhận khoảng 06:10 24/12/2026 GMT+7. Điểm HOT: Chưa đủ dữ liệu.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "B - Theo lĩnh vực",
+    "sourceUrl": "https://hn.jakechampion.name/item/51022963",
+    "collectedAt": "2026-12-24T01:23:28.759Z",
+    "sourceRow": 8248,
+    "analysis": "Checkpoint Mistral Large 5 95B-A7B nặng 46,55 GiB, chỉ 10/512 expert hoạt động mỗi token; Inferrax giữ expert nóng trong cache giới hạn và đọc phần còn lại từ SSD.\nVì sao HOT: hứa hẹn chạy model lớn trên Mac 32-36 GiB. Tác động: AI local riêng tư hơn, nhưng benchmark chưa kiểm chứng độc lập và chỉ hỗ trợ Apple Silicon, ít họ model.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "3709162e8330f8a3c57c3cec64f9abcdde46dc67f72d55bafdca99f39eba65c6"
+  },
+  {
+    "id": "6fcf3a7cc19a41f6c9a5ecf77a44b788ebab5278cf6acd3cfc54c8451cea5da9",
+    "title": "Tranh luận OpenAI siết guardrail an ninh mạng dù có Daybreak Blue",
+    "summary": "Nền tảng: Hacker News. Nội dung: người dùng Daybreak Blue nói model 6.1-Sol từ chối phá XOR trong CTF Giáng sinh và dừng phân tích binary Go khi thấy symbol crypto. Like/Reactions: 256 points; Comments/Replies: 112; Shares/Reposts: N/A; bài/cộng đồng độc lập: 1 thread HN chính; ghi nhận 06:10 24/12/2026 GMT+7. Điểm HOT: Chưa đủ dữ liệu.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "B - Theo lĩnh vực",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51027707",
+    "collectedAt": "2026-12-24T01:23:28.759Z",
+    "sourceRow": 8249,
+    "analysis": "OpenAI vừa mở GPT-6.2 Cyber cho đội phòng thủ thẩm định, trong khi người dùng thường phàn nàn guardrail chặn cả việc lành tính và thiếu nhất quán.\nVì sao HOT: chạm tranh luận hai tầng truy cập AI bảo mật. Quan điểm nổi bật: một phía coi là tùy tiện, phía khác nói Daybreak Blue không hứa mở cryptanalysis. Tác động: nhu cầu model mở/local cho CTF và phòng thủ tăng.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "1caa524f62e389a34e211388d9081b8140b63cb281a36ef0d3a96817be58910e"
+  },
+  {
+    "id": "badfa3f2a7f6f9839cfe3e2df8fb5f8a50dc6edf3828853d96059cfccbbe7343",
+    "title": "Agent Substrate trên GKE: 1 triệu sandbox agent trong dưới 28 giây",
+    "summary": "Google Cloud mở rộng Agent Substrate mã nguồn mở trên GKE và giới thiệu env-rl cho RL/eval agent quy mô lớn; benchmark burst: 1 triệu sandbox đồng thời dưới 28 giây, 0 lỗi; test bền: 628 VM, 55 TB image, 1,01 triệu sandbox hoạt động, 5.271 lượt start/resume mỗi giây. Giá: theo chi phí GKE, bản thân dự án mở; link chính thức Google Cloud Blog.",
+    "category": "Công nghệ & AI",
+    "section": "D - Công nghệ đáng thử",
+    "sourceUrl": "https://cloud.google.com/blog/topics/ai-infrastructure/scaling-agent-substrate-on-gke-1m-rl-sandboxes-in-28s",
+    "collectedAt": "2026-12-24T01:23:28.759Z",
+    "sourceRow": 8250,
+    "analysis": "Pod Kubernetes truyền thống không tối ưu cho hàng triệu sandbox ngắn hạn có trạng thái; Substrate thêm lớp stateful agent actor, gVisor/microVM và snapshot.\nỨng dụng: huấn luyện/eval coding agent, giảm thời gian chờ GPU/TPU. Hạn chế: benchmark do Google công bố 17/12, vận hành phức tạp, chi phí cluster lớn và cần kiểm chứng workload thực tế.",
+    "tags": [
+      "Công nghệ & AI",
+      "D - Công nghệ đáng thử"
+    ],
+    "language": "vi",
+    "contentHash": "a1aa686b100e7c698957906db863ac444709c186d32109759da272fd19a8d58f"
   }
 ]
