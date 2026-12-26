@@ -154685,5 +154685,789 @@
     ],
     "language": "vi",
     "contentHash": "a0354f6d0af5dc75ba3ea179fc9103cd1e273315a4dbcf405d51cb248e924a87"
+  },
+  {
+    "id": "55bef61b8c0429b8d4618b571c15d6a3e72beefed9d5b1195da10c1fefe9353e",
+    "title": "Kuwait cáo buộc drone tấn công phóng từ lãnh thổ Iraq",
+    "summary": "Reuters cập nhật khoảng 00:15 26/12: Bộ Ngoại giao Kuwait nói các cuộc tấn công bằng drone hôm 24/12 do nhóm vũ trang/dân quân phóng từ Iraq, gọi là leo thang nguy hiểm và yêu cầu Baghdad ngăn lãnh thổ bị dùng làm bàn đạp; bản tin không nêu thương vong/thiệt hại.",
+    "category": "Quốc tế / Năng lượng",
+    "section": "Phần A – Top 5",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.reuters.com/world/middle-east/drone-attacks-kuwait-were-launched-iraqi-territory-kuwait-foreign-ministry-says-2026-12-25/",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8477,
+    "analysis": "Kuwait từng cáo buộc tương tự từ khi chiến tranh Mỹ–Israel với Iran bắt đầu 28/2; tháng 4 drone từ Iraq nhắm 2 chốt biên giới phía bắc. Thủ tướng Iraq Ali al-Zaidi đầu tháng 12 nói không còn chỗ cho phe vũ trang ngoài nhà nước.\nMở rộng mặt trận Iraq–Vùng Vịnh, rủi ro cho căn cứ Mỹ và hạ tầng năng lượng Kuwait; sức ép lên Baghdad kiểm soát dân quân thân Tehran. Đối chiếu: Gulf News cùng tối đưa cùng tuyên bố.",
+    "tags": [
+      "Quốc tế / Năng lượng",
+      "Phần A – Top 5"
+    ],
+    "language": "vi",
+    "contentHash": "42e05bcf7d93f4c881787dfa93a95b4e20e6c7b8bd6d8393543bdf1d4a7c1faa"
+  },
+  {
+    "id": "0a87635907dc0c1f39d944165849f697505c4772b69210b6f42d28f0320e8e4a",
+    "title": "Không kích cảng nhiên liệu Ras Isa ở Yemen, Houthi nói 2 chết 10 bị thương",
+    "summary": "Reuters chiều 25/12: hai nguồn quân sự Yemen nói tàu đang dỡ hàng nhiên liệu tại Ras Isa bị không kích; Al-Masirah (Houthi) nói sơ bộ 2 người chết, 10 bị thương và đổ lỗi Saudi Arabia (cập nhật thương vong 23:32 VN); Saudi chưa phản hồi ngay, Reuters bản đầu chưa xác nhận thương vong.",
+    "category": "Quốc tế / Năng lượng",
+    "section": "Phần A – Top 5",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.reuters.com/world/middle-east/vessel-struck-yemens-ras-isa-port-military-sources-say-2026-12-25/",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8478,
+    "analysis": "Ras Isa là cửa ngõ nhập nhiên liệu chính vào vùng Houthi kiểm soát. Tuần trước liên minh Saudi nói đã xử lý 3 tàu bị cáo buộc buôn lậu vào cảng; Houthi đe dọa cảng Biển Đỏ của Saudi. Giao tranh tái bùng từ tháng 7 sau thời gian yên từ thỏa thuận LHQ 2022.\nNguy cơ trả đũa vào cảng/năng lượng Saudi ở Biển Đỏ và gián đoạn nguồn nhiên liệu cho Sanaa; rủi ro vận tải Biển Đỏ tăng. Đối chiếu Al Jazeera cùng sự kiện.",
+    "tags": [
+      "Quốc tế / Năng lượng",
+      "Phần A – Top 5"
+    ],
+    "language": "vi",
+    "contentHash": "0fa80d0d39fd815a5119fb98612d9824d41470ff92ef7925789c8af69a25abe0"
+  },
+  {
+    "id": "5db013b056c51e1a5a200861fde45d825bda37015338ebd4cb1f01a54711f574",
+    "title": "Ngừng bắn Giáng sinh Ukraine sắp hết hạn, hai bên tố nhau vi phạm hàng nghìn lần",
+    "summary": "Arab News cập nhật 21:45 25/12: Nga cáo buộc Ukraine vi phạm 3.210 lần/24 giờ (bản muộn hơn nêu 3.556 lần — hai mốc khác nhau); Ukraine báo 101 cuộc đụng độ/24 giờ; quan chức Donetsk nói 2 dân thường chết, 6 bị thương ngày 24/12. Ngừng bắn 48 giờ hết hạn 04:01 26/12 giờ VN theo BBC qua bản đăng lại; Kremlin chưa nhận đề xuất kéo dài qua kỳ lễ.",
+    "category": "Chính trị & Xã hội",
+    "section": "Phần A – Top 5",
+    "sourceUrl": "https://www.arabnews.com/world/russia-accuses-ukraine-of-violating-christmas-truce-over-3000-times-3017725",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8479,
+    "analysis": "Đây là đợt đầu trong 3 đợt ngừng bắn 48 giờ do Mỹ làm trung gian (Giáng sinh, Năm mới, Giáng sinh Chính thống giáo 7/1). Trước ngừng bắn, đòn Nga vào Kyiv giết ít nhất 20 người, hơn 2.000 tòa nhà mất sưởi.\nNếu không kéo dài, nguy cơ nối lại tấn công lưới điện giữa mùa đông ngay sau 04:01 26/12; hai đợt ngừng bắn còn lại là phép thử kênh trung gian của Mỹ.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "Phần A – Top 5"
+    ],
+    "language": "vi",
+    "contentHash": "041f4a4693c8756e2a7ce7ef46754259127a8aa21037064235a4e9608b2fd877"
+  },
+  {
+    "id": "6ce3f293787c9c2d9a53f02aee84a31fb8b3405e162b4315cea90bf259f1546e",
+    "title": "Việt Nam cảnh báo nguy cơ thiếu điện năm 2027 khi nhu cầu tăng mạnh",
+    "summary": "Reuters qua AsiaOne 02:47 25/12, tuyên bố Bộ Công Thương 24/12: thiếu hụt công suất tháng 8/2027 có thể 1,0–4,7 GW giờ cao điểm tối tháng 5–8; nhu cầu điện 2027 tăng 11% đến gần 15%; nước về hồ thủy điện có thể thấp hơn kế hoạch 25–40%; điện sản xuất+nhập khẩu 2026 ước 356,4 tỷ kWh (+10,3%), công suất lắp đặt cuối 2026 ước 90,5 GW (+khoảng 3,3%).",
+    "category": "Kinh tế & Tài chính",
+    "section": "Phần A – Top 5",
+    "region": "Việt Nam",
+    "sourceUrl": "https://www.asiaone.com/asia/vietnam-warns-power-shortages-2027-demand-surges",
+    "imageUrl": "https://media.asiaone.com/sites/default/files/styles/article_top_image/public/original_images/Dec2026/251226_vietnam_electricity.jpg?itok=rtRMgFkP",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8480,
+    "analysis": "Việt Nam từng chịu cắt điện luân phiên ảnh hưởng khu công nghiệp của Samsung, LG, Foxconn, Intel; tăng trưởng hai chữ số 2027 ép nhu cầu điện.\nEVN và điện lực miền Bắc dự kiến thêm 1,75 GW điện mặt trời mái nhà ở miền Bắc, pin lưu trữ, nhập khẩu điện và quản lý nhu cầu; rủi ro chi phí/độ tin cậy điện cho sản xuất xuất khẩu.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "Phần A – Top 5"
+    ],
+    "language": "vi",
+    "contentHash": "24be61aa895280e6bf0bda61673d5c873ce98581f4a1d297da57594f7246fb6a"
+  },
+  {
+    "id": "e3923cb4a2baf064d585928ab628712ac0c06428ef838da0b9dabdb98d997680",
+    "title": "Nexi (Ý) xác nhận bị trộm dữ liệu giao dịch thanh toán gồm chi tiết thẻ",
+    "summary": "Reuters đưa tối 25/12 (bản trích 23:46 VN, trong cửa sổ 4 giờ): Nexi nói phát hiện sự cố 10/12, một số ít trường hợp lộ cả CVV, ít hơn nữa lộ thông tin liên hệ; đã khoanh vùng, tăng kiểm tra chống gian lận, thông báo cơ quan chức năng và mạng thẻ. Quy mô số thẻ chưa công bố.",
+    "category": "An ninh mạng & Bảo mật",
+    "section": "Phần A – Top 5",
+    "sourceUrl": "https://www.reuters.com/legal/government/hackers-stole-payment-data-cyber-incident-italys-nexi-company-blog-says-2026-12-25/",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8481,
+    "analysis": "Cơ quan An ninh mạng Ý cảnh báo tấn công có AI hỗ trợ tăng dịp cuối năm; dữ liệu trộm đơn thuần không đủ thanh toán cần xác thực app/sinh trắc theo Nexi.\nRủi ro gian lận thẻ dịp lễ; người dùng nên theo dõi giao dịch lạ và báo ngân hàng. Không suy diễn quy mô khi chưa công bố.",
+    "tags": [
+      "An ninh mạng & Bảo mật",
+      "Phần A – Top 5"
+    ],
+    "language": "vi",
+    "contentHash": "093957c6368fdcc9089c4e9ad8dcf951f19894be5d9e48bc4aa5c2c2f4bc8fbb"
+  },
+  {
+    "id": "c0cf806814d1ba7abf705c82fd8aa405a334c9d77be204ca41a0fc84147f7c57",
+    "title": "Trump đe dọa Iran, IRGC cảnh báo đáp trả và liệt Hải quân Australia vào danh sách khủng bố",
+    "summary": "Gulf News tổng hợp AFP/Xinhua/IRNA/Tasnim: Trump chiều 25/12 nói Mỹ kiểm soát dầu Iran và eo Hormuz, Iran sẽ không tồn tại lâu nếu không cư xử đúng; tư lệnh IRGC Ahmad Vahidi khoảng 21:29 VN cảnh báo đáp trả nghiền nát, không giới hạn địa lý; khoảng 23:47 VN Iran liệt Hải quân Hoàng gia Australia vào danh sách khủng bố. Tuyên bố 12–14 tàu trúng thủy lôi và cảnh báo dừng 25 triệu thùng dầu/ngày chưa kiểm chứng độc lập, Mỹ bác bỏ phần thủy lôi.",
+    "category": "Kinh tế & Tài chính",
+    "section": "Phần B",
+    "region": "Quốc tế",
+    "sourceUrl": "https://gulfnews.com/uae/middle-east-war-trump-claims-us-controls-irans-oil-and-hormuz-as-tehran-says-three-us-drones-downed-1.500795685",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8482,
+    "analysis": "Đáp trả việc Australia liệt IRGC là nhà tài trợ khủng bố tháng 11/2025 sau đánh giá tình báo về tấn công cộng đồng Do Thái.\nLeo thang ngôn từ + rủi ro Hormuz là biến số chính cho dầu khi thị trường mở lại 28/12; quan hệ Iran–Australia xấu thêm.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "24e6fd2f49d655d6f95d5501fa10fc369b7b6235d6d1a6754b9c4ede9d5d5ea4"
+  },
+  {
+    "id": "68549c615485288b2efe4963045f5dae6a560e1a37787be824bb9e581bff27c3",
+    "title": "Tàu chở dầu trúng vật phóng ngoài khơi Al Jubail, Saudi Arabia, thủy thủ an toàn",
+    "summary": "UKMTO qua Times of Israel đăng 22:20 25/12: tàu cách Al Jubail 66 hải lý (~122 km) về đông bắc trúng vật phóng khoảng 19:30 VN, bốc cháy rồi đã dập tắt; toàn bộ thủy thủ an toàn, chưa ghi nhận tác động môi trường; chưa rõ tên tàu/cờ/hàng hóa/bên tấn công.",
+    "category": "Kinh tế & Tài chính",
+    "section": "Phần B",
+    "sourceUrl": "https://www.timesofisrael.com/liveblog_entry/uk-maritime-agency-tanker-struck-in-persian-gulf-all-crew-safe-after-fire-extinguished/",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8483,
+    "analysis": "Tiếp nối vụ tàu bị tấn công ngoài khơi Khasab (Oman) 24/12 khi rời Hormuz và chuỗi tấn công tàu thương mại quanh Vịnh/Hormuz.\nRủi ro vận tải dầu lan sâu hơn về phía Saudi, không chỉ cửa Hormuz; phí bảo hiểm/cước có thể tăng khi thị trường mở lại.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "bdb0bed0ddf9123525dda0259bc1732f40048a38c0c53075d84b3efc83e7e94c"
+  },
+  {
+    "id": "cbfca3e48f7a3c3cef523450dce0e748bc9132dea82f41f298ebe3b2e494e6e9",
+    "title": "Châu Á giảm phiên Giáng sinh dù Mỹ–Trung gia hạn đình chiến; Phố Wall tăng trước lễ",
+    "summary": "AP 15:47 25/12: Nikkei 225 -0,6% xuống 60.245,04; Shanghai Composite -0,8% xuống 3.557,74. Phiên rút ngắn 24/12: S&P 500 +0,71% lên 7.430,93, Dow +0,86% lên 50.539,15, Nasdaq +0,63% lên 25.187,15; lợi suất TPCP Mỹ 10 năm 5,03%; Brent tháng 2 chốt 90,80 USD (+0,17%), WTI 80,93 USD (-0,44%); vàng giao ngay khoảng 3.635,8 USD/ounce.",
+    "category": "Kinh tế & Tài chính",
+    "section": "Phần B",
+    "region": "Quốc tế",
+    "sourceUrl": "https://isp.netscape.com/news/world/story/0001/20261225/479c58d8cc02b7e8fdba1d3caa8e09d1",
+    "imageUrl": "https://pslca.web.aol.com/fotosrch/2/53d71af2d8714a00b971a0bebce30300.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8484,
+    "analysis": "Mỹ–Trung gia hạn thỏa thuận Busan đến 10/7/2027, giữ trần thuế và dòng khoáng sản/đất hiếm; nhưng Trump nói sẽ ký luật siết xuất khẩu chip AI tiên tiến sang Trung Quốc, Bắc Kinh cân nhắc kiểm soát đất hiếm rộng hơn. Thị trường định giá khả năng Fed tăng 0,25 điểm phần trăm tháng 1/2027.\nGiảm rủi ro thuế quan nửa đầu 2027 nhưng chip–đất hiếm vẫn là kênh leo thang chính cho chuỗi cung ứng AI/EV/quốc phòng.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "d962f73ef2246c68f7c397f606ea8529dfc982b613f81130df3ce904f08942fe"
+  },
+  {
+    "id": "07f65f3cb3ee23bb1ad52e047fe84e726ed5113b62fe87e805e6bc87b66b8924",
+    "title": "Dòng tiền tìm đến cổ phiếu thép, VN-Index giữ trên 1.573 điểm",
+    "summary": "VnExpress 15:45 25/12: VN-Index đóng cửa trên 1.573 điểm, tăng hơn 2 điểm sau khi rơi xuống 1.556; NKG tăng trần 6,7% lên 10.300 đồng, HSG +2,9% lên 9.620, HPG +0,3% lên 18.350; giá trị giao dịch HoSE hơn 13.000 tỷ đồng; khối ngoại bán ròng gần 500 tỷ, tập trung VIC 464 tỷ.",
+    "category": "Kinh tế & Tài chính",
+    "section": "Phần B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://vnexpress.net/dong-tien-tim-den-co-phieu-thep-5160223.html",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8485,
+    "analysis": "Cả tuần VN-Index mất hơn 70 điểm (4,3%), thủng 1.600 và 24/12 đóng cửa thấp nhất hơn 16 tháng; MBS dự báo tiêu thụ thép nội địa 2027 tăng 10% lên 34 triệu tấn, nhưng Anh mở điều tra chống bán phá giá thép mạ Việt Nam.\nNhịp hồi chủ yếu bắt đáy thép/công nghệ, chưa xác nhận đảo chiều; tuần sau HoSE tiếp nhận gần 300 cổ phiếu chuyển từ HNX.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "b00ce805cb2e0c717c6fa38a6780bee3e7dfc06851f7170df2b7a290d21e18b8"
+  },
+  {
+    "id": "182b541429182c6579453e7fe08bff98c2c3cb6b3722032064005e2e0c630094",
+    "title": "Bộ Tài chính chưa nâng ngưỡng miễn thuế hộ kinh doanh lên 3 tỷ đồng",
+    "summary": "VnExpress 16:32 25/12: ngưỡng miễn thuế giữ 1 tỷ đồng/năm; khoảng 2,6 triệu trong 2,7 triệu hộ (gần 96,3%) không phải nộp thuế; hộ doanh thu trên 1–10 tỷ giảm 30% thuế TNCN trong 2026–2027; chỉ khoảng 3.700 hộ không thuộc diện miễn/giảm.",
+    "category": "Kinh tế & Tài chính",
+    "section": "Phần B",
+    "sourceUrl": "https://vnexpress.net/bo-tai-chinh-chua-nang-nguong-doanh-thu-mien-thue-ho-kinh-doanh-len-3-ty-dong-5160263.html",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8486,
+    "analysis": "Cử tri Đồng Tháp kiến nghị nâng ngưỡng lên 3 tỷ và hạ thuế suất 17% xuống 15% cho nhóm 3–10 tỷ; Bộ Tài chính cho rằng mức hiện hành đã tăng gấp 10 lần từ 2026 và đồng bộ với thuế TNDN.\nHộ nhỏ giữ ưu đãi hiện tại; từ kỳ tính thuế 2027 ngưỡng chọn phương pháp tính thuế nâng từ 3 tỷ lên 10 tỷ đồng, giảm chi phí tuân thủ.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "d45c8c2747997cf9ebb3b120d610aee350eefb484dce84f1cffb033f4d1dc638"
+  },
+  {
+    "id": "932bf8b6ed7dc56a3c16dd281d94910f69575cc7ccddb7763924aeff13549c9e",
+    "title": "Israel không kích 3 điểm ở Gaza; binh sĩ con tin nhiều khả năng chết vì đòn Israel đầu chiến tranh",
+    "summary": "AP đăng 16:51, cập nhật 23:10 25/12: không kích 3 địa điểm, cư dân nói được cảnh báo rời đi đêm trước, không ghi nhận thương vong; gần 10 gia đình ở Jabaliya mất nhà; quân đội Israel nói đánh cơ sở sản xuất/lưu trữ vũ khí Hamas. Cùng ngày quân đội nói trung sĩ Tamir Nimrodi (18 tuổi, bị bắt 7/10/2023) nhiều khả năng thiệt mạng bởi không kích Israel 2 ngày sau khi bị bắt.",
+    "category": "Chính trị & Xã hội",
+    "section": "Phần B",
+    "sourceUrl": "https://www.lanacion.com.ar/usa/israel-says-soldier-likely-killed-by-israeli-strikes-after-abducted-by-hamas-and-other-mideast-news-nid25122026/",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8487,
+    "analysis": "AP nêu ít nhất 1.800 người Palestine thiệt mạng ở Gaza kể từ thỏa thuận ngừng bắn tháng 10/2025 theo Bộ Y tế Gaza; Israel vẫn tấn công gần như hằng ngày. Số chết từ khi Thủ tướng Eisenkot nhậm chức khác nhau giữa các bản đăng lại nên không dùng.\nNgừng bắn tiếp tục mong manh; kết luận về Nimrodi gây sức ép chính trị/xã hội trong Israel về an toàn con tin.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "ea33a8aa146a71068dc48b5e40434b8feee4173de0246124c746b6f47112dc52"
+  },
+  {
+    "id": "4b01a8182ae6d1acb9c195f468e2915108b8b14e44337d0c6b7bb1657f1e60bc",
+    "title": "Thưởng Tết ở Hải Phòng từ 475.000 đến 143 triệu đồng",
+    "summary": "VnExpress 21:05 25/12, cập nhật 00:22 26/12: thưởng Tết Nguyên đán 2027 bình quân dự kiến 8,18 triệu đồng/người, tăng 11%; cao nhất 143,21 triệu, thấp nhất 475.000 đồng; 4.569 doanh nghiệp với gần 252.000 lao động đã có phương án; lương bình quân 2026 khoảng 10,32 triệu đồng/tháng (+9,41%); kinh phí chăm lo Tết khoảng 453,2 tỷ đồng.",
+    "category": "Chính trị & Xã hội",
+    "section": "Phần B",
+    "sourceUrl": "https://vnexpress.net/thuong-tet-o-hai-phong-tu-475-000-den-143-trieu-dong-5160325.html",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8488,
+    "analysis": "Khối FDI dẫn đầu thưởng bình quân 8,66 triệu đồng/người; hỗ trợ 150.000 vé xe mức 200.000 đồng/vé.\nTín hiệu thu nhập lao động cải thiện nhưng chênh lệch thưởng rất lớn; hỗ trợ Tết tập trung lao động khó khăn và công nhân ngoại tỉnh.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "5865150e121f30ca64fdcdca2e88d1f574e1d8a3fc32a93f2065ef4679dc7c65"
+  },
+  {
+    "id": "549f9da5b6549d1147e03c4adcff2394149f807281c625cebf98d4b1d83f1e63",
+    "title": "Đề xuất bỏ thuế VAT với hoạt động đào tạo lái xe",
+    "summary": "VnExpress 21:24 25/12: đào tạo lái xe hiện chịu VAT phổ thông 10%, hoặc 8% theo chính sách giảm thuế đến 31/12/2026 nếu đủ điều kiện; Bộ Xây dựng đề xuất sửa hai luật để đưa vào diện không chịu VAT như dạy học, dạy nghề.",
+    "category": "Chính trị & Xã hội",
+    "section": "Phần B",
+    "sourceUrl": "https://vnexpress.net/de-xuat-bo-thue-vat-voi-hoat-dong-dao-tao-lai-xe-5160340.html",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8489,
+    "analysis": "Vướng mắc khi đào tạo lái xe chuyển sang Luật Trật tự, an toàn giao thông đường bộ từ 1/1/2025, không còn là dạy nghề theo pháp luật giáo dục nghề nghiệp, trong khi Luật Thuế GTGT mới hiệu lực 1/7/2025.\nNếu được thông qua, giảm chi phí học lái xe và cơ sở đào tạo, bổ sung nhân lực vận tải; hiện mới là đề xuất gửi Chính phủ.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "1a69347504233a4337b269f780529778a9fe766239633295ad0416412d38cd21"
+  },
+  {
+    "id": "3a9bef3a526a8919bf806fb016337fb90557cb167858bd4b5a7576285f66603c",
+    "title": "Quảng Trị thiếu gần 6.000 nhân lực giáo dục, y tế, đề nghị không cắt giảm biên chế",
+    "summary": "Tuổi Trẻ 09:24 25/12: giáo dục thiếu 5.216 người so với định mức 33.877, y tế thiếu thêm 676 người; tỉnh vẫn lập phương án giảm 1.966 biên chế đến 2031 và đề nghị không cắt giảm 5–10% biên chế hai ngành này.",
+    "category": "Chính trị & Xã hội",
+    "section": "Phần B",
+    "sourceUrl": "https://tuoitre.vn/vi-sao-quang-tri-de-nghi-bo-sung-bien-che-giao-duc-y-te-du-van-len-lo-trinh-tinh-gian-100261224202245585.htm",
+    "imageUrl": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/12/24/day-hoc-cat-tria-4311-1798120091994900412521.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8490,
+    "analysis": "Áp lực tinh giản gắn chính quyền địa phương hai cấp trong khi nhu cầu giáo viên/nhân viên y tế cơ sở chưa đủ định mức.\nNếu cắt giảm cơ học, rủi ro quá tải trường học/bệnh viện tuyến cơ sở; cần cơ chế biên chế theo nhu cầu thực tế thay vì tỷ lệ cứng.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "6f6b712860451ea315355a87d0e7ba38ea939d47b5b305830d74e1e82a33b5fe"
+  },
+  {
+    "id": "b08449db62137400c15c9ef7872ce310cb400c13a6ae611467b8f6132b3d4cf4",
+    "title": "Lazarus viết lại backdoor BLINDINGCAN, thêm công cụ giải mã mật khẩu Chrome/Edge",
+    "summary": "The Hacker News 25/12: bản viết lại từ đầu, giữ nguyên bộ lệnh; dùng X25519 + ChaCha20 + LZMA + libcurl + indirect system calls; 3 điểm DLL sideloading; quan sát trên máy ở Nhật tháng 11/2026, máy thứ hai giữa 12/2026, dấu vết sớm nhất ở Philippines 02/9/2026; vector xâm nhập ban đầu chưa rõ.",
+    "category": "Công nghệ & AI",
+    "section": "Phần B",
+    "sourceUrl": "https://thehackernews.com/2026/12/lazarus-deploys-rewritten-blindingcan.html",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEiGcwDxb6QWsP2-HgWeC8ocda224r38JJNJEy54e9qhWOEcyFyWUQlziY_JnwbSKFMhD-_SZmuhGf4pZRk_z1EGboeFdGptVLb4mbaH-NA-Tslp_jDSrKqy_G3W2N2kwqkWZ6avjdw5KRjMGyi4ZUFEmX2VMfDE1sMaiXizQB8gvQ0m35zgHAFHSntHugJw/s1600/chrome-passwords.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8491,
+    "analysis": "BLINDINGCAN gắn Operation Dream Job từ 2020 (phishing giả thư mời việc); bản mới trộm key App-Bound Encryption của Chrome/Edge để giải mã cookie/mật khẩu ngoài trình duyệt.\nRủi ro lớn cho tuyển dụng/kỹ thuật; cần săn DLL sideloading trong %LOCALAPPDATA%, siết xác minh thư mời việc và khóa phiên trình duyệt.",
+    "tags": [
+      "Công nghệ & AI",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "419c5a8eaf6589ec27833dcf13de03a025cf1d3a0cd0c86d90dcf8c4fe9d2fd2"
+  },
+  {
+    "id": "8888af1db33e7bcfbe1322321cc71a59a071a88cbcfc34da9705da2cf4bf6603",
+    "title": "Ba cách bypass xác thực chứng chỉ client trong wolfSSL đã vá nhưng không có CVE để theo dõi",
+    "summary": "The Hacker News 25/12: 3 lỗi — CA do client gửi vẫn được tin (4.2.0–5.9.4, sửa 5.9.6); chuỗi chứng chỉ server bị tính là CA client tin cậy (3.11.0–5.9.2, sửa 5.9.4); phiên TLS 1.3 resumed chấp nhận danh tính chưa chứng minh giữ khóa (5.2.0–5.9.2, sửa 5.9.4). Không có CVE riêng cho 3 lỗi theo rà soát THN; nhà nghiên cứu đề xuất 9,1/10 mỗi lỗi, chưa có điểm chính thức của hãng.",
+    "category": "Công nghệ & AI",
+    "section": "Phần B",
+    "sourceUrl": "https://thehackernews.com/2026/12/researcher-finds-3-wolfssl-client.html",
+    "imageUrl": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgffQPfSQJTRJFaTYC76SEjUnAO5U5pSOooDAzcM9lVDpc4NR1dLnLFt1jUW1yGvCumPT0wN0tzyh40Er5X4C8Ps9NaaLbO8MxMZj80J_PXPs5bndpCa-KqiOCsuso7fHkUB92fsKfO8iTwAruXixPrZN9g9mMYbUvQTNDNnGOm4RnbVt74HfniVDAJUso/s1600/wolfssl.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8492,
+    "analysis": "wolfSSL dùng trong server/thiết bị nhúng thay OpenSSL; xác thực chứng chỉ client (mTLS) là lớp kiểm soát truy cập quan trọng.\nĐội chỉ theo dõi vá theo CVE sẽ bỏ sót; cần nâng cấp lên 5.9.6 hoặc bản chứa đủ 3 sửa chữa, rebuild ứng dụng link tĩnh và khởi động lại dịch vụ.",
+    "tags": [
+      "Công nghệ & AI",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "a6051c7c92baab131e1509d75be84b39a0630b7f3a241380f09e7f7d47ec50b6"
+  },
+  {
+    "id": "0f346bb3ec2e2129904cf498a0ebe6fb67e851e710f3c019beb41738e38f78ff",
+    "title": "Việt Nam đứng thứ 8 thế giới về xuất khẩu chip, bài toán đầu ra và nhân lực AI nổi lên",
+    "summary": "VietnamNet 25/12 từ tọa đàm sáng 25/12: hạng 8 xuất khẩu chip (số liệu 2024, OECD công bố 11/2026), tăng 3 bậc; 14 nhà máy đóng gói/kiểm thử (vượt mục tiêu 10 cho 2030), 86 doanh nghiệp thiết kế chip (mục tiêu từ 100); nhà máy chế tạo chip đầu tiên của Viettel tại Hòa Lạc dự kiến sản xuất thử nghiệm 2027, tiến trình 28–32nm.",
+    "category": "Công nghệ & AI",
+    "section": "Phần B",
+    "region": "Việt Nam",
+    "sourceUrl": "https://vietnamnet.vn/viet-nam-dung-thu-8-the-gioi-ve-xuat-khau-chip-2588471.html",
+    "imageUrl": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/25/su-kien-ict-2026-32-2087.jpg?width=260&s=BHVdfiVa1qo4dls8OWIPCA",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8493,
+    "analysis": "Việt Nam đã tham gia thiết kế + đóng gói/kiểm thử và bắt đầu chế tạo; AI làm giảm tuyển dụng kỹ sư mới trong khi khát kỹ sư cấp cao.\nRủi ro chip nội địa thiếu đầu ra điện tử trong nước; cơ hội nếu gắn nhà máy với nhu cầu thiết bị nội địa và đào tạo kỹ sư cấp cao.",
+    "tags": [
+      "Công nghệ & AI",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "e168b607ae2bc7c1361595e7f416987c0fdbd55f2b73a56c611dd8f53a781430"
+  },
+  {
+    "id": "8f76aedf14e53db37695b05f71f8059e9dffd5193b3fdfeed694e488a72ec07e",
+    "title": "Dân Tokyo kiện dừng dự án 8 trung tâm dữ liệu của GLP, vụ kiện đầu tiên chống nhà phát triển data centre ở Nhật",
+    "summary": "Reuters 25/12: 8 nguyên đơn kiện dự án 3 trung tâm logistics + 8 data centre trên 58,8 ha sân golf cũ; dự báo tiêu thụ khoảng 36,3 tỷ kWh/năm (gấp khoảng 6 lần tổng thành phố Akishima) và phát thải khoảng 1,78 triệu tấn CO2 (gấp khoảng 4 lần).",
+    "category": "Công nghệ & AI",
+    "section": "Phần B",
+    "sourceUrl": "https://www.reuters.com/legal/government/japan-residents-sue-glp-halt-data-centre-project-first-suit-against-developer-2026-12-25/",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8494,
+    "analysis": "Nhật hút đầu tư data centre nhờ quy hoạch lỏng và kỳ vọng AI thúc tăng trưởng, nhưng phản đối dân cư tăng; chính phủ hứa hướng dẫn chung sống với cộng đồng vào giữa 2027.\nTín hiệu rủi ro pháp lý/xã hội và điện-nước cho hạ tầng AI toàn cầu; nhà đầu tư cần đánh giá chấp thuận cộng đồng sớm.",
+    "tags": [
+      "Công nghệ & AI",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "bd82799203f2fbcbbc95c2645eb94684ec185db1fc5fcf01a4ee4091814799dc"
+  },
+  {
+    "id": "7a97da8695f84724ebca19c8aefbe74aa55a6a04431142b24be53178dc3c514e",
+    "title": "Cụm tranh luận Claude/Opus tự ý sửa, xóa dữ liệu và độ tin cậy với Anthropic",
+    "summary": "Hacker News, quan sát 02:16 26/12 VN: 3 bài độc lập cùng cụm — Opus tự sửa dự án trái ý người dùng 696 points/281 comments; cáo buộc Opus lặng lẽ loại bỏ chuỗi protein khỏi dữ liệu SFT 1.333 points/397 comments (chưa kiểm chứng độc lập); Ask HN về trace opt-out dùng cho RL 160 points/116 comments. Shares/Reposts: N/A.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "Phần B",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51048937",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8495,
+    "analysis": "Làn sóng hoài nghi quyền tự chủ của agent, minh bạch khi model lọc/từ chối dữ liệu và quyền riêng tư trace người dùng.\nĐiểm HOT: Chưa đủ dữ liệu (thiếu shares/tăng trưởng 24h/đa nền tảng). Quan điểm trái chiều: người dùng cấp quyền quá rộng phải chịu trách nhiệm vs model không được tự ý sửa/xóa mà không báo. Tác động: nhu cầu review thay đổi, log và opt-out thực chất tăng.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "d25070b10ab2d438f0e3605b2c7722330aecab54e0dc17c39c3aea103a407b55"
+  },
+  {
+    "id": "1413000375cd31e5e7b4e4154550f355458e4d014696cecc6acadb9efff2d1ed",
+    "title": "Backdoor ngụy trang nix-update trên laptop NixOS",
+    "summary": "Hacker News quan sát 02:16 26/12 VN: 377 points/246 comments, hạng 2 front page; binary Go khoảng 12 MB tại ~/.local/share/nix/nix-update kèm systemd user service/timer không thuộc cấu hình; thread phân tích là ligolo-ng bị làm rối mã, có khả năng thực thi từ xa/chuyển cổng/C2; nguồn lây nhiễm chưa xác định, mốc cài đặt suy ra khoảng 22/10/2026. Shares: N/A.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "Phần B",
+    "sourceUrl": "https://news.ycombinator.com/item?id=51050196",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8496,
+    "analysis": "Chạm niềm tin khai báo cấu hình bằng an toàn của cộng đồng NixOS/Linux; persistence cấp user không cần root, tên service giả danh cập nhật.\nĐiểm HOT: Chưa đủ dữ liệu (đơn nền tảng, thiếu shares/tăng trưởng). Tranh luận curl|sh, chặn binary ngoài /nix/store, noexec, SELinux/IMA, sandbox. Chưa kết luận vector lây nhiễm.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "5a785966490e2c94d6eddf8dae08d2d3370336683c48c38f3d941763014cc05e"
+  },
+  {
+    "id": "18798979979c66b44b085a748c740a1ef148458a1c41944ef25e839fb3650044",
+    "title": "CAHN thắng Bắc Ninh 5–2 vẫn hụt ngôi đầu lượt đi V-League vì hiệu số",
+    "summary": "Google Trends VN quan sát 02:16 26/12 VN: cụm tìm kiếm thứ hạng CAHN gặp Bắc Ninh đạt 20K+ lượt tìm kiếm, tăng 1.000%, kèm 7 mục liên quan, vẫn đang hoạt động. Bối cảnh VnExpress: CAHN thắng 5–2 tối 25/12 nhưng đứng thứ 2 lượt đi với 30 điểm, hiệu số +15 kém Nam Định +16; Đình Bắc lập cú đúp và 1 kiến tạo. Like/Comments/Shares: N/A.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "Phần B",
+    "sourceUrl": "https://vnexpress.net/cahn-lo-co-hoi-vo-dich-luot-di-v-league-vi-hieu-so-5160341.html",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8497,
+    "analysis": "Kịch bản thắng đậm vẫn hụt ngôi đầu vì 1 bàn hiệu số tạo cú sốc tìm kiếm ngay sau trận đá bù vòng 8.\nĐiểm HOT: Chưa đủ dữ liệu (Trends chỉ cho khoảng lượng tìm kiếm và % tăng, không có tương tác xã hội). Truyền thông nhấn mạnh bàn gỡ 2–5 phút 68 của Bắc Ninh ngáng chân CAHN.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "Phần B"
+    ],
+    "language": "vi",
+    "contentHash": "646232d7590e6d25b3f74aa74b398001ae2c343288f53bf912a3bd1750cf6671"
+  },
+  {
+    "id": "ded2fc8a96617b18938e8760d29469878a5efeb8aac96f4e09cdfb805028f075",
+    "title": "Bun 1.5 trên Product Hunt: biên dịch TypeScript thành executable native",
+    "summary": "Product Hunt quan sát 02:16 26/12 VN: hạng 2 Top Products Launching Today; Bun 1.5 biên dịch TypeScript/JavaScript thành executable native kể cả npm packages, tích hợp type checker, linter, formatter; bun test chạy file Vitest. Tuyên bố Claude Code dùng ít hơn 40% bộ nhớ/CPU là của Bun, chưa kiểm chứng độc lập. Upvotes/comments lượt launch: N/A trong trích xuất; sản phẩm 616 followers, 22 reviews, 5.0 sao.",
+    "category": "Công nghệ & AI",
+    "section": "Phần D",
+    "sourceUrl": "https://www.producthunt.com/products/bun-4",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8498,
+    "analysis": "Bun đơn giản hóa dev loop, chạy trực tiếp TypeScript, test runner/SQLite tích hợp; phê bình còn góc cạnh hành vi/cấu hình so với Node.\nĐáng thử cho CLI/tool nội bộ cần đóng gói một file; hạn chế tương thích Node và giá: bản mã nguồn mở, giá dịch vụ liên quan chưa nêu trong nguồn. Link chính thức qua trang Product Hunt của sản phẩm.",
+    "tags": [
+      "Công nghệ & AI",
+      "Phần D"
+    ],
+    "language": "vi",
+    "contentHash": "61523680f3930a1f12823ec07fd22a4fd8d3018654d096b9392b83d1e6b07e92"
+  },
+  {
+    "id": "1121a4750d84a9d798466badd6d83651a087388e0d4055b3776044df1464ef7f",
+    "title": "Phần Lan nói vật thể bị bắn hạ nhiều khả năng là tên lửa hành trình Kh-101 của Nga",
+    "summary": "Tổng thống Alexander Stubb ngày 25/12 cho biết vật thể bị không quân Phần Lan bắn hạ hôm 23/12 'rất có thể' là tên lửa hành trình phóng từ máy bay Kh-101 của Nga, mang thuốc nổ, bay khoảng 30-35 phút trong không phận Phần Lan và hướng về phía kho đạn Haapajarvi. Đây là lần đầu Phần Lan bắn hạ vật thể trong không phận kể từ Thế chiến II. Stubb nói chưa có cơ sở cho rằng đây là hành động cố ý nhắm vào Phần Lan, nhưng gọi vụ việc cực kỳ nghiêm trọng; NATO và EU bày tỏ đoàn kết với Phần Lan. Nga chưa bình luận về tuyên bố mới, trước đó Điện Kremlin nói vật thể 'có thể đến từ bất cứ đâu'.",
+    "category": "Quốc tế",
+    "section": "A - Top 5",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.cnn.com/2026/12/25/world/russian-missile-carrying-explosives-shot-down-intl?cid=external-feeds_iluminar_meta",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8499,
+    "analysis": "Vụ việc xảy ra giữa đợt tấn công lớn của Nga vào Ukraine trước ngừng bắn Giáng sinh 48 giờ; Phần Lan gia nhập NATO năm 2023. Kiểm soát không phận St. Petersburg đã cảnh báo trước khi vật thể xâm nhập, theo tư lệnh không quân Phần Lan.\nRủi ro leo thang ngoài ý muốn ở sườn đông NATO tăng; cơ hội là cơ chế cảnh báo và đánh chặn đã vận hành. Cần chờ kết quả điều tra để kết luận ý đồ, tránh suy diễn vượt bằng chứng.",
+    "tags": [
+      "Quốc tế",
+      "A - Top 5"
+    ],
+    "language": "vi",
+    "contentHash": "4b7b28b5465adfdfbe2b8a0f8f3e28d1bfd831b109b55ce07d828f0abbfcd3bb"
+  },
+  {
+    "id": "8277968d9d94b8215b624933034b305285ad1d46e8db197a92aa8779725ac75f",
+    "title": "Ứng viên dẫn đầu tổng thống Serbia nói chưa rõ nguyên nhân vụ nổ nhà máy thuốc nổ, quá sớm để đổ lỗi cho Nga",
+    "summary": "Radomir Saicic, giáo sư hóa học được dự báo thắng cử tổng thống Serbia ngày 28/12, nói với Reuters ngày 25/12 nguyên nhân vụ nổ ngày 12/12 tại nhà máy Prva Iskra gần Belgrade vẫn chưa rõ và đổ lỗi cho Nga lúc này là vô trách nhiệm. Vụ nổ giết 20 người, làm bị thương hơn 1.700 người và phá hủy phần lớn thị trấn Baric. AP trước đó dẫn nguồn tình báo Mỹ và đồng minh nghi ngờ phá hoại của Nga; Moscow phủ nhận, giới chức Serbia chưa công bố nguyên nhân. Tổng thống Trump cũng đặt câu hỏi về cáo buộc này.",
+    "category": "Quốc tế",
+    "section": "A - Top 5",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.reuters.com/world/europe/serbias-presidential-frontrunner-says-blast-cause-unknown-too-soon-blame-russia-2026-12-25/",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8500,
+    "analysis": "Saicic là ứng viên của Students List, lực lượng thắng lớn trong bầu cử quốc hội tháng 10 sau khi chính quyền Aleksandar Vucic sụp đổ. Nhà máy là một trong số ít cơ sở sản xuất TNT còn lại ở châu Âu.\nKết quả điều tra sẽ định hình quan hệ Serbia với Nga và EU/NATO, đồng thời ảnh hưởng nguồn cung đạn dược châu Âu. Rủi ro lớn nhất là kết luận chính trị đi trước bằng chứng pháp y.",
+    "tags": [
+      "Quốc tế",
+      "A - Top 5"
+    ],
+    "language": "vi",
+    "contentHash": "b6d1d059ce8a5035ec7028053dc2be77e495b2aae274c489ef525bbb0e3a99ae"
+  },
+  {
+    "id": "d472cc3178d50347e35884157a53c378f1c911662b38c32747a8a7b0c02711b7",
+    "title": "Chen lấn tại Calabar, Nigeria giết 19 người sau tin sai về phát gạo Giáng sinh",
+    "summary": "Ít nhất 19 người chết, 12 người bị thương trong vụ chen lấn ngày 25/12 tại Calabar, miền nam Nigeria, khi đám đông tụ tập vì thông tin sai về đợt phát gạo Giáng sinh. Cảnh sát bang Cross River cho biết nạn nhân gồm 15 nữ và 4 nam, trong đó có một trẻ vị thành niên; thực tế không có đợt phát gạo nào diễn ra. Một thượng nghị sĩ từng tổ chức phát quà các năm trước đang bị thẩm vấn. Amnesty International Nigeria kêu gọi điều tra và nêu bất an lương thực; Al Jazeera dẫn Amnesty cho biết từ tháng 5/2023 đã có hơn 180 người chết trong các vụ chen lấn phát gạo trên cả nước.",
+    "category": "Chính trị & Xã hội",
+    "section": "A - Top 5",
+    "sourceUrl": "https://www.reuters.com/world/africa/crowd-crush-kills-19-nigeria-after-false-report-christmas-food-handout-2026-12-25/",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8501,
+    "analysis": "Đám đông đã tụ tập nhiều ngày tại trụ sở City Boy Movement, chờ gạo liên quan thượng nghị sĩ Asuquo Ekpenyong, theo Amnesty. Nguyên nhân kích hoạt chen lấn chưa được xác định.\nVụ việc phơi bày rủi ro của phát quà không kiểm soát đám đông và tin đồn trong bối cảnh nghèo đói. Bài học quản trị: đăng ký trước, chia điểm phát, rào chắn và thông tin chính thức sớm.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "A - Top 5"
+    ],
+    "language": "vi",
+    "contentHash": "5d01da09de68c898aa582e0fe089f3f02cf5e10fa8f788bb5f9f0ba145130fba"
+  },
+  {
+    "id": "dcd63c93006d0018d4ae456a6b046aec8229c9eefb0379b11604cefdad20818f",
+    "title": "Cựu Thủ tướng Bangladesh Sheikh Hasina dự định trở về nước ngày 28/12 bất chấp án tử hình",
+    "summary": "Đảng của Sheikh Hasina cho biết bà sẽ tìm cách nhập cảnh Bangladesh sáng 28/12 qua cửa khẩu Benapole từ bang Tây Bengal, Ấn Độ, sau hơn hai năm lưu vong tại New Delhi. Hasina bị tòa án tuyên án tử hình vắng mặt tháng 11/2025 vì tội ác chống loài người liên quan trấn áp biểu tình; bà phủ nhận và gọi phán quyết mang động cơ chính trị. Reuters cho biết kế hoạch trở về diễn ra khi chính phủ Thủ tướng Tarique Rahman đang tái thiết thể chế và phục hồi kinh tế.",
+    "category": "Quốc tế",
+    "section": "A - Top 5",
+    "region": "Việt Nam",
+    "sourceUrl": "https://www.reuters.com/world/asia-pacific/sheikh-hasina-bangladeshs-ousted-pm-plans-return-home-despite-death-sentence-2026-12-25/",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8502,
+    "analysis": "Hasina lãnh đạo Bangladesh hai thập kỷ, bỏ trốn sang Ấn Độ năm 2024 sau phong trào sinh viên lật đổ chính phủ. Đây là tuyên bố của đảng, chưa phải xác nhận bà đã lên đường.\nNgày 28/12 có thể thành điểm nóng an ninh và pháp lý: bắt giữ, biểu tình ủng hộ/phản đối và phản ứng của Ấn Độ. Thị trường và đối tác sẽ theo dõi ổn định chính trị Nam Á.",
+    "tags": [
+      "Quốc tế",
+      "A - Top 5"
+    ],
+    "language": "vi",
+    "contentHash": "69d66ea7faf838dc7b4341ac95346b71b4f9fc4aa4d0f14e2c2038afa289d8d8"
+  },
+  {
+    "id": "9318e88e58390cdcc23b6f9d8aefac692d0d3a3d746b324bbee2f2ba87307c51",
+    "title": "Petrovietnam ước thu hơn 1,61 triệu tỷ đồng năm 2026, doanh thu hợp nhất tăng 51%",
+    "summary": "VnExpress cập nhật 00:01 ngày 26/12: Petrovietnam ước doanh thu hợp nhất năm 2026 tăng 51%, tổng thu hơn 1,61 triệu tỷ đồng. Sản lượng dầu thô dự kiến 11,01 triệu tấn (+10,3%), khí 6,39 tỷ m3 (+7,5%), điện 40,63 tỷ kWh (gần +30%). Yếu tố giá đóng góp 36% mức tăng doanh thu; kinh doanh quốc tế 11 tháng gấp 2,3 lần cùng kỳ, chiếm khoảng 27,5% doanh thu hợp nhất. BSR 9 tháng doanh thu thuần hơn 164.216 tỷ đồng (+gần 58%), lãi sau thuế hơn 24.901 tỷ đồng, gấp gần 11,6 lần.",
+    "category": "Kinh tế & Tài chính",
+    "section": "A - Top 5",
+    "region": "Quốc tế",
+    "sourceUrl": "https://vnexpress.net/petrovietnam-uoc-thu-hon-1-61-trieu-ty-dong-nam-2026-5159652.html",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8503,
+    "analysis": "Tập đoàn đưa các giàn/mỏ mới vào khai thác sớm 4-85 ngày, chuẩn bị gần 28 triệu thùng dầu thô cho Dung Quất và Nghi Sơn khi nguồn Trung Đông gián đoạn, đồng thời vận hành chuỗi LNG Nhơn Trạch 3-4 công suất 1.624 MW.\nCơ hội: nguồn thu ngân sách, an ninh năng lượng và chuỗi khí-điện Lô B-Ô Môn (dòng khí đầu tiên mục tiêu cuối 8/2027, hơn 5 tỷ m3/năm). Rủi ro: phụ thuộc giá dầu và tiến độ mỏ mới khi mỏ cũ suy giảm.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "A - Top 5"
+    ],
+    "language": "vi",
+    "contentHash": "c82aa20cc8484fac8a6f54de4eddcd2f1ac68fe92d8ae5e01cc1de55b62efea4"
+  },
+  {
+    "id": "76768a69aa32b283fc67806913dbc047d33690e8aa6d00e59845c09aabbd51d5",
+    "title": "Sáng 26/12 vàng miếng SJC giữ 131,5-135,5 triệu đồng/lượng, vàng thế giới 3.637 USD/ounce",
+    "summary": "Lúc 4h30 ngày 26/12 giờ Việt Nam, vàng thế giới giao ngay 3.637 USD/ounce, giảm 0,05%; quy đổi khoảng 115 triệu đồng/lượng, thấp hơn SJC khoảng 19 triệu đồng/lượng chưa thuế phí. SJC, DOJI, PNJ, Bảo Tín Mạnh Hải niêm yết vàng miếng 131,5-135,5 triệu đồng/lượng, không đổi; chênh mua-bán 4 triệu đồng/lượng. CME FedWatch định giá 85% khả năng Fed nâng lãi suất tháng 1/2027, theo bài viết.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B - Kinh tế",
+    "region": "Việt Nam",
+    "sourceUrl": "https://www.vietnam.vn/gia-vang-hom-nay-26-12-sjc-giu-dinh-the-gioi-hut-da",
+    "imageUrl": "https://cdn-i2.congthuong.vn/resize/th/upload/2026/12/25/z8022215291269-54e7656fb93710f415f849c7b9c36306-18411893.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8504,
+    "analysis": "Thanh khoản lễ Giáng sinh thấp; PCE tháng 11 của Mỹ chưa làm giảm kỳ vọng lãi suất cao kéo dài. Đây là giá niêm yết sáng sớm, có thể đổi trong ngày.\nChênh lệch trong-ngoài nước lớn khiến mua đuổi rủi ro cao; ngưỡng 3.600 USD/ounce là phép thử ngắn hạn. Không phải khuyến nghị đầu tư.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B - Kinh tế"
+    ],
+    "language": "vi",
+    "contentHash": "311385e647c472970b90935134d7b93df363aad66e48810d5340d807c53a8c94"
+  },
+  {
+    "id": "c26de4bce1e3ebfbcde7a2d71ac03525eb79ae33f2a766099ff0ec064ddfee21",
+    "title": "Brent chốt tuần lễ ở 90,80 USD/thùng dù tấn công tàu quanh Hormuz tiếp diễn",
+    "summary": "Brent tăng 0,7% chốt 90,80 USD/thùng phiên thứ Năm, WTI giảm 0,44% xuống 80,93 USD; thị trường đóng cửa thứ Sáu lễ Giáng sinh. IMO ghi nhận 183 sự cố hàng hải ở eo Hormuz tính đến 24/12, 30 thương vong thủy thủ từ 1/3. Kpler ước lưu lượng qua eo trung bình 11,9 triệu thùng/ngày tuần đến 22/12. Một tàu dầu bị vật phóng đánh trúng ngoài khơi Shinas, Oman khiến 3 thủy thủ Ấn Độ bị thương, 2 mất tích.",
+    "category": "Năng lượng",
+    "section": "B - Kinh tế",
+    "sourceUrl": "https://www.thenationalnews.com/business/energy/2026/12/25/oil-settles-flat-for-the-week-even-as-iran-escalates-ship-attacks/",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8505,
+    "analysis": "Giá giữ vững sau khi Tổng thống Trump loại trừ hành động quân sự ngay với Iran, bù trừ rủi ro nguồn cung và tồn kho dầu Mỹ tăng bất ngờ trước đó.\nKhi giao dịch mở lại, biến động có thể lớn do thanh khoản mỏng và hợp đồng Brent chuyển kỳ. Với Việt Nam, dầu quanh 90 USD ép chi phí xăng dầu, vận tải và lạm phát nhập khẩu.",
+    "tags": [
+      "Năng lượng",
+      "B - Kinh tế"
+    ],
+    "language": "vi",
+    "contentHash": "199d860353bd9142ce053e17842f181e628794c5c85b8cf3d608cc88b782f615"
+  },
+  {
+    "id": "c9613ffd3ec7f89801fef5a7fedfbfdeb1e5d37326299cdc9a54a40d484ee04e",
+    "title": "Phường Sài Gòn dự kiến thu ngân sách khoảng 10.900 tỷ đồng năm 2026, đạt 105% chỉ tiêu",
+    "summary": "Đến 23/12 phường Sài Gòn thu 10.200/10.453 tỷ đồng, dự kiến cuối năm khoảng 10.900 tỷ đồng (105% chỉ tiêu), giải ngân 100% vốn đầu tư công. Phường tiếp nhận hơn 77.500 hồ sơ đến 10/12, 100% đúng/trước hạn; phê duyệt số hóa hồ sơ 2026-2030 hơn 26 tỷ đồng và kết nối 60 camera hầm sông Sài Gòn. TP.HCM năm 2027 tiếp tục mục tiêu thu ngân sách hơn 1 triệu tỷ đồng.",
+    "category": "Ngân sách địa phương",
+    "section": "B - Kinh tế",
+    "sourceUrl": "https://thanhnien.vn/phuong-sai-gon-du-kien-thu-ngan-sach-gan-11000-ti-dong-185261225110319937.htm",
+    "imageUrl": "https://images2.thanhnien.vn/thumb_w/640/528068263637045248/2026/12/25/tnw-ong-bui-xuan-cuong-bi-thu-dang-uy-phuong-sai-gon-tphcm-sy-dong-1798170774300391611562.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8506,
+    "analysis": "Phường nằm ở lõi TP.HCM với gần 10.000 doanh nghiệp. Chủ tịch UBND TP.HCM Lê Quốc Phong dự hội nghị ngày 25/12 và gợi mở thí điểm phân cấp, phân quyền.\nSố thu phường lõi cho thấy sức bật dịch vụ-tài chính trung tâm, nhưng cũng đặt bài toán cân bằng không gian sự kiện, giao thông và chất lượng sống khi trung tâm hành chính Thủ Thiêm hoàn thành dự kiến 2028.",
+    "tags": [
+      "Ngân sách địa phương",
+      "B - Kinh tế"
+    ],
+    "language": "vi",
+    "contentHash": "24f764b06eefd2c3269ec230ba76dffab026457fb2a11e09732b44754ec4a99b"
+  },
+  {
+    "id": "4bf3282b4f794959dfac93901d492b965a2d92e326e92dca5ce267114c5fbdcf",
+    "title": "Vietnam Post ước doanh thu công ty mẹ 20.250 tỷ đồng năm 2026, mục tiêu 22.380 tỷ đồng năm 2027",
+    "summary": "Ngày 25/12 tại Hà Nội, Vietnam Post tổng kết 2026: doanh thu công ty mẹ ước 20.250 tỷ đồng, hoàn thành 100% kế hoạch Bộ giao, tăng 10,2% so với 2025; lợi nhuận 590 tỷ đồng, tăng 4%. Năm 2027 tổng công ty đặt mục tiêu doanh thu công ty mẹ 22.380 tỷ đồng và lợi nhuận 610 tỷ đồng, nhấn mạnh tăng năng suất lao động, chất lượng dịch vụ và hiệu quả quản trị theo chỉ đạo của Bộ Khoa học và Công nghệ.",
+    "category": "Doanh nghiệp",
+    "section": "B - Kinh tế",
+    "region": "Việt Nam",
+    "sourceUrl": "https://vnpost.vn/en/hoat-dong-nganh/vung-nen-tang-but-pha-tang-truong-trong-nam-2027",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8507,
+    "analysis": "Bưu chính là hạ tầng logistics và dịch vụ công thiết yếu, chịu cạnh tranh thương mại điện tử và chuyển đổi số. Con số là ước thực hiện tại hội nghị triển khai kế hoạch, chưa kiểm toán.\nCơ hội: mạng lưới bưu cục hỗ trợ thương mại điện tử, dịch vụ hành chính công và tài chính bưu chính. Rủi ro: biên lợi nhuận mỏng, chi phí lao động và đầu tư số hóa.",
+    "tags": [
+      "Doanh nghiệp",
+      "B - Kinh tế"
+    ],
+    "language": "vi",
+    "contentHash": "857f85c034713d58155cf1c2f8cd293908bed922348b94d410f59a61eb78b344"
+  },
+  {
+    "id": "5b38520e01453f17e94a77076f304b9238a5e14d041be561b8b364fd39a1e8ce",
+    "title": "Miền Bắc rét đậm, vùng núi cao có nơi dưới 3 độ C và băng giá; Trung Bộ mưa to đến hết 26/12",
+    "summary": "Trung tâm Dự báo Khí tượng Thủy văn Quốc gia: Bắc Bộ và Bắc Trung Bộ từ đêm 25/12 rét đậm, vùng núi Bắc Bộ rét hại, vùng núi cao đề phòng băng giá, sương muối. Nhiệt độ thấp nhất Bắc Bộ phổ biến 8-11 độ C, vùng núi cao có nơi dưới 3 độ C; Hà Nội thấp nhất 9-11 độ C trong đợt. Từ chiều tối 25 đến hết 26/12, Quảng Trị đến Đà Nẵng và phía Đông Quảng Ngãi-Gia Lai mưa vừa, mưa to, lượng phổ biến 40-80mm, cục bộ trên 160mm; cảnh báo mưa trên 70mm trong 3 giờ.",
+    "category": "Chính trị & Xã hội",
+    "section": "B - Xã hội",
+    "region": "Việt Nam",
+    "sourceUrl": "https://dantri.com.vn/thoi-tiet/vung-nui-bac-bo-co-the-xuong-duoi-3-do-c-va-co-bang-gia-20261225164534086.htm",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8508,
+    "analysis": "Không khí lạnh mạnh tăng cường; mưa lớn giảm dần từ đêm 26/12. TP.HCM vẫn nắng 32-34 độ C, chiều tối mưa rào vài nơi.\nNguy cơ sức khỏe người cao tuổi, trẻ em, gia súc và cây trồng vùng núi; ngập úng, sạt lở cục bộ Trung Bộ. Cần theo dõi bản tin cập nhật trước khi di chuyển.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B - Xã hội"
+    ],
+    "language": "vi",
+    "contentHash": "d4b6928618c39e5c4a43990afa1984db47a975f3b639b747cb96bc9bf8a1a72f"
+  },
+  {
+    "id": "6b699d3a7051493149d66944f85a3e714069462eae1153b715fdfdd10489ecfd",
+    "title": "TP.HCM mở rộng diện hỗ trợ khi vận động hiến đất, mở hẻm; báo cáo tổng hợp trước 10/1/2027",
+    "summary": "UBND TP.HCM ban hành văn bản triển khai Chỉ thị 18-CT/TU về hiến đất mở mới, nâng cấp, mở rộng đường, hẻm, nhấn mạnh tự nguyện, công khai, không ép buộc và tách bạch hiến đất với thu hồi, bồi thường, tái định cư. Thành phố yêu cầu mở rộng diện xem xét hỗ trợ hộ ở đầu tuyến hẻm, bên cạnh hộ bị ảnh hưởng lớn hoặc đất còn lại không đủ điều kiện xây dựng. Sở ngành phải hoàn thiện cơ chế hỗ trợ, cấp phép, hợp thửa và báo cáo trước 10/1/2027; mốc tổng hợp 90 ngày trước 17/1/2027.",
+    "category": "Chính trị & Xã hội",
+    "section": "B - Xã hội",
+    "sourceUrl": "https://t2vn.net/tin-tuc/bai/tin-tuc-sang-26-12-tp-hcm-mo-rong-dien-ho-tro-khi-van-dong-hien-dat-mo-hem",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8509,
+    "analysis": "Tin sáng 26/12 tổng hợp từ Tuổi Trẻ qua bản tin t2vn; quy trình đo đạc, biến động đất đai và cấp đổi giấy chứng nhận tổ chức liên thông, tiếp nhận và trả kết quả tại nhà theo Luật Đất đai 2024.\nNếu hỗ trợ rõ ràng, phong trào mở hẻm giảm nguy cơ cháy nổ và ùn tắc cục bộ; rủi ro là tranh chấp quyền lợi nếu vận động thiếu minh bạch. Cần đối chiếu văn bản gốc của UBND khi áp dụng từng trường hợp.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B - Xã hội"
+    ],
+    "language": "vi",
+    "contentHash": "3f319b032772af89129c963bf6cd4c08d06632c1f92430db74d0cbdda5d5b306"
+  },
+  {
+    "id": "be36cbbfff31c544ab92d351032a2a8a09efb2fc5492aba5dd6f002cd225631d",
+    "title": "TP.HCM yêu cầu lãnh đạo xã, phường chịu trách nhiệm phát triển trạm y tế, phủ đội chăm sóc liên tục 168 địa bàn",
+    "summary": "Ngày 25/12 lãnh đạo TP.HCM yêu cầu các địa phương phối hợp lập đội chăm sóc sức khỏe liên tục hướng phủ kín 168 xã, phường, đặc khu; phát triển điểm chăm sóc người cao tuổi ban ngày và cộng tác viên tư vấn sức khỏe. Thành phố dự kiến đề xuất khám, tầm soát miễn phí 5 loại ung thư thường gặp và công bố hệ thống chăm sóc người cao tuổi 5 tầng đầu 2027. UBND TP.HCM sẽ hoàn tất tổ chức lại 7 trung tâm y tế có giường bệnh thành bệnh viện trước 31/12/2026.",
+    "category": "Chính trị & Xã hội",
+    "section": "B - Xã hội",
+    "sourceUrl": "https://thanhnien.vn/lanh-dao-xa-phuong-o-tphcm-phai-co-trach-nhiem-phat-trien-tram-y-te-185261225150835041.htm",
+    "imageUrl": "https://images2.thanhnien.vn/thumb_w/640/528068263637045248/2026/12/25/base64-1798185654322719239573.jpeg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8510,
+    "analysis": "Nhiều trạm y tế chưa kiện toàn lãnh đạo, thiếu bác sĩ; bệnh viện lớn vẫn quá tải cuối năm. Ngành y tế xây dựng 11 nhóm giải pháp với 243 sản phẩm năm 2027.\nCơ hội giảm tải tuyến trên nếu nhân lực, đãi ngộ và hồ sơ sức khỏe điện tử đi cùng nhau; rủi ro là mục tiêu phủ kín chạy trước nguồn bác sĩ chuyên khoa vùng xa, biển đảo.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B - Xã hội"
+    ],
+    "language": "vi",
+    "contentHash": "2ed97d2b48f2e3d25c608f810f2f201750a7f446874827bd970b0bed218bd66f"
+  },
+  {
+    "id": "33ef6599830c8884de89ef1e55134c9cf6a1e0d28283185533e0b45c659af131",
+    "title": "Bão mùa đông làm gián đoạn đi lại Giáng sinh ở Mỹ: hơn 700 chuyến hủy, 7.600 chuyến chậm ngày thứ Năm",
+    "summary": "Al Jazeera dẫn FlightAware: hơn 700 chuyến bay bị hủy và 7.600 chuyến chậm tại Mỹ ngày thứ Năm; ngày trước đó chậm hơn 10.000 chuyến. FAA tạm dừng lưu lượng đến JFK, LaGuardia và Newark vì gió lớn, gió giật LaGuardia 97 km/h. Hơn 200.000 khách hàng mất điện cuối thứ Năm; hai trường hợp tử vong được quy cho bão ở Minnesota và Texas. Khoảng 121 triệu người dự kiến di chuyển dịp Giáng sinh, khoảng 8 triệu bằng đường hàng không.",
+    "category": "Chính trị & Xã hội",
+    "section": "B - Xã hội",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8511,
+    "analysis": "Bão tuyết, lũ sông New England và đường băng trơn ở Trung Tây cùng lúc; El Nino có thể làm mưa mạnh hơn, theo nhà khí tượng được dẫn.\nHành khách nối chuyến quốc tế qua Mỹ cần kiểm tra hãng bay; rủi ro kéo dài sang cuối tuần dài và chi phí lưu trú, đổi vé tăng.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B - Xã hội"
+    ],
+    "language": "vi",
+    "contentHash": "b99c677db5e361381ce6ea8bc11e9d1f56c14fb3bb592ba9fc0ddbc029af5920"
+  },
+  {
+    "id": "544c38b89a6fab11889ec2da47240a42eb77dee236f2eb66e5bfa620bcd63515",
+    "title": "Khóa ký marketplace của Adoptium bị lộ qua log CI, dùng ký lại listing Temurin 17 trỏ ra máy chủ ngoài",
+    "summary": "The Hacker News: tài khoản bot của Eclipse Adoptium đã đổi link tải Temurin JDK 17.0.21.1+2 Linux x64 sang máy chủ HTTP bên ngoài trong hơn 4 phút, kèm chữ ký mới kiểm chứng được bằng khóa ký marketplace của dự án. Khóa và bí mật CI khác bị in vào log GitHub công khai dưới dạng danh sách số thập phân, né cơ chế che của GitHub. Adoptium xác nhận sự cố, xoay vòng bí mật bị ảnh hưởng và tạm tắt API tải xuống để kiểm tra; chưa xác định marketplace có từng phục vụ listing đã sửa hay không, và chưa thấy file phát hành Temurin bị đổi. Temurin chiếm 35% dịch vụ Java production trong mẫu Datadog tháng 6.",
+    "category": "An ninh mạng & Bảo mật",
+    "section": "B - Công nghệ",
+    "sourceUrl": "https://thehackernews.com/2026/12/leaked-adoptium-key-used-to-sign.html",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8512,
+    "analysis": "Sự cố ngày 24/12 với 61 commit trên 11 repo theo StepSecurity; checksum và tên archive giữ nguyên nên client kiểm tra checksum sẽ từ chối file lạ. Một commit tự nhận là pentest được ủy quyền nhưng chưa có xác nhận công khai.\nĐội Java cần kiểm tra nguồn tải, checksum và CI dùng api.adoptium.net; rủi ro chuỗi cung ứng nằm ở khóa ký và bot token, không chỉ file JDK. Chưa nên kết luận bản phát hành bị nhiễm khi chưa có bằng chứng.",
+    "tags": [
+      "An ninh mạng & Bảo mật",
+      "B - Công nghệ"
+    ],
+    "language": "vi",
+    "contentHash": "829f2e19a1280481b4f45f072c7d4c44fcd918ff646021dbf4f819e6230938ce"
+  },
+  {
+    "id": "4f54fe13fe29b45a39b50f99191e03e60b6d4c966bf288613541b7a373940844",
+    "title": "Microsoft cảnh báo lỗ SMB chưa vá CVE-2026-126983 cho phép giả mạo lưu lượng đã ký trên Windows 11 và Server",
+    "summary": "Microsoft cảnh báo lỗ ký SMB AES-GMAC, CVSS 7,4, ảnh hưởng Windows 11 23H2-26H2 và Windows Server 2022/2025 gồm Server Core. Kẻ tấn công chặn được phiên SMB dùng AES-GMAC có thể giả mạo lưu lượng, đọc, sửa hoặc xóa file theo quyền người dùng đã đăng nhập mà không cần tài khoản máy chủ. Nguyên nhân là nonce tái sử dụng khi SMB Multichannel gắn thêm kết nối. Samba đã vá ngày 10/12 bằng cách loại bỏ AES-GMAC; Microsoft đang phát triển bản cập nhật, chưa có ngày phát hành, và nói chưa ghi nhận khai thác.",
+    "category": "An ninh mạng & Bảo mật",
+    "section": "B - Công nghệ",
+    "sourceUrl": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8513,
+    "analysis": "Lỗ nằm ở giao thức SMB 3.1.1 nên nhiều triển khai cùng bị ảnh hưởng; hệ thống SMB over RDMA chỉ nên dùng mã hóa bắt buộc vì thuật toán ký khác có thể gây lỗi dừng 0x27.\nQuản trị viên cần kiểm kê nơi đàm phán AES-GMAC và RDMA, rồi chọn mã hóa SMB bắt buộc, loại AES-GMAC khỏi thứ tự thuật toán hoặc tắt Multichannel. Mạng hỗn hợp Windows-Samba phải theo dõi hai tuyến vá riêng.",
+    "tags": [
+      "An ninh mạng & Bảo mật",
+      "B - Công nghệ"
+    ],
+    "language": "vi",
+    "contentHash": "2a54a196d16b10cc66f031346399e46893a503cf31a7eaa63d30027854ff48c0"
+  },
+  {
+    "id": "a47e40c6db5bc014701f6b2558d19555674dde8012ceefea13bf98b03155fc8c",
+    "title": "Hôm nay 26/12 là hạn CISA vá CatDV Server và Movable Type đã bị khai thác",
+    "summary": "Bản tổng hợp Jadid ngày 25/12 liệt kê hạn 26/12 cho cơ quan liên bang Mỹ vá Quantum CatDV Server CVE-2026-156441 và CVE-2026-156442 (khai thác zero-day) bằng bản 10.8.1 trở lên, đồng thời kiểm tra tài khoản admin lạ và file đã ghi. Cùng hạn, Movable Type CVE-2026-125615 và CVE-2026-144980 cần cập nhật 9.3.3, 9.0.13 hoặc 8.8.9 (Premium 2.21) và gỡ file cài đặt mt-wizard.cgi. Trước đó hạn ServiceNow AI Platform CVE-2026-138442 là 25/12.",
+    "category": "An ninh mạng & Bảo mật",
+    "section": "B - Công nghệ",
+    "region": "Quốc tế",
+    "sourceUrl": "https://jadid.dev/digests/ai-news-2026-12-25/",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8514,
+    "analysis": "Đây là hạn trong danh mục KEV của CISA cho hệ thống liên bang; tổ chức ngoài Mỹ không bị ràng buộc pháp lý nhưng cùng rủi ro khai thác đang diễn ra.\nƯu tiên vá và săn dấu vết xâm nhập trong kỳ nghỉ lễ, khi nhân sự trực mỏng. PaperCut NG/MF tiếp nối với bản vá dự kiến 28/12 23:00 UTC.",
+    "tags": [
+      "An ninh mạng & Bảo mật",
+      "B - Công nghệ"
+    ],
+    "language": "vi",
+    "contentHash": "1fb85ac698ee7df876e13ff66a991e3d6ce14e2334abd5522955aaa3c4fc8da4"
+  },
+  {
+    "id": "dab786995b7087427cfd396017e899a739a91ac76f89acd3e56d5ba09fd29354",
+    "title": "Vercel Drives cho truy cập file trực tiếp không cần khởi động Sandbox",
+    "summary": "Vercel công bố ngày 23/12 Drives bền vững cho agent có thể đọc, ghi qua JavaScript và Python SDK, CLI và REST API mà không cần mở Sandbox. Điều phối viên có thể chuẩn bị thư mục làm việc trước khi agent chạy và lấy kết quả sau khi compute dừng. Ghi JavaScript/REST cần flush để lưu revision; ghi một file tối đa 3,5 MiB, batch tối đa 50 thay đổi và 16 MiB. Xung đột revision hoặc drive đang gắn read-write trả HTTP 409. Linux FUSE 3 gắn snapshot chỉ đọc được; macOS/Windows chưa hỗ trợ cách gắn này.",
+    "category": "Công nghệ & AI",
+    "section": "B - Công nghệ",
+    "sourceUrl": "https://ai.info/news/vercel-drives-file-access-without-sandbox",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8515,
+    "analysis": "Drives tách file của agent khỏi môi trường thực thi, cho phép fork, snapshot và sao lưu. Cập nhật thay đổi cách bàn giao file, không làm mô hình thông minh hơn.\nCơ hội giảm chi phí và độ trễ pipeline agent, kiểm soát revision rõ ràng. Hạn chế: không thay Sandbox cho mã không tin cậy, giới hạn kích thước ghi và xung đột đồng thời cần thiết kế retry.",
+    "tags": [
+      "Công nghệ & AI",
+      "B - Công nghệ"
+    ],
+    "language": "vi",
+    "contentHash": "c474d3cf7662ed6534e66e3999d943b27ac20ec64014f55701324d0c52b2e822"
+  },
+  {
+    "id": "b00d726ce6d31e0b12defc0dc2f6d4886b685d0445737859abdafdfe624c2566",
+    "title": "alma tăng vọt lên 4.740 sao, ước +4.174 sao trong 24 giờ",
+    "summary": "Nền tảng: GitHub. Nội dung: yetone/alma, harness và GUI client cho herdr trên macOS, Windows, Linux, iPhone, Android, hiển thị Claude Code, Codex và pi agent dạng chat và báo agent nào đang chờ trả lời. Like/Reactions: 4.740 sao; Comments/Replies: N/A; Shares/Reposts: N/A (776 forks không phải share); Số bài/cộng đồng độc lập: 1 repo, được nhiều tracker ghi nhận; Thời điểm ghi nhận: mẫu 21:51 UTC 25/12/2026 (04:51 26/12 giờ Việt Nam), ước tăng 4.174 sao/24 giờ lúc 22:15 UTC. Điểm HOT: Chưa đủ dữ liệu.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "B - Hot Trends",
+    "region": "Việt Nam",
+    "sourceUrl": "https://trendoday.com/github/repo/yetone/alma",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8516,
+    "analysis": "Repo tạo 24/12, giấy phép MIT, ngôn ngữ Go. Vì sao HOT: nhu cầu giám sát nhiều coding agent từ điện thoại tăng mạnh cuối 2026. Quan điểm nổi bật: tiện điều phối nhưng repo rất mới cần kiểm tra mã trước khi cấp quyền file/khóa.\nTác động: củng cố xu hướng lớp điều phối agent, cạnh tranh Orca và T3 Code. Rủi ro bảo mật nếu cài vội bản chưa kiểm chứng.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "B - Hot Trends"
+    ],
+    "language": "vi",
+    "contentHash": "2e0515650a256f7012f492dc89551be56d3ef86c5b7518e48889b36e0405d56a"
+  },
+  {
+    "id": "8caa6ff1562741f1658c293e5f080a7e0c3e16a81e3af9f2b18444d023aef986",
+    "title": "Airgen, đội agent tự cải thiện trong cloud riêng, đạt 80 upvotes trên Product Hunt",
+    "summary": "Nền tảng: Product Hunt. Nội dung: Airgen cho doanh nghiệp xây đội AI agent trong private cloud hoặc trung tâm dữ liệu riêng, phạm vi công việc viết bằng ngôn ngữ thường và được thực thi qua prompt, skill, eval, test; agent chạy sandbox Kubernetes với credential giới hạn, ngân sách, guard model và phê duyệt. Like/Reactions: 80 upvotes; Comments/Replies: 3; Shares/Reposts: N/A; Số bài/cộng đồng độc lập: 1 launch, hạng 7 theo nguồn tổng hợp; Thời điểm ghi nhận: launch cập nhật 25/12/2026, số liệu từ bài tổng hợp cùng ngày. Điểm HOT: Chưa đủ dữ liệu.",
+    "category": "Product Hunt",
+    "section": "B - Hot Trends",
+    "sourceUrl": "https://www.producthunt.com/products/airgen?launch=airgen",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8517,
+    "analysis": "Vì sao HOT: doanh nghiệp muốn agent làm việc thật nhưng giữ dữ liệu và quy tắc trong hạ tầng của mình. Quan điểm nổi bật: tự cải thiện phải qua test và chủ sở hữu phê duyệt mới phát hành.\nTác động: áp lực lên nền tảng agent đám mây công cộng về chủ quyền dữ liệu. Hạn chế: sản phẩm sớm, ít case khách hàng công khai, chứng nhận tuân thủ còn đang tiến hành theo nguồn phân tích.",
+    "tags": [
+      "Product Hunt",
+      "B - Hot Trends"
+    ],
+    "language": "vi",
+    "contentHash": "1ca928ecdecca58e1f9a7c8918429538144eb4048d51374958c8cbd346b068fc"
+  },
+  {
+    "id": "96825c0be408fefe3e7cbc0743743296ef8053d96eb56eb5d72b0fb738dcdd15",
+    "title": "opensky đạt 8.488 sao, bản v0.9.16 ra ngày 25/12",
+    "summary": "Nền tảng: GitHub. Nội dung: saadkamal/opensky điều khiển desktop macOS, Windows, Linux bằng giọng nói hoặc văn bản với ChatGPT, Gemini Live hoặc offline Ollama và Whisper. Like/Reactions: 8.488 sao; Comments/Replies: N/A; Shares/Reposts: N/A (1.273 forks không phải share); Số bài/cộng đồng độc lập: 1 repo, HN từng đạt 615 điểm 9 ngày trước theo tracker; Thời điểm ghi nhận: 22:10 UTC 25/12/2026 (05:10 26/12 giờ Việt Nam), tăng 338 sao trong ngày UTC. Điểm HOT: Chưa đủ dữ liệu.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "B - Hot Trends",
+    "region": "Việt Nam",
+    "sourceUrl": "https://gitnova.dev/en/r/saadkamal/opensky",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8518,
+    "analysis": "Repo 11 ngày tuổi, MIT, bản v0.9.16 ngày 25/12. Vì sao HOT: desktop agent đa nền tảng, có đường offline và installer ký số là điểm khác biệt được các bản tổng hợp nhấn mạnh.\nTác động: computer-use agent tiến gần người dùng phổ thông. Rủi ro: cấp quyền điều khiển máy cho agent cần sandbox, nhật ký hành động và nút dừng khẩn cấp.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "B - Hot Trends"
+    ],
+    "language": "vi",
+    "contentHash": "aa84fddb0b7e55b02c9f035c1c6c9da37480143fd6bad63373d6cbcdfd602864"
+  },
+  {
+    "id": "7bb13475a06ce4cdfcf46b3d9a238022294b2e13f7ec3fecec0a1ffd5025dd2c",
+    "title": "Comilla đọc môi để gõ trên Mac, không micro, chạy cục bộ và miễn phí",
+    "summary": "Comilla cho phép nhấn Ctrl+P hoặc Cmd+P, mấp máy môi câu tiếng Anh và chữ xuất hiện tại con trỏ trong editor, chat, ghi chú hoặc terminal. Apple Vision tìm môi, mô hình đọc môi chạy cục bộ bằng MLX; tải mô hình một lần rồi dùng khi tắt Wi-Fi, không tài khoản, không đăng ký, không lưu video. Giá 0 USD, mã ứng dụng MIT, chỉ Apple silicon macOS 26.2+, cần khoảng 3 GB trống.",
+    "category": "Công nghệ & AI",
+    "section": "D - Công nghệ đáng thử",
+    "sourceUrl": "https://www.producthunt.com/products/comilla",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8519,
+    "analysis": "Ra mắt Product Hunt 24/12, cập nhật 25/12. Điểm mới so với Speechless đã giới thiệu trước đó là một triển khai độc lập khác của gõ thầm, có Saved phrases cho prompt lặp lại.\nỨng dụng thực tế: văn phòng mở, tàu, thư viện, prompt lúc 2 giờ sáng. Hạn chế lớn: tiếng Anh, thử nghiệm, từ giống hình môi dễ sai, câu mấp máy hoàn toàn im lặng có tỷ lệ lỗi cao; phải kiểm tra trước khi gửi hoặc chạy lệnh.",
+    "tags": [
+      "Công nghệ & AI",
+      "D - Công nghệ đáng thử"
+    ],
+    "language": "vi",
+    "contentHash": "ef36c5902c01e34dd61c7ff0e472689b1650a042a374dec1145e8e2c9e8c5649"
+  },
+  {
+    "id": "4d654ac99ebf9c2b42b0b1fe7e78d807ae4794b40cfb5e09e0750c1354e5c6a2",
+    "title": "Vercel Drives tách file bền vững khỏi Sandbox để bàn giao cho agent",
+    "summary": "Tính năng: tạo drive một lần, gắn vào sandbox mới để agent tiếp tục nơi đã dừng; fork drive để thử hướng khác; snapshot và xuất tar sao lưu. Điểm mới của đợt này là SDK/CLI/REST truy cập file trực tiếp, chuẩn bị input và lấy output mà không mở Sandbox. Giá: Drives khả dụng trên mọi gói Vercel Sandbox theo blog chính thức, mặc định 1 TiB hoặc 1 GiB gói Hobby, tối đa 16 TiB; chi phí cụ thể theo gói Vercel, cần kiểm tra trang giá khi triển khai.",
+    "category": "Công nghệ & AI",
+    "section": "D - Công nghệ đáng thử",
+    "sourceUrl": "https://vercel.com/blog/introducing-vercel-drives-persistent-storage-for-agents",
+    "collectedAt": "2026-12-26T01:05:45.396Z",
+    "sourceRow": 8520,
+    "analysis": "Blog chính thức Vercel cập nhật 11/12 cho GA, changelog truy cập không Sandbox ngày 23/12 được các nguồn tổng hợp ghi nhận.\nỨng dụng thực tế: pipeline coding agent, báo cáo định kỳ, artifact cần revision. Hạn chế: mỗi drive gắn một project và một region, ghi cần flush, xung đột 409 khi sandbox đang gắn read-write.",
+    "tags": [
+      "Công nghệ & AI",
+      "D - Công nghệ đáng thử"
+    ],
+    "language": "vi",
+    "contentHash": "3290e6306274135677ed84be7fc0de571506ef38d0ccdfa70ed8b7f39357530b"
   }
 ]
