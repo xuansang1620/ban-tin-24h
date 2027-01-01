@@ -169332,5 +169332,779 @@
     ],
     "language": "vi",
     "contentHash": "aee2f3aa12f904de19e0602ede60c44a151e9fe28e9a220d34b9e194335c2d7b"
+  },
+  {
+    "id": "e03b198cf5d6be0903886484e9355170d8c57ef63e4eff899ff9fe16bf5e8724",
+    "title": "Thị trường định giá Fed tăng lãi suất 3 lần trong nửa đầu 2027",
+    "summary": "Futures nghiêng về tăng 0,25 điểm % vào tháng 1 và 3/2027, lần thứ ba tháng 6 ngày càng khả thi; dầu +7% phiên cuối năm; PCE lõi +3,4% trong 12 tháng đến tháng 11; lãi suất hiện 4,00-4,25%, gần như mọi quan chức Fed dự kiến ít nhất 2 lần tăng trong 2027 (Reuters, ~01:29 01/01/2027 GMT+7).",
+    "category": "Kinh tế & Tài chính",
+    "section": "A - TOP 5",
+    "sourceUrl": "https://www.reuters.com/business/traders-expect-three-fed-rate-hikes-by-june-inflation-risks-rise-2026-12-31/",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9287,
+    "analysis": "Cố vấn Nhà Trắng Kevin Hassett nói Trump tôn trọng độc lập Fed dưới Chủ tịch Kevin Warsh, tín hiệu hạ nhiệt đối đầu; lạm phát lõi vẫn trên mục tiêu.\nChi phí vay toàn cầu và USD chịu áp lực tăng, dòng vốn thị trường mới nổi rủi ro nếu Fed tăng nhanh; định giá futures từng sai lớn đầu 2026 nên cần theo dõi dữ liệu việc làm 08/01.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "A - TOP 5"
+    ],
+    "language": "vi",
+    "contentHash": "be67267fc77b369a8b1b645cd49c1ed7c80ea48901092ee693027d171476a1de"
+  },
+  {
+    "id": "137e6687a481dbf1c07917c452368c0911c17ac2622d206d8de98b4281ca5101",
+    "title": "Cuba chuyển nhà bất đồng chính kiến sang quản thúc tại gia; tình báo Mỹ chưa xác định chương trình tên lửa Cuba",
+    "summary": "Manuel Cuesta Morúa bị giam 57 giờ sau đòn tấn công của Mỹ, được thả chiều thứ Tư, bị cáo buộc xúi giục phạm tội và quản thúc không thời hạn; Reuters dẫn 3 nguồn: tình báo Mỹ chưa xác định Cuba có chương trình phát triển tên lửa (~23:51 31/12/2026 GMT+7).",
+    "category": "Quốc tế",
+    "section": "A - TOP 5",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.reuters.com/world/americas/cuba-releases-dissident-detained-shortly-after-us-attack-activist-group-says-2026-12-31/",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9288,
+    "analysis": "Thông tin thả người chỉ từ nhóm của Cuesta, chính phủ Cuba chưa phản hồi Reuters (một phía, chưa kiểm chứng độc lập).\nDiễn biến làm yếu một phần lý do Washington nêu cho chiến dịch; nguy cơ đàn áp nội bộ Cuba là điểm theo dõi.",
+    "tags": [
+      "Quốc tế",
+      "A - TOP 5"
+    ],
+    "language": "vi",
+    "contentHash": "e379b0ebb3d016efee66007e6ed56c9dce985ef4761b2626ba384215c87d0836"
+  },
+  {
+    "id": "c4de0428619f9296feb16fa36c098b9019e8ad50370aab9ec63c74a1a592841f",
+    "title": "TP.HCM lần đầu thu ngân sách vượt 1 triệu tỷ đồng, GRDP tăng 10,12%",
+    "summary": "Thu ngân sách đến 31/12/2026 đạt 1.001.158 tỷ đồng, +25% so với 2025, vượt 24,6% dự toán Trung ương, bằng 31,94% tổng thu cả nước; GRDP +10,12% cao nhất khoảng 10 năm; FDI 22 tỷ USD gấp đôi kế hoạch (BNews/TTXVN, tối 31/12/2026).",
+    "category": "Kinh tế & Tài chính",
+    "section": "A - TOP 5",
+    "sourceUrl": "https://bnews.vn/tp-ho-chi-minh-lan-dau-thu-ngan-sach-vuot-1-trieu-ty-dong/469518.html",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9289,
+    "analysis": "Đạt được dù thành phố miễn, giảm, gia hạn thuế khoảng 112.110 tỷ đồng.\nMục tiêu 2027 thu trên 1,1 triệu tỷ, GRDP trên 11%, giải ngân đầu tư công trên 244.000 tỷ đồng; dư địa hạ tầng lớn nhưng áp lực duy trì tăng trưởng hai con số rất cao.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "A - TOP 5"
+    ],
+    "language": "vi",
+    "contentHash": "f1ade244cbc94f406c8c57ad8391615fbfd9709b84947a05bb4d05abe0a1a718"
+  },
+  {
+    "id": "883252f3e4f4643d533795f5cd7f0c0c0d9dffaef5e51b5eaeb7ef7770851d84",
+    "title": "Mỹ: 783 luật mới hiệu lực 01/01/2027, gồm loạt luật AI cấp bang",
+    "summary": "783 luật tại 45 bang, riêng California 277 luật; California AB 1856 yêu cầu hệ điều hành có giao diện khai tuổi khi tạo tài khoản, AB 2713 yêu cầu nền tảng lớn cho kiểm tra nguồn gốc nội dung AI; Washington buộc chatbot đồng hành tự nhận là AI (UNILAD Tech, 31/12/2026 17:47 GMT+7).",
+    "category": "Công nghệ & AI",
+    "section": "A - TOP 5",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.uniladtech.com/news/new-laws-take-effect-us-ai-technology-148668-20261231",
+    "imageUrl": "https://resizer.ladbiblegroup.com/unsafe/rs:fit:3840:0:0:0/g:sm/q:100/aHR0cHM6Ly9ldS1pbWFnZXMuY29udGVudHN0YWNrLmNvbS92My9hc3NldHMvYmx0YjVkOTI3NTdhYzFlZTA0NS9ibHQ4YWUwZTU5Y2RmMTg4YjgzLzZiMzYzMjkzZDdhMzU1MGYwYzg1MjE2My83ODMtbmV3LWxhd3MtdGFrZS1lZmZlY3QtYWNyb3NzLXRoZS1VUy1vbi1KYW51YXJ5LTEtaW5jbHVkaW5nLWdyb3VuZGJyZWFraW5nLUFJLWxhd3Mud2VicD9jcm9wPTY3NSw2NzUseDIyOCx5MA.webp",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9290,
+    "analysis": "Quy định AI chuyển từ tranh luận sang nghĩa vụ tuân thủ cụ thể về trẻ em, chatbot đồng hành, provenance nội dung và quyền gặp nhân viên người.\nDoanh nghiệp vận hành tại Mỹ phải rà soát luồng đăng ký, nhãn AI và chăm sóc khách hàng ngay đầu năm; chi phí tuân thủ tăng.",
+    "tags": [
+      "Công nghệ & AI",
+      "A - TOP 5"
+    ],
+    "language": "vi",
+    "contentHash": "45eb5941e839f51fbb8588e6c9975fa871d2ff4cfbdcf2e0a047f5a6bc91e964"
+  },
+  {
+    "id": "5877a69aaee00d8fdaa5e5f30ff93abd1c5841790817abc30d691744e8c3512c",
+    "title": "LHQ bước vào 2027 với tổng thư ký tạm quyền lần đầu sau 65 năm",
+    "summary": "Catherine Pollard (Guyana, 66 tuổi, 37 năm ở LHQ) nhậm chức 01/01/2027 trong 2 tháng, phụ nữ đầu tiên lãnh đạo LHQ; Hội đồng Bảo an bế tắc sau 11 vòng bỏ phiếu thăm dò; Mỹ nợ hơn 1,3 tỷ USD ngân sách thường xuyên và 2,9 tỷ USD gìn giữ hòa bình (AP qua Straits Times, 31/12/2026).",
+    "category": "Quốc tế",
+    "section": "A - TOP 5",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.straitstimes.com/world/united-states/un-enters-2027-in-uncharted-waters-with-a-caretaker-chief-and-deeply-divided-major-powers",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9291,
+    "analysis": "Guterres kết thúc 10 năm; LHQ bị gạt ra lề ở Ukraine/Gaza/Iran/Cuba, khủng hoảng tài chính và cải cách đình trệ.\nNguy cơ Pollard ở lại quá 28/02 nếu P5 không thỏa thuận; năng lực ứng phó khủng hoảng toàn cầu suy yếu.",
+    "tags": [
+      "Quốc tế",
+      "A - TOP 5"
+    ],
+    "language": "vi",
+    "contentHash": "8bb26502a33516d880afaacc289ca35e82b02428b097cbe01c9e28242ffab1c4"
+  },
+  {
+    "id": "98d669ae69c47b452db9f0e0e6b2d2d02ac4e82216fcb8b48dc5b38fef027a5b",
+    "title": "Trung Quốc nâng tỷ trọng euro vượt USD trong giỏ tiền tệ nhân dân tệ từ 01/01",
+    "summary": "USD giảm 18,307% xuống 15,946%; euro tăng 17,862% lên 18,375%, thành đồng tiền tỷ trọng lớn nhất trong giỏ CFETS; tăng thêm yên, won, đô la Hong Kong (Reuters, ~17:12 31/12/2026 GMT+7).",
+    "category": "Kinh tế & Tài chính",
+    "section": "B - Theo lĩnh vực",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.reuters.com/world/china-raise-euro-weighting-above-us-dollar-2027-yuan-basket-adjustment-2026-12-31/",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9292,
+    "analysis": "CFETS gọi đây là rà soát thường niên theo trọng số thương mại; nhân dân tệ hướng tới năm tăng mạnh nhất từ 2020 (+~4,9% so với USD).\nTín hiệu giảm vai trò USD trong neo tỷ giá của Bắc Kinh, dù không phải thay đổi chính sách đột ngột.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "6c1a7aba126e9c740bdbdfaeb93bf104e3d870dfcf85559522f62954647aa893"
+  },
+  {
+    "id": "429355b4731fcb5a781b18fa95b5cff57a87f6a45c010f0c9f40884588bc6687",
+    "title": "Đơn xin trợ cấp thất nghiệp Mỹ 188.000, nhưng tấn công mạng làm nhiễu dữ liệu",
+    "summary": "Đơn mới tuần kết thúc 26/12 tăng 6.000 lên 188.000 (dự báo 190.000), gần mức thấp từ 1969; trợ cấp tiếp tục 1,637 triệu, thấp nhất từ 02/2023; khoảng 18 bang phải dừng/giảm tiếp nhận hồ sơ vì tấn công mạng vào cổng dịch vụ (Reuters, ~21:13 31/12/2026 GMT+7).",
+    "category": "Kinh tế & Tài chính",
+    "section": "B - Theo lĩnh vực",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.reuters.com/world/us/us-weekly-jobless-claims-edged-up-last-week-2026-12-31/",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9293,
+    "analysis": "Thị trường lao động Mỹ vẫn chặt, thất nghiệp tháng 11 là 4,0%.\nTạo dư địa Fed tăng lãi; số liệu có thể tăng vọt khi các bang xử lý tồn đọng, báo cáo việc làm 08/01 là mốc kiểm chứng.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "d79eba94946ee01b2953312e4f8b42233485910a274f7b8347130dd9a49ee2f2"
+  },
+  {
+    "id": "94fe965758c18220bca650c0aeef525411e81a8356a07563db8fac1497a1a566",
+    "title": "Du lịch Việt Nam đón 24 triệu khách quốc tế năm 2026, mục tiêu 28-29 triệu năm 2027",
+    "summary": "24 triệu lượt khách quốc tế (+13,2%), 152 triệu lượt nội địa (+10,9%), tổng thu ước 1.125 nghìn tỷ đồng (+12,5%); Trung Quốc và Hàn Quốc chiếm khoảng 40% khách quốc tế, châu Âu tăng trên 50% (TTXVN, 31/12/2026).",
+    "category": "Kinh tế & Tài chính",
+    "section": "B - Theo lĩnh vực",
+    "region": "Việt Nam",
+    "sourceUrl": "https://nvsk.vnanet.vn/du-lich-viet-nam-khang-dinh-suc-hut-diem-den-tao-nen-tang-cho-giai-doan-phat-trien-moi-1-194339.vna",
+    "imageUrl": "https://imgnvsk.vnanet.vn/MediaUpload/Content/2026/12/31/c682de8f045b41cfacaf078cc0634d7c.avif",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9294,
+    "analysis": "Việt Nam xếp 52/110 chỉ số TTDI của WEF, tăng 7 bậc; 2027 là năm APEC tại Phú Quốc.\nMục tiêu 28-29 triệu khách đòi hỏi nâng chất lượng, kéo dài lưu trú, tăng chi tiêu thay vì chỉ tăng lượng khách.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "d4ade9d827460b4e7da26da10136d4e345c9a351357174ee52f816c76ceaf0a6"
+  },
+  {
+    "id": "42df5bd7250f4b6e890b203963c952743ab5584943a071c45057f6e2d2845364",
+    "title": "Xuất khẩu rau quả lần đầu vượt 10 tỷ USD nhưng Trung Quốc chiếm 66%",
+    "summary": "Doanh thu tăng 17,5% so với 2025; xuất sang Trung Quốc tăng 21%, trên 6 tỷ USD, chiếm 66%; Mỹ thứ hai nhưng dưới 7%; Hà Lan tăng gần 40%, Đức 34% (VnExpress International, 31/12/2026 09:22 GMT+7).",
+    "category": "Kinh tế & Tài chính",
+    "section": "B - Theo lĩnh vực",
+    "region": "Quốc tế",
+    "sourceUrl": "https://e.vnexpress.net/news/business/economy/fruit-vegetable-exports-top-10b-for-first-time-5161695.html",
+    "imageUrl": "https://vcdn1-english.vnecdn.net/2026/12/30/wm1-img-8516-1798532060-5921-1-1326-9058-1798617242.jpg?w=680&h=0&q=100&dpr=2&fit=crop&s=1IPQyG5Wpj_E4xRiCI4GuQ",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9295,
+    "analysis": "Số liệu sơ bộ của Hiệp hội Rau quả Việt Nam.\nCột mốc mới nhưng rủi ro tập trung thị trường rất cao; hiệp hội kỳ vọng 15 tỷ USD vào 2030 nếu chế biến sâu tăng từ 25-30% lên 40-50%.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "163e3cd02f87c268bbdfd422200f257ff36788ae34f7be6d0d4baced5b539797"
+  },
+  {
+    "id": "9053c73fa787ceca6d1edd6a67a438a8f725d581499815fbace95b7c20f74f6b",
+    "title": "Foxconn tăng vốn thêm 370 triệu USD cho đơn vị linh kiện xe điện tại Quảng Ninh",
+    "summary": "Tăng vốn qua Foxconn Singapore vào Foxconn EV Energy & Component (Việt Nam), nâng vốn lũy kế lên 633,7 triệu USD, sở hữu 100%; tháng 8/2026 đã rót thêm 114 triệu USD (VnEconomy, 31/12/2026 15:21 GMT+7).",
+    "category": "Kinh tế & Tài chính",
+    "section": "B - Theo lĩnh vực",
+    "region": "Việt Nam",
+    "sourceUrl": "https://vneconomy.vn/foxconn-dau-tu-them-370-trieu-usd-vao-don-vi-ev-tai-viet-nam.htm",
+    "imageUrl": "https://premedia.vneconomy.vn/files/uploads/2026/12/31/44cc840cad614a818316b532d4ac98d2-148055.avif?w=1200",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9296,
+    "analysis": "Foxconn có 27 dự án tại 7 tỉnh, thành, tổng vốn 5,7 tỷ USD tính đến 04/2026; đơn vị tại KCN Sông Khoai sản xuất linh kiện, thiết bị sạc xe điện.\nTín hiệu mở rộng chuỗi cung ứng EV và máy chủ AI tại Việt Nam, nhưng là vốn nội bộ tập đoàn, không phải nhà đầu tư mới.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "e18ec720e16151246835d9e21abdf322143c705633eac450b3a76a1af7340b69"
+  },
+  {
+    "id": "9c486022c28c08f175d54c2690ed6a3bcc6794b068b6585d6763b98fdd51adeb",
+    "title": "Không khí lạnh tràn về dịp Tết Dương lịch: Hà Nội mưa rét 12-14 độ C, vùng núi có nơi dưới 8 độ C",
+    "summary": "Đêm 31/12-sáng 1/1 không khí lạnh ảnh hưởng Đông Bắc Bộ rồi lan xuống Bắc Trung Bộ; từ đêm 2/1 tăng cường, đồng bằng Bắc Bộ thấp nhất 11-14 độ C, vùng núi có nơi dưới 8 độ C; vịnh Bắc Bộ gió cấp 6 giật 7-8 (Tuổi Trẻ, 31/12/2026 11:14 GMT+7).",
+    "category": "Chính trị & Xã hội",
+    "section": "B - Theo lĩnh vực",
+    "region": "Việt Nam",
+    "sourceUrl": "https://tuoitre.vn/ha-noi-kha-nang-mua-ret-tphcm-khong-mua-trong-dem-chao-don-nam-moi-2027-10026123110491197.htm",
+    "imageUrl": "https://cdn2.tuoitre.vn/thumb_w/730/2022/2/20/sa-pa-15-16453311182771003333682.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9297,
+    "analysis": "Miền Trung mưa, Quảng Trị-Đà Nẵng mưa vừa đến to cục bộ chiều tối 2/1 đến hết 3/1; Tây Nguyên và Nam Bộ nắng ráo.\nRét đậm ảnh hưởng sức khỏe người già, trẻ nhỏ, gia súc, cây trồng; biển động ảnh hưởng tàu thuyền dịp nghỉ lễ.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "642f6bcae1131a727e7a3ee3811cfcb4b79a2803930c449db9a6189f5b4a3af8"
+  },
+  {
+    "id": "8b9eb95901898434b3c9b616fddccb552c7bf39c7f9922cc5c64e2fa4efac2ba",
+    "title": "Lở tuyết chôn làng ở Kashmir: tìm thấy 31 thi thể, con số 65 người chết chưa được xác nhận",
+    "summary": "Làng Gund Gul Sheikh, thung lũng Gurez: cảnh sát nói 31 thi thể đã tìm thấy, 1 trẻ em sống sót, ít nhất 25 người mất tích; không quân Ấn Độ cứu 36 người rồi dừng vì thời tiết; tuyết có nơi sâu ~4,3 m (Al Jazeera live, đóng 21:00 31/12/2026 GMT+7).",
+    "category": "Chính trị & Xã hội",
+    "section": "B - Theo lĩnh vực",
+    "sourceUrl": "https://www.aljazeera.com/amp/news/liveblog/2026/12/31/live-about-60-feared-dead-as-avalanche-hits-india-administered-kashmir",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9298,
+    "analysis": "Lở tuyết có thể xảy ra 2-3 ngày trước nhưng mất liên lạc nên báo chậm; dân Srinagar biểu tình cáo buộc chính quyền phớt lờ cảnh báo sơ tán.\nCon số 65 người chết do Bộ trưởng Jitendra Singh nêu chưa có xác nhận chính thức; chỉ dùng 31 thi thể/25 mất tích làm số đã kiểm chứng.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "5d5e53d5f62cfd4a3845fba998412dd039d9a156191023da65434a2e1404164f"
+  },
+  {
+    "id": "1f5f3c36a5bb34b111fa87d4b826c61cdb7a38fba6b9d79809878f6d576d42ba",
+    "title": "Người ủng hộ Hezbollah lại chặn đường Beirut, phản đối giải giáp",
+    "summary": "Vài trăm người chặn lối vào phố Hamra và đường tới ngân hàng trung ương buổi sáng 31/12, tối lại chặn các nút giao chính theo NNA; biểu tình từ 01/12 sau vụ tịch thu nửa tấn thuốc nổ của Hezbollah (AFP/Arab News, 31/12/2026 16:00 GMT+7).",
+    "category": "Chính trị & Xã hội",
+    "section": "B - Theo lĩnh vực",
+    "sourceUrl": "https://www.arabnews.com/middle-east/hezbollah-supporters-block-beirut-roads-in-fresh-disarmament-protest-3018392",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9299,
+    "analysis": "Hezbollah coi giải giáp là vấn đề sống còn, lãnh đạo Naim Qassem dự kiến phát biểu thứ Bảy.\nRủi ro tê liệt thủ đô Lebanon, đối đầu chính phủ Aoun/Salam và áp lực Mỹ-Israel leo thang.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "6358cb389b1ba3217e89084b43c758edd1086daa5d716f032a67d8526307ff51"
+  },
+  {
+    "id": "d3189445792b6207abbd1752d295e16fc11a614f42bd0e13fd69bb17442a9beb",
+    "title": "Cameraman Al Jazeera thiệt mạng trong đòn drone vào khách sạn ở miền đông Sudan",
+    "summary": "Eltayib Hassan chết tại khách sạn Al-Rabwa, Gadarif; nguồn quân đội Sudan nói RSF phóng 9 drone sáng thứ Năm; thêm 2 dân thường chết, 18 bị thương; Hassan là nhà báo Al Jazeera thứ 25 thiệt mạng khi tác nghiệp từ 1996 (Al Jazeera, 31/12/2026; Reuters xác nhận vụ việc).",
+    "category": "Chính trị & Xã hội",
+    "section": "B - Theo lĩnh vực",
+    "sourceUrl": "https://www.aljazeera.com/news/2026/12/31/al-jazeera-cameraman-killed-in-drone-strike-on-hotel-in-eastern-sudan",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9300,
+    "analysis": "Cáo buộc RSF/Ethiopia đến từ quân đội Sudan/Al Jazeera; RSF và Ethiopia chưa bình luận (một phía).\nHơn 55.000 người tị nạn và 150.000 người di dời ở Gadarif bị đe dọa; Cao ủy nhân quyền LHQ đòi điều tra độc lập.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "ae5c53a78ae6b7ff2da193793102e3dbeff2fd3a1b64cf1b2ac22905e4130d0c"
+  },
+  {
+    "id": "0d6081832341292232839c2d5a06d62cadf4e96e54b3b97e5b932d225406e58d",
+    "title": "Ấn Độ bắt đầu ràng buộc SIM cho WhatsApp, Telegram, Signal từ 01/01/2027",
+    "summary": "Tài khoản mới phải gắn với SIM đang hoạt động trong thiết bị từ 01/01/2027; tài khoản cũ triển khai theo giai đoạn, kiểm tra mỗi 24 giờ theo bài viết, rồi mới hạn chế dần/đăng xuất nếu không tuân thủ (The Hindu BusinessLine, 31/12/2026).",
+    "category": "Công nghệ & AI",
+    "section": "B - Theo lĩnh vực",
+    "sourceUrl": "https://www.thehindubusinessline.com/info-tech/social-media/bl-explainer-sim-binding-rule-kicks-off-from-friday-why-is-it-important/article71876998.ece",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9301,
+    "analysis": "Bộ Viễn thông Ấn Độ chốt quy định 12/12/2026 nhằm giảm tội phạm mạng, giả mạo và dùng số Ấn Độ từ nước ngoài.\nRủi ro riêng tư do xác thực SIM liên tục; gián đoạn doanh nghiệp dùng WhatsApp đa thiết bị/API.",
+    "tags": [
+      "Công nghệ & AI",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "e2d75471666f4add6a6ea97b25b2cc515a328e4d2e87f3827b15f5d9138aa13f"
+  },
+  {
+    "id": "e38ffd06a486adb6aedcab2ab04f6c187046b1a908a984835c7f71735fd9523b",
+    "title": "Giá API Gemini Flash tăng gấp đôi từ 01/01/2027 khi hết giá giới thiệu",
+    "summary": "Input chuẩn 0,75 lên 1,50 USD/1 triệu token; output 3,75 lên 7,50 USD; cache 0,075 lên 0,15 USD; Batch/Flex và Priority cũng tăng gấp đôi (ChipDispatch cập nhật 31/12/2026, đối chiếu trang giá Google).",
+    "category": "Công nghệ & AI",
+    "section": "B - Theo lĩnh vực",
+    "sourceUrl": "https://chipdispatch.com/articles/google-doubles-gemini-3-8-flash-api-prices",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9302,
+    "analysis": "Đây là hết giá giới thiệu, không phải đợt tăng bất ngờ.\nChi phí ứng dụng/agent dùng Flash tăng 100% nếu giữ nguyên lưu lượng; đội sản phẩm nên tính lại unit economics, cân nhắc cache/batch hoặc chuyển model.",
+    "tags": [
+      "Công nghệ & AI",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "dfb37f606a20cc5db7e2c5a56477af2f1af2fb7df81491e475cae9601972057b"
+  },
+  {
+    "id": "3561fe7b3fceb4976052898594ce3fdb0a5e1242d9401b173fdcdf743fe9b7b8",
+    "title": "Anthropic giữ dữ liệu Claude Opus 5.6 trong 30 ngày, khách doanh nghiệp phản ứng",
+    "summary": "Prompt/output Opus 5.6 lưu 30 ngày mặc định, kể cả khách có thỏa thuận Zero Data Retention, trừ ngoại lệ được Anthropic xác nhận; Opus 5.5 không thuộc diện này (Dealroom tóm tắt The Information, 30/12/2026 12:25 GMT+7).",
+    "category": "Công nghệ & AI",
+    "section": "B - Theo lĩnh vực",
+    "sourceUrl": "https://dealroom.co/news/185664-anthropic-ends-zero-data-retention-for-opus-5-6-drawing-customer-backlas/",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9303,
+    "analysis": "Anthropic lý giải cần phát hiện tấn công mạng tinh vi trải nhiều phiên; tài liệu cập nhật 22/12.\nVendor B2B hứa không lưu dữ liệu khó đưa Opus 5.6 cho mọi khách; lựa chọn là xin ngoại lệ, ở lại Opus 5.5 hoặc dùng Enterprise Frontier Safeguards beta.",
+    "tags": [
+      "Công nghệ & AI",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "a51b27eb99a612d741b5fc1e544b34043f74f036ba4856d85ce3a241d3cc3807"
+  },
+  {
+    "id": "2851b14d2075392914780fc280ae9125e24169a479c95f06effab6d0a99c9de5",
+    "title": "Moore Threads công bố GPU MTT S6000 và siêu nút C256, tuyên bố vượt Nvidia NVL72 6%",
+    "summary": "S6000: 1,2 PFLOPS FP16/BF16, 144GB HBM3e, băng thông 4,32 TB/s; C256 gồm 256 GPU, 610 PFLOPS, 37TB bộ nhớ hợp nhất; hãng tuyên bố huấn luyện Kimi K3.1 Pro nhanh hơn Blackwell NVL72 6% ở quy mô tương đương (Wccftech, sự kiện 29/12/2026).",
+    "category": "Công nghệ & AI",
+    "section": "B - Theo lĩnh vực",
+    "region": "Quốc tế",
+    "sourceUrl": "https://wccftech.com/moore-threads-mtt-c256-super-node-mtt-s6000-gpu-faster-vs-nvidia-blackwell-kimi-k3/amp/",
+    "imageUrl": "https://cdn.wccftech.com/wp-content/uploads/2026/12/2026-12-29_12-12-21-scaled.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9304,
+    "analysis": "Chưa công bố giá/lịch giao; hồ sơ của hãng cho biết sản phẩm mới chưa có doanh thu bán hàng.\nTín hiệu Trung Quốc đẩy phần cứng AI nội địa thay Nvidia, nhưng benchmark của hãng chưa kiểm chứng độc lập, cần phân biệt roadmap với năng lực thương mại.",
+    "tags": [
+      "Công nghệ & AI",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "3e0beb7f5d5afa998e7a270345d698119c0cd63c6a1dba94aa17f0cff664a449"
+  },
+  {
+    "id": "ef6b65265ca9227834ebb947f852faa91307f187d105da9127745cf58d05c8b4",
+    "title": "Việt Nam 2026: 27,9% người 15-64 tuổi dùng AI tạo sinh, doanh nghiệp vẫn chủ yếu thử nghiệm",
+    "summary": "Việt Nam xếp 37/70 nền kinh tế trong WDAIR của IMD; 27,9% người 15-64 dùng GenAI; doanh nghiệp dùng AI tăng 18% (2025) lên 26% (2026) nhưng hơn 60% trong số đó vẫn ở giai đoạn thử nghiệm (tổng hợp báo cáo Bộ KH&CN/Microsoft/AWS, cuối 12/2026).",
+    "category": "Công nghệ & AI",
+    "section": "B - Theo lĩnh vực",
+    "region": "Việt Nam",
+    "sourceUrl": "https://vietnamlike.vn/en/post/ai-vietnam-2026-generative-ai-businesses-trials",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9305,
+    "analysis": "Nền tảng AI dịch vụ công vượt 965.000 tài khoản đến 28/12, hơn 100 tỷ token.\nMức dùng cá nhân cao nhưng chuyển đổi doanh nghiệp chưa sâu; 2027 là năm kiểm chứng ROI và triển khai thực tế.",
+    "tags": [
+      "Công nghệ & AI",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "14a49ed5d96147817b4c856e2901d1bb6fe002ddabb4fe66358f1d0557c0d193"
+  },
+  {
+    "id": "8e94ba53fb33b88b9dff5b06bc4f7771c32ab535146fe97660e2eb9e32acd6e1",
+    "title": "Giá xăng hôm nay - Google Trends Việt Nam sau đợt tăng giá 0h 01/01",
+    "summary": "10N+ lượt tìm kiếm, +200%, đang hoạt động, bắt đầu thịnh hành ~1 giờ trước 02:16 01/01/2027 GMT+7; +5 truy vấn liên quan. Like/Comment/Share: N/A. Giá xăng dầu tăng từ 0h 01/01 do VAT trở lại 10%: E5 RON92 +1.814đ/lít, diesel +2.152đ/lít (VietnamNet).",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "B - Theo lĩnh vực",
+    "region": "Việt Nam",
+    "sourceUrl": "https://vietnamnet.vn/gia-xang-dau-tang-manh-tu-0h-ngay-1-1-co-loai-tang-2-152-dong-lit-2590489.html",
+    "imageUrl": "https://static-images.vnncdn.net/vps_images_publish/000001/000003/2026/12/31/xang-dau-3322.png?width=260&s=SHOIUY637yQm4focW3nQgg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9306,
+    "analysis": "Người dân kiểm tra giá mới ngay đêm giao thừa khi VAT trở lại 10%.\nĐiểm HOT: Chưa đủ dữ liệu (thiếu tương tác MXH/tăng trưởng đa nền tảng). Tác động chi phí đi lại, vận tải đầu năm; theo dõi phản ứng giá hàng hóa.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "a407b68df6a83b1f64217493755094816793388458b450a8b37117f762a02e39"
+  },
+  {
+    "id": "ca457813f3973d12b8fd94c06a3f1b022d9795c3fa2c1e2a2d9c54cac01ce33f",
+    "title": "Amazon Bedrock Managed Agents for OpenAI (preview)",
+    "summary": "AWS chạy vòng lặp agent Codex của OpenAI trên Bedrock: quản lý session, nén ngữ cảnh, subagent song song, skills/MCP; xác thực IAM SigV4 thay API key OpenAI; công cụ chạy trên hạ tầng khách hàng. Preview không thu phí harness riêng, trả phí suy luận Bedrock + tài nguyên AWS.",
+    "category": "Công nghệ & AI",
+    "section": "D - ĐÁNG THỬ",
+    "sourceUrl": "https://aws.amazon.com/bedrock/managed-agents-openai/",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9307,
+    "analysis": "Chỉ 4 Region (us-east-1, us-east-2, us-west-2, ap-south-1), chưa có EU/Việt Nam; chưa cách ly session theo từng người dùng trong cùng account/Region theo tài liệu preview.\nĐáng thử cho đội đã dùng AWS muốn đưa Codex vào VPC/IAM; chỉ dùng workload không nhạy cảm, phân quyền IAM chặt trong giai đoạn preview.",
+    "tags": [
+      "Công nghệ & AI",
+      "D - ĐÁNG THỬ"
+    ],
+    "language": "vi",
+    "contentHash": "82ccdfe57cfd71c349aacb85cf5ac608926c50fbbf7336160828bb8f4c995bd1"
+  },
+  {
+    "id": "1c25805445bab761cf98a669001ee32ba1a63b0a24bde884ce51897027a1618f",
+    "title": "Phố Wall chốt năm giảm, Brent vượt 90 USD khi rủi ro Iran trở lại",
+    "summary": "S&P 500 -0,9% phiên cuối 2026 (cả năm +6,1%), Nasdaq 100 -1,1%, lợi suất 10 năm Mỹ 5,2%; Brent tăng hơn 7% lên quanh 90 USD/thùng, Bitcoin 49.230 USD.",
+    "category": "Kinh tế & Tài chính",
+    "section": "A - Top 5",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.swissinfo.ch/eng/stocks-slide-as-oil-surges-on-fresh-war-worries:-markets-wrap/92616744",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9308,
+    "analysis": "NYT đưa tin Tổng thống Trump cân nhắc nối lại tấn công Iran, đe dọa thỏa thuận ngừng bắn mong manh từ tháng 6; biên bản Fed cho thấy đa số quan chức kỳ vọng thắt chặt thêm.\nPhí rủi ro năng lượng và lãi suất cao cùng lúc siết định giá cổ phiếu AI, tăng chi phí vay và áp lực lạm phát đầu 2027. Chưa có quyết định tấn công được xác nhận.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "A - Top 5"
+    ],
+    "language": "vi",
+    "contentHash": "a601fa76681454310628383b34d6cb9c3a57a8595a251b80ded10073f4af3198"
+  },
+  {
+    "id": "7ebae157983a9bd44900037fe8a34084410c640f8e25ce0634af519c06aea49d",
+    "title": "Giá xăng dầu tăng hai nấc, E10 lên 20.795 đồng/lít từ 0h 1/1/2027",
+    "summary": "Từ 0h 1/1: E5RON92 tối đa 19.958 đ/lít (+1.814), E10RON95-III 20.795 (+1.891), diesel 23.664 (+2.152), mazut 19.363 đ/kg (+1.760).",
+    "category": "Kinh tế & Tài chính",
+    "section": "A - Top 5",
+    "sourceUrl": "https://congthuong.vn/gia-xang-dau-dieu-chinh-tai-hai-thoi-diem-chuyen-giao-nam-2026-va-2027-487487.html",
+    "imageUrl": "https://cdn-i2.congthuong.vn/resize/th/upload/2026/12/31/1780042352723-2142882825586004538-78264592943539601-1fff2d641dec16a526259b1fc06da135-15131838.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9309,
+    "analysis": "Nghị quyết 54/2026/NQ-CP: VAT xăng dầu trở lại 10%; thuế nhập khẩu ưu đãi, bảo vệ môi trường và TTĐB xăng giữ 0% đến 31/3/2027.\nTăng chi phí đi lại, vận tải dịp Tết; Bộ Tài chính ước tính khôi phục VAT xăng dầu làm CPI tăng khoảng 0,25% so với không điều chỉnh (theo Dân trí).",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "A - Top 5"
+    ],
+    "language": "vi",
+    "contentHash": "e322dee13887913a6fb328fe90e29fcc7e630bf03ab8b33e79dc626fff34047f"
+  },
+  {
+    "id": "935f1a6d9e57a214813a7e1d47105ea290d1482c71ad0b45bfd6e707459679df",
+    "title": "Thế giới đón 2027 trong ngừng bắn Ukraine 48 giờ và lo ngại Cuba, Iran",
+    "summary": "Ngừng bắn Nga-Ukraine 48 giờ hiệu lực 21:01 GMT 31/12; Sydney bắn hơn 9 tấn pháo hoa trong 12 phút, màn lớn nhất từ trước tới nay.",
+    "category": "Quốc tế",
+    "section": "A - Top 5",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.dawn.com/news/2055000",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9310,
+    "analysis": "2026 khép lại với chiến tranh Iran/Hormuz, đòn tấn công Cuba bị lên án rộng rãi và chưa có tiến triển hòa bình dài hạn ở Ukraine.\nKhoảng lặng lễ hội không làm giảm phí rủi ro địa chính trị; các mốc đàm phán tháng 1 và hạn ngừng bắn là điểm kiểm chứng gần nhất.",
+    "tags": [
+      "Quốc tế",
+      "A - Top 5"
+    ],
+    "language": "vi",
+    "contentHash": "cd0cc3ebe9011e5810774616b01f85e8f727b32a0f9ec9e36a9329ef1625ad93"
+  },
+  {
+    "id": "8b7fe576fb80d0efcccde75f8655886d3ed612fddf769aadfb45bdf0d23281d3",
+    "title": "California siết nhãn ẩn AI từ 1/1/2027, chạm cả mô hình mã nguồn mở",
+    "summary": "Trang tải mô hình không được biết mà vẫn cung cấp hệ AI tạo ảnh/video/âm thanh thiếu nhãn ẩn; nền tảng lớn phải phát hiện và hiển thị nguồn gốc. Phạt 5.000 USD/vi phạm.",
+    "category": "Công nghệ & AI",
+    "section": "A - Top 5",
+    "sourceUrl": "https://aitoolsthisweek.com/california-ai-transparency-act",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9311,
+    "analysis": "Luật minh bạch AI California mở rộng sang nơi lưu trữ mô hình; mô hình chỉ văn bản phần lớn ngoài phạm vi. Cách kiểm chứng mô hình tải về còn chưa rõ.\nHugging Face/GitHub và nhà phát hành mở đối mặt rủi ro tuân thủ hoặc gỡ mô hình tại California; chưa có thông báo gỡ hàng loạt được ghi nhận đến 31/12.",
+    "tags": [
+      "Công nghệ & AI",
+      "A - Top 5"
+    ],
+    "language": "vi",
+    "contentHash": "8714a53347954431610f4cde43c49bb3b4911d74d525755216c9cb09be9f12a6"
+  },
+  {
+    "id": "cc18e17d47a8e6ffe7be2a92c2def753ec5dea077fa28906bba2cec342a624fe",
+    "title": "Loạt chính sách 1/1/2027: lương vùng I 5,7 triệu, VAT 10%, bỏ tem kiểm định",
+    "summary": "Lương tối thiểu vùng I-IV lần lượt 5,7 / 5,08 / 4,45 / 4,04 triệu đồng/tháng; hộ doanh thu 1-10 tỷ được chọn cách tính thuế; VAT 8% trở lại 10%.",
+    "category": "Chính trị & Xã hội",
+    "section": "A - Top 5",
+    "sourceUrl": "https://thanhnien.vn/nhung-chinh-sach-noi-bat-co-hieu-luc-tu-thang-12027-185261230094006073.htm",
+    "imageUrl": "https://images2.thanhnien.vn/thumb_w/640/528068263637045248/2026/12/30/tnw-img20240205111647-1-17985999925831624499550.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9312,
+    "analysis": "Các luật, nghị định mới đồng loạt hiệu lực đầu năm, gồm cấm kinh doanh N2O để hít, truy xuất nguồn gốc và Luật Ngân sách mới.\nThu nhập sàn tăng nhưng chi phí tiêu dùng và tuân thủ cũng tăng; hộ kinh doanh phải thông báo doanh thu 2026 chậm nhất 31/1/2027.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "A - Top 5"
+    ],
+    "language": "vi",
+    "contentHash": "57a3edeb0d62cfe8851d870a89a4d5e422b9c7f6b7af0b957bb1d97bbf757a5f"
+  },
+  {
+    "id": "4d508d9ed9b1d9aca9ef675bab387c3eac6550004635ee39505023b267c47a5f",
+    "title": "USD có năm mạnh nhất hơn một thập kỷ, chỉ số quanh 107,46",
+    "summary": "Chỉ số USD tăng khoảng 0,33% lên 107,46 phiên 31/12, cả năm khoảng +9%; vàng giao ngay 3.594 USD/ounce nhưng giảm khoảng 17% cả năm; Bitcoin quanh 49.116 USD, giảm hơn 43% cả năm.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B - Theo lĩnh vực",
+    "sourceUrl": "https://www.thenationalnews.com/business/markets/2026/12/31/us-dollar-posts-best-year-in-more-than-a-decade/",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9313,
+    "analysis": "Fed diều hâu, dòng vốn AI và nhu cầu trú ẩn nâng USD; lợi suất 10 năm giữ trên 5%.\nUSD mạnh gây áp lực tỷ giá, nợ ngoại tệ và hàng hóa nhập khẩu cho thị trường mới nổi, gồm Việt Nam, đầu 2027.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "d1903fc5896ef34e00fbde284a1236f01020890b95570e2fc90f783f70996dc5"
+  },
+  {
+    "id": "986b575afc0a2eb366cdbd0013fd2478c5a1046a61317459699e135d03dfba7b",
+    "title": "Thuế đồng tinh luyện 15% từ 1/1/2027 đẩy cổ phiếu khai mỏ tăng",
+    "summary": "Mỹ áp thuế 15% đồng tinh luyện từ 1/1/2027, lên 30% sau một năm; đồng LME tăng 2,6% lên 12.321 USD/tấn lúc 10:00 GMT 31/12, có lúc +9%.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B - Theo lĩnh vực",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.reuters.com/world/china/copper-miners-rise-trump-announces-tariffs-refined-copper-imports-2026-12-31/",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9314,
+    "analysis": "Thuế bao phủ cathode, thanh dây, phôi và hợp kim chưa gia công; quặng, tinh quặng và phế liệu được loại trừ.\nKhuyến khích giữ đồng trong Mỹ, làm nguồn cung ngoài Mỹ, đặc biệt Trung Quốc, chặt hơn và tăng chi phí điện, xây dựng, xe điện.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "c34df984469873f480ea0d0be43e5428e875f3ce121315b61f8b4f2dfb4b58c3"
+  },
+  {
+    "id": "5cedc7f2b6453e975cb174e1d30f0f1d05fea8759380a9ef545b06f0676f10aa",
+    "title": "VinaCapital dự báo GDP Việt Nam tăng 9-10% năm 2027",
+    "summary": "Dự báo xuất khẩu chậm lại còn khoảng +10%, chế biến chế tạo +8%, xây dựng +16%, bán lẻ thực +9%; đầu tư hạ tầng 2026 tăng khoảng 50%, tương đương 6% GDP.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B - Theo lĩnh vực",
+    "region": "Việt Nam",
+    "sourceUrl": "https://fireant.vn/bai-viet/vinacapital-du-bao-gdp-viet-nam-tang-9-10-nam-2027/43378360",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9315,
+    "analysis": "Động lực chuyển từ xuất khẩu sang đầu tư và nhu cầu nội địa; kịch bản cơ sở giả định thuế Mỹ 20% trên khoảng nửa hàng nhập từ Việt Nam.\nCơ hội ở hạ tầng, xây dựng, tiêu dùng; rủi ro là huy động khoảng 1.500 tỷ USD vốn 2026-2030 và phụ thuộc vốn quốc tế. Đây là dự báo, không phải kết quả.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "d89b4dd7a35c9bf6a2ae4565f868a7de83bf419c7a8ee1cf4b8923e94d956173"
+  },
+  {
+    "id": "6182380b9d4d1d683453c9de3669a3bdd5cc91772e2b82061e9bb7d83486818a",
+    "title": "VPBankS: chứng khoán Việt Nam rõ nét hơn từ nửa cuối 2027",
+    "summary": "Dự báo GDP 2027 khoảng 9,3%, lạm phát bình quân khoảng 3,8%; dòng vốn nâng hạng FTSE ước 2,18 tỷ USD, gần 78% vào kỳ cơ cấu tháng 6 và 9/2027.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B - Theo lĩnh vực",
+    "region": "Việt Nam",
+    "sourceUrl": "https://www.vietnam.vn/chung-khoan-se-khoi-sac-tu-nua-cuoi-nam-2027",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9316,
+    "analysis": "Lãi suất khó giảm nửa đầu năm do cân đối vốn ngân hàng và bất định Fed; lợi nhuận sau thuế toàn thị trường 9 tháng tăng 46,8%.\nKịch bản cơ sở VN-Index cao nhất 1.750-1.850 điểm; rủi ro nếu Fed thắt chặt thêm hoặc thanh khoản ngân hàng căng. Đây là dự báo của VPBankS.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "81ca242ba8138f895ed35d94a0f5b9ae5571cde1e2789465e04d609c7ed4c091"
+  },
+  {
+    "id": "ff52b2e7c71fc37a2105e19bd7a832fa6c6be633ceb1903d7cc11e87b57ada61",
+    "title": "Báo cáo việc làm Mỹ 8/1 là phép thử đầu năm cho cổ phiếu và Fed",
+    "summary": "Đồng thuận LSEG: bảng lương phi nông nghiệp tháng 12 tăng 67.000, thất nghiệp 4,1%; CPI công bố 13/1. S&P 500 tăng 7,1% tính đến phiên áp chót 2026.",
+    "category": "Kinh tế & Tài chính",
+    "section": "B - Theo lĩnh vực",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.reuters.com/business/wall-st-week-ahead-jobs-data-could-provide-early-2027-jolt-us-stocks-2026-12-31/",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9317,
+    "analysis": "Thị trường kỳ vọng Fed tăng lãi tháng 1 và tháng 3 hoặc 4, khả năng tăng lần ba khoảng 50-50 theo CME FedWatch được Reuters dẫn.\nSố việc làm mạnh có thể củng cố tăng lãi và USD; số yếu làm tăng lo ngại tăng trưởng. Chưa phải dữ kiện đã công bố.",
+    "tags": [
+      "Kinh tế & Tài chính",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "cbe836b80604d02a6cc86ccd0381d6043b783879f2f6888e376ab2af7213e407"
+  },
+  {
+    "id": "fe3e031b1c2fa974d19946ab22bf5bfdc79448b1899d0329a9816bcd3642d9b7",
+    "title": "Thêm hai nhóm phụ nữ được hỗ trợ ít nhất 2 triệu đồng khi sinh con",
+    "summary": "Từ 1/1/2027: phụ nữ ở tỉnh, thành có mức sinh dưới thay thế và phụ nữ sinh đủ hai con trước 35 tuổi được hỗ trợ tối thiểu 2 triệu đồng/người; sàng lọc trước sinh tối đa 900.000 đồng, sơ sinh 600.000 đồng.",
+    "category": "Chính trị & Xã hội",
+    "section": "B - Theo lĩnh vực",
+    "sourceUrl": "https://tuoitre.vn/tu-1-1-2027-them-hai-nhom-phu-nu-duoc-ho-tro-it-nhat-2-trieu-dong-khi-sinh-con-10026122818430597.htm",
+    "imageUrl": "https://cdn2.tuoitre.vn/thumb_w/730/471584752817336320/2026/12/6/sinh-con-1796521331696924119653.jpg",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9318,
+    "analysis": "Nghị định 168/2026 mở rộng hỗ trợ sinh con và sàng lọc cho mọi phụ nữ mang thai, trẻ sơ sinh.\nHỗ trợ phát hiện sớm bệnh bẩm sinh và giảm chi phí sinh con; người thuộc nhiều diện chỉ hưởng một mức.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "4a9925541ee60fc325afd8441ede86283ba1973755706e2ebc3687c17090b7f2"
+  },
+  {
+    "id": "6741c1baa2fcc5d2c981718e97ed12176d5295d0b7f5b06c48ebb35a84dd120a",
+    "title": "Trợ cấp thất nghiệp tối đa vùng I lên 28,5 triệu đồng/tháng từ 1/1/2027",
+    "summary": "Lương tối đa làm căn cứ đóng bảo hiểm thất nghiệp vùng I 114 triệu đồng/tháng; trợ cấp tối đa vùng I 28,5 triệu, vùng IV 20,2 triệu đồng/tháng.",
+    "category": "Chính trị & Xã hội",
+    "section": "B - Theo lĩnh vực",
+    "sourceUrl": "https://tuoitre.vn/tu-1-1-2027-muc-tro-cap-that-nghiep-toi-da-va-san-luong-ngung-viec-cung-tang-10026122519133556.htm",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9319,
+    "analysis": "Mức hưởng gắn với lương tối thiểu vùng mới; gần 23 triệu người tham gia BHXH đến hết tháng 11/2026, tăng 9,3% cùng kỳ.\nLưới an sinh dày hơn cho lao động thu nhập cao mất việc, đồng thời tăng chi phí đóng của doanh nghiệp và người lao động theo trần mới.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "4a5874a7255fe88324abdc347f34694f12575a88d3156d9453cc4e26ed7d4c69"
+  },
+  {
+    "id": "63051554fa91084464a8c65d5eaa70fd6a190e2900941c1279589ec85d1e1bd7",
+    "title": "Metro số 1 TP.HCM chạy 271 lượt, miễn vé toàn bộ ngày 1/1/2027",
+    "summary": "21 lượt tàu 0h30-2h phục vụ pháo hoa, giãn cách 5-7 phút; 250 lượt 5h-23h, giãn cách 6-15 phút; miễn 100% vé qua 5 hình thức.",
+    "category": "Chính trị & Xã hội",
+    "section": "B - Theo lĩnh vực",
+    "sourceUrl": "https://vtv.vn/metro-so-1-mien-phi-ve-phuc-vu-nguoi-dan-ngay-dau-nam-moi-100261231073230954.htm",
+    "imageUrl": "https://cdn-images.vtv.vn/thumb_w/1200/66349b6076cb4dee98746cf1/2026/12/31/metro-so-1-94590836349789594440066.webp",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9320,
+    "analysis": "Nhu cầu đi lại Tết Dương lịch tăng; vé miễn phí dùng căn cước gắn chip, QR ứng dụng HCMC Metro HURC, kiosk, Công dân số TP.HCM hoặc VNeID.\nGiảm áp lực đường bộ và khuyến khích giao thông công cộng; mua vé thường vẫn bị tính phí và không hoàn tiền.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "b15622ea89b85e630471eccb69bd3087207eaef53244f19efc494930f66f6e72"
+  },
+  {
+    "id": "9d8528cdaf7e1d12db53910fe95128e0740327b3c7dbbfe14d04b6c5ed596d92",
+    "title": "Pháo hoa và nghi lễ đón 2027 lan từ Kiribati, Sydney tới châu Âu, châu Mỹ",
+    "summary": "Sydney dùng hơn 9 tấn pháo hoa trong 12 phút; Seoul rung chuông Bosingak, chùa Nhật rung chuông 108 lần, Dubai bắn pháo hoa tại Burj Khalifa.",
+    "category": "Chính trị & Xã hội",
+    "section": "B - Theo lĩnh vực",
+    "region": "Quốc tế",
+    "sourceUrl": "https://www.aljazeera.com/news/2026/12/31/world-welcomes-2027-with-fireworks-music-and-traditional-ceremonies",
+    "imageUrl": "https://www.aljazeera.com/wp-content/uploads/2026/12/2026-12-31T154137Z_1511121830_RC21JPAQNFIB_RTRMADP_3_NEW-YEAR-AUSTRALIA-FIREWORKS-1798737766.jpg?w=770&resize=770%2C513&quality=80",
+    "imageUrlSource": "sheet",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9321,
+    "analysis": "Lễ hội diễn ra giữa an ninh tăng cường ở nhiều thành phố và hy vọng hòa bình sau năm chiến tranh, thiên tai khí hậu.\nDu lịch và tiêu dùng lễ hội hưởng lợi ngắn hạn; rủi ro an ninh, pháo hoa tư nhân và thời tiết vẫn là biến số địa phương.",
+    "tags": [
+      "Chính trị & Xã hội",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "a3523155b3811003988eb155494ede98c23d46fcae295a671668fe790a5c08e5"
+  },
+  {
+    "id": "2b98e44ce2330b17cb0ee2709047e33975f41d2ae36a709a0c84b13d2ee2b9a0",
+    "title": "Bản tin AI 1/1: mô hình mở 2,66 nghìn tỷ tham số và dấu vết dữ liệu Claude",
+    "summary": "AI;DR tổng hợp ngày 1/1 nêu River AI ra mô hình mở 2,66T tham số do đội 4 người huấn luyện; nghiên cứu cho rằng Claude gửi Sift gần 80 dấu vân tay thiết bị/trình duyệt và tiêu đề chat tối đa 100 ký tự, không gửi nội dung tin nhắn.",
+    "category": "Công nghệ & AI",
+    "section": "B - Theo lĩnh vực",
+    "sourceUrl": "https://aidr.today/date/2027-01-01?lang=en",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9322,
+    "analysis": "Đây là bản tổng hợp thứ cấp, cần đối chiếu nguồn gốc từng mục trước khi dùng cho quyết định kỹ thuật.\nCho thấy hai áp lực song song: mô hình mở ngày càng lớn và yêu cầu minh bạch telemetry của trợ lý AI.",
+    "tags": [
+      "Công nghệ & AI",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "de3ee6a5efd2ea43ebc8ed19623ea39e2d7d46853b77a6f138d3fd82dce05300"
+  },
+  {
+    "id": "63165b25e834642fbb3a28304e28751728286f2dbb01a7c9a510c76a35b3c11e",
+    "title": "Google gỡ Camera Coach khỏi Pixel 10 và 11 từ 31/1/2027",
+    "summary": "Tính năng AI gợi ý chụp ảnh bị gỡ tự động sau 30 ngày chuyển tiếp; ảnh, video đã lưu không bị ảnh hưởng. Google nói lý do là ít người dùng.",
+    "category": "Công nghệ & AI",
+    "section": "B - Theo lĩnh vực",
+    "sourceUrl": "https://timesofindia.indiatimes.com/technology/mobiles-tabs/google-sends-advance-notice-says-it-is-killing-one-of-the-flagship-camera-features-of-pixel-10-and-pixel-11/articleshow/137171770.cms",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9323,
+    "analysis": "Camera Coach ra mắt cùng Pixel 10, là tính năng AI thứ hai của dòng này bị rút sau Daily Hub tháng 9/2026.\nBài học sản phẩm: tính năng AI trình diễn không giữ được nếu tần suất dùng thấp; người dùng mất gợi ý thời gian thực, không có thay thế công bố.",
+    "tags": [
+      "Công nghệ & AI",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "78de3241e76d26df88286762e5d9327a1e0306b6e22d75bc1efa1435edddd76c"
+  },
+  {
+    "id": "3fa9af2b611d2518d88b2d54db198828187907b39bc650c9d6bd92f230e34aff",
+    "title": "Luật AI mô hình lớn: New York hiệu lực 1/1/2027, Illinois theo hai bước",
+    "summary": "New York bắt đầu 1/1/2027; Illinois công bố thông tin từ 1/1/2027, kế hoạch an toàn và kiểm toán ngoài từ 1/1/2028; California đã hiệu lực từ 1/1/2026.",
+    "category": "Công nghệ & AI",
+    "section": "B - Theo lĩnh vực",
+    "sourceUrl": "https://openvsclosed.ai/laws/",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9324,
+    "analysis": "Nghĩa vụ áp theo quy mô công ty và lượng tính toán huấn luyện, không phân biệt mô hình mở hay đóng.\nDoanh nghiệp AI lớn phải chuẩn bị báo cáo sự cố, khung an toàn; mô hình mở không tự động được miễn.",
+    "tags": [
+      "Công nghệ & AI",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "191c260034d8d7cd639b0902b73c5d1e02f110d90f535350bd97aed44db43bd8"
+  },
+  {
+    "id": "9407f2ca0a9707de4c4b26590e13a1e619d4f651997d687bef0a6de3fb0b2f62",
+    "title": "Dự báo an ninh mạng 2027: kẻ tấn công có agent, phòng thủ phải theo kịp",
+    "summary": "Bài phân tích dẫn dự báo IBM: agent tấn công tự động, chi phí vi phạm trung bình 4,99 triệu USD năm 2026, một phần tư vi phạm có AI hỗ trợ với chi phí trung bình 6 triệu USD.",
+    "category": "Công nghệ & AI",
+    "section": "B - Theo lĩnh vực",
+    "sourceUrl": "https://www.linkedin.com/pulse/cybersecurity-2027-attackers-now-have-agents-do-your-defences-sally-y5pic",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9325,
+    "analysis": "Lỗ hổng do AI phát hiện tăng nhanh; mốc hậu lượng tử được nêu là Q-Day 14/4/2030 theo Cloud Security Alliance.\nDoanh nghiệp cần kiểm kê mật mã, sandbox agent và vá nhanh hơn; đây là dự báo chuyên gia, không phải sự kiện đã xảy ra.",
+    "tags": [
+      "Công nghệ & AI",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "5fe955020e76ca22b9dd4cf2324394d308c70f6530a7c80221e236a57e1f9d77"
+  },
+  {
+    "id": "507553e43452058375c999e4b64d17e2766b7fd6e1b7ed1f502cddb4c10d2c9c",
+    "title": "GitHub đầu năm: Moltskin-Browser +586 sao/ngày, agent-sprite-forge +1.251 sao/ngày",
+    "summary": "GitChart ghi nhận lúc 5h GMT+9 ngày 1/1: Moltskin-Browser 3,2k sao, +23% (+586 hôm nay); agent-sprite-forge 15,8k sao, +8,6% (+1.251). Like/Comments/Shares: N/A.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "B - Theo lĩnh vực",
+    "sourceUrl": "https://gitchart.drooling.dev/en",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9326,
+    "analysis": "Xu hướng tập trung vào trình duyệt cho agent và kỹ năng tạo game/đồ họa 2D cho coding agent.\nĐiểm HOT: Chưa đủ dữ liệu (thiếu Like/Comment/Share và lịch sử tăng trưởng chuẩn hóa). Số sao là tín hiệu quan tâm, không phải chất lượng hay an toàn.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "2c244c4f1f698a3e6441cdffa2b96097099bc5ea53429ce6af7973606d317bfd"
+  },
+  {
+    "id": "a217903e4140b30279348c07f9b4f5436fccad7130cb00da73456632b4fd015b",
+    "title": "Top AI agent GitHub tháng 1/2027: OpenClaw 397.058 sao, Orca tăng nhanh nhất nhóm đầu",
+    "summary": "Snapshot API GitHub 30/12/2026: OpenClaw 397.058 sao, DeepSeek Harness 302.432, Hermes Agent 277.572, OpenCode 237.674; Orca tăng 28.102 sao trong 11 ngày lên 223.346. Like/Comments/Shares: N/A.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "B - Theo lĩnh vực",
+    "sourceUrl": "https://www.ninjabuilder.app/blog/top-ai-agents-on-github",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9327,
+    "analysis": "Bảng xếp hạng chỉ tính 10 dự án agent được chọn, không phải toàn bộ GitHub.\nĐiểm HOT: Chưa đủ dữ liệu. Tăng sao của Orca cho thấy nhu cầu chạy nhiều coding agent song song, cần kiểm chứng bằng người dùng thực.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "437b354b054b61b314263676a16be99129a20f6fb1906591bcf572c794b19dff"
+  },
+  {
+    "id": "353d031b5606323d11341f828c58364cb8b9ba03821386d925e8bf128a81620f",
+    "title": "GitHub Trending 31/12 nghiêng hẳn về hạ tầng agent và kiểm thử xâm nhập AI",
+    "summary": "Năm gương mặt mới gồm maigret hơn 42k sao (+134/ngày), Shannon hơn 53k (+78), hatchet hơn 8,5k (+22), MiniCPM-o hơn 27k (+208), deer-flow hơn 78k (+204). Like/Comments/Shares: N/A.",
+    "category": "Hot Trends & Tiêu điểm",
+    "section": "B - Theo lĩnh vực",
+    "sourceUrl": "https://kongchang.com/en/articles/podcast-daily_github_trending-2267",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9328,
+    "analysis": "Các dự án phủ lớp điều phối, bảo mật, mô hình và workflow cho agent.\nĐiểm HOT: Chưa đủ dữ liệu. Rủi ro: công cụ pentest và OSINT cần dùng đúng phép, không suy ra mức an toàn từ số sao.",
+    "tags": [
+      "Hot Trends & Tiêu điểm",
+      "B - Theo lĩnh vực"
+    ],
+    "language": "vi",
+    "contentHash": "aa1e754e39c1486767f3e1f4146b8bd99ba62fd02712ff5302ecaf58ee42b9bf"
+  },
+  {
+    "id": "1685458f2f0c106c97ef64962501545d9d7badd546138c3aab0baf2324dfd5f1",
+    "title": "Horizon: radar tin AI tự thu thập, khử trùng và chấm điểm theo tiêu chí riêng",
+    "summary": "Horizon thu thập RSS, Google News, Hacker News, Reddit, Telegram; khử trùng, chấm điểm theo tiêu chí người dùng và viết bản tin. MIT, 24.549 sao, +7.285 trong tuần tính đến 31/12/2026.",
+    "category": "Công nghệ & AI",
+    "section": "D - Công nghệ đáng thử",
+    "sourceUrl": "https://www.piuclick.it/en/blog/top-repo-github-settimana-2026-53",
+    "collectedAt": "2027-01-01T01:53:04.055Z",
+    "sourceRow": 9329,
+    "analysis": "Phù hợp đội biên tập nhỏ muốn tự động hóa vòng quét tin, nhưng vẫn cần kiểm chứng nguồn gốc và tránh vòng lặp tin thứ cấp.\nỨng dụng thực tế: bản tin nội bộ, theo dõi đối thủ. Hạn chế: chất lượng phụ thuộc nguồn cấp và tiêu chí chấm; chi phí mô hình/API chưa nêu trong bài.",
+    "tags": [
+      "Công nghệ & AI",
+      "D - Công nghệ đáng thử"
+    ],
+    "language": "vi",
+    "contentHash": "a3302e860445c63c69df4ecda13f8f0fdb5a0a8aab00b6049dca58b9a89684d6"
   }
 ]
